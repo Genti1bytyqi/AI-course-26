@@ -1,13 +1,12 @@
-"""Sudoku - model.
-
-Variables : 81 cells, cell i = (row i//9, col i%9)
-Domain    : {1..9}; given cells have a single-value domain (fixed)
-Constraints: all-different in every row, column and 3x3 box
-Objective : f(grid) = number of missing digits in all 27 units
-            = sum over rows, cols, boxes of (9 - number of distinct digits)
-            f = 0 <=> solved. Empty cells (0) are counted as missing digits.
-Grid is a list of 81 ints, 0 = empty.
-"""
+# Sudoku - modeli i problemit
+#
+# Variablat : 81 qeliza, qeliza i = (rreshti i // 9, kolona i % 9)
+# Domain    : {1..9}; qelizat e dhëna kanë vetëm një vlerë (fikse)
+# Kufizimet : të gjitha të ndryshme në çdo rresht, kolonë dhe kuti 3x3
+# Objective : f = Σ 27 njësi (9 - numri i shifrave të ndryshme)
+#             qelizat boshe numërohen si shifra që mungojnë
+#             f = 0 -> Sudoku i zgjidhur
+# Gridi është listë me 81 numra, 0 = bosh.
 
 ROWS = [[r * 9 + c for c in range(9)] for r in range(9)]
 COLS = [[r * 9 + c for r in range(9)] for c in range(9)]
@@ -15,11 +14,11 @@ BOXES = [[(br * 3 + r) * 9 + bc * 3 + c for r in range(3) for c in range(3)]
          for br in range(3) for bc in range(3)]
 UNITS = ROWS + COLS + BOXES
 
-# for each cell: the 20 cells that must differ from it
+# për çdo qelizë: 20 qelizat që duhet të jenë të ndryshme prej saj
 PEERS = [sorted({j for u in UNITS if i in u for j in u} - {i}) for i in range(81)]
 
-# Levels: easy = solved without guessing; medium = some guessing;
-# hard = 17 givens, lots of guessing and dead ends.
+# easy = zgjidhet pa hamendje; medium = pak hamendje;
+# hard = 17 të dhëna, shumë hamendje dhe dead ends
 PUZZLES = {
     "easy": "530070000600195000098000060800060003400803001700020006060000280000419005000080079",
     "medium": "000000907000420180000705026100904000050000040000507009920108000034059000507000000",
@@ -29,12 +28,12 @@ PUZZLES = {
 
 def parse(text):
     digits = [0 if ch in ".0" else int(ch) for ch in text if ch in "0123456789."]
-    assert len(digits) == 81, "need 81 cells"
+    assert len(digits) == 81, "duhen 81 qeliza"
     return digits
 
 
 def candidates(grid, i):
-    """Values in domain of cell i that do not clash with its peers."""
+    """Vlerat që s'përplasen me asnjë peer të qelizës i."""
     used = {grid[j] for j in PEERS[i]}
     return [v for v in range(1, 10) if v not in used]
 
@@ -47,11 +46,9 @@ def is_solved(grid):
     return objective(grid) == 0 and all(grid)
 
 
-def format_grid(grid):
-    lines = []
+def print_grid(grid):
     for r in range(9):
         if r and r % 3 == 0:
-            lines.append("------+-------+------")
+            print("------+-------+------")
         row = grid[r * 9:(r + 1) * 9]
-        lines.append(" | ".join(" ".join(str(v or ".") for v in row[k:k + 3]) for k in (0, 3, 6)))
-    return "\n".join(lines).replace(" | ", " | ")
+        print(" | ".join(" ".join(str(v or ".") for v in row[k:k + 3]) for k in (0, 3, 6)))

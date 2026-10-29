@@ -3,10 +3,8 @@
 Python 3, pa varësi. Tri nivele: `easy`, `medium`, `hard` (te `model.py`).
 
 ```
-python3 main.py -l easy|medium|hard      # zgjidh
-python3 main.py -l hard --landscape      # landscape (mostra)
-python3 main.py --puzzle <81 karaktere>  # puzzle tjetër (0 ose . = bosh)
-python3 -m unittest -v
+python3 main.py          # kërkon nivelin (ose 81 karaktere), printon BFS, pyet për landscape
+python3 -m unittest -v   # teste
 ```
 
 ## 1. Modeli
@@ -66,9 +64,15 @@ të gjitha nyjet e nivelit k para nivelit k+1.
 
 **BFS vs DFS:** BFS garanton zgjidhjen më të cekët dhe gjen çdo zgjidhje,
 por ruan gjithë frontierën → memorie e madhe (te hard radha arrin 150 grida;
-pa MRV do të shpërthente). Prandaj ka limit `--max-frontier`. DFS përdor
+pa MRV do të shpërthente). Prandaj `bfs()` ka limit `max_size` (2 milion grida) dhe kohe (60s). DFS përdor
 memorie O(thellësia). Te Sudoku të gjitha zgjidhjet janë në të njëjtën
 thellësi (numri i qelizave boshe), kështu BFS nuk jep avantazh në gjatësi.
 
 ## Struktura
-`model.py` (modeli, f, puzzles) · `bfs.py` · `landscape.py` · `main.py` · `test_sudoku.py`
+| Skedari | Çka bën |
+|---|---|
+| `model.py` | modeli, objective function, puzzles |
+| `bfs.py` | BFS me backtracking + MRV |
+| `landscape.py` | kalkulimi i landscape (mostra + hill climbing) |
+| `main.py` | merr nivelin nga përdoruesi dhe ekzekuton gjithçka |
+| `test_sudoku.py` | teste |

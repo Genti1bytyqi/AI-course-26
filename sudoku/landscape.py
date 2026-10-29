@@ -1,17 +1,16 @@
-"""Landscape of the Sudoku objective function.
+# Landscape i objective function
+#
+# Gjendja : çdo kuti 3x3 ka 1..9 pa përsëritje (të dhënat mbeten fikse,
+#           shifrat e lira përzihen në qelizat e lira) -> kufizimi i kutisë
+#           plotësohet gjithmonë, f numëron vetëm rreshtat dhe kolonat
+# Fqinji  : këmbe dy qeliza të LIRA brenda së njëjtës kuti
+# Llogarisim për gjendje të rastit: f, sa fqinjë kanë të njëjtën f (plateau)
+# dhe ku ndalon hill climbing: f = 0 (minimum global) apo f > 0 (minimum lokal).
+# Hapësira është shumë e madhe (p.sh. 10^26+), prandaj marrim mostra.
 
-State    : every 3x3 box holds digits 1..9 once (givens stay fixed, the
-           free digits are shuffled in the free cells). So box constraint
-           is always satisfied; f counts only row/column problems.
-Neighbour: swap two NON-given cells inside the same box.
-Landscape: f of random states, f of their neighbours, and where greedy
-           descent (hill climbing) ends: global minimum (f=0) or a local
-           minimum (f>0, no neighbour is better).
-Search space is huge (e.g. 10^30+), so we sample.
-"""
 import random
-from collections import Counter
-from model import BOXES, objective, parse
+from math import factorial
+from model import BOXES, objective
 
 
 def random_state(puzzle, rnd):
@@ -27,16 +26,19 @@ def random_state(puzzle, rnd):
 
 
 def neighbours(puzzle, grid):
+    result = []
     for box in BOXES:
         free = [i for i in box if not puzzle[i]]
         for a in range(len(free)):
             for b in range(a + 1, len(free)):
-                nb = list(grid)
-                nb[free[a]], nb[free[b]] = nb[free[b]], nb[free[a]]
-                yield nb
+                new = list(grid)
+                new[free[a]], new[free[b]] = new[free[b]], new[free[a]]
+                result.append(new)
+    return result
 
 
 def hill_climb(puzzle, grid):
+    """Shko gjithmonë te fqinji më i mirë; ndalo kur s'ka më të mirë."""
     f = objective(grid)
     while f > 0:
         best, best_f = None, f
@@ -45,47 +47,37 @@ def hill_climb(puzzle, grid):
             if nf < best_f:
                 best, best_f = nb, nf
         if best is None:
-            return grid, f, True     # stuck in local minimum
+            return f                  # ngeci në minimum lokal
         grid, f = best, best_f
-    return grid, f, False
-
-
-def sample_landscape(puzzle, samples=200, seed=0):
-    rnd = random.Random(seed)
-    start_f, end_f = Counter(), Counter()
-    solved = 0
-    nb_count = 0
-    plateau_moves = 0
-    for _ in range(samples):
-        g = random_state(puzzle, rnd)
-        start_f[objective(g)] += 1
-        f0 = objective(g)
-        nb = [objective(n) for n in neighbours(puzzle, g)]
-        nb_count = len(nb)
-        plateau_moves += sum(1 for x in nb if x == f0)
-        _, f, stuck = hill_climb(puzzle, g)
-        end_f[f] += 1
-        solved += (f == 0)
-    return {
-        "samples": samples,
-        "search_space_size": space_size(puzzle),
-        "neighbours_per_state": nb_count,
-        "avg_equal_neighbours(plateau)": plateau_moves / samples,
-        "start_f_min/avg/max": (min(start_f), sum(k * v for k, v in start_f.items()) / samples, max(start_f)),
-        "hill_climb_reached_f0": solved,
-        "hill_climb_stuck_local_min": samples - solved,
-        "local_min_f_values": dict(sorted(end_f.items())),
-    }
+    return f
 
 
 def space_size(puzzle):
-    from math import factorial
     total = 1
     for box in BOXES:
         total *= factorial(sum(1 for i in box if not puzzle[i]))
     return total
 
 
-def print_stats(stats):
-    for k, v in stats.items():
-        print(f"{k}: {v}")
+def landscape(puzzle, samples=200, seed=0):
+    rnd = random.Random(seed)
+    start_f = []
+    end_f = {}
+    plateau = 0
+    for _ in range(samples):
+        grid = random_state(puzzle, rnd)
+        f = objective(grid)
+        start_f.append(f)
+        nbs = neighbours(puzzle, grid)
+        plateau += sum(1 for nb in nbs if objective(nb) == f)
+        end = hill_climb(puzzle, grid)
+        end_f[end] = end_f.get(end, 0) + 1
+
+    print("Mostra:", samples)
+    print("Madhësia e hapësirës:", space_size(puzzle))
+    print("Fqinjë për gjendje:", len(nbs))
+    print("Fqinjë me f të njëjtë (plateau), mesatarisht:", round(plateau / samples, 2))
+    print("f fillestar min / mes / max:", min(start_f), round(sum(start_f) / samples, 2), max(start_f))
+    print("Hill climbing arriti f = 0:", end_f.get(0, 0))
+    print("Hill climbing ngeci në minimum lokal:", samples - end_f.get(0, 0))
+    print("Vlerat e f ku ngeci (f: sa herë):", dict(sorted(end_f.items())))

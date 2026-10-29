@@ -1,68 +1,63 @@
-"""Breadth First Search with Backtracking for Sudoku.
+# BFS me backtracking për Sudoku
+#
+# BFS punon nivel pas niveli: niveli k = gridat me k qeliza të mbushura nga kërkimi.
+#   1. merr gridin e parë nga radha (queue)
+#   2. zgjidh qelizën bosh me më pak kandidatë (MRV)
+#   3. për çdo vlerë të lejuar krijo grid fëmijë dhe vendose në FUND të radhës
+#   4. nëse qeliza s'ka asnjë vlerë -> dead end, gridi hidhet
+#      (backtracking: dega e gabuar s'zgjerohet më)
+# Gridi i parë i plotë është zgjidhja.
 
-BFS works level by level. Level k = all partial grids with k cells filled
-by the search. Steps:
-  1. take a grid from the front of the queue
-  2. choose an empty cell (the one with fewest candidates - MRV)
-  3. for every legal value create a child grid and put it at the END of queue
-  4. if the cell has NO legal value the grid is a dead end -> it is dropped
-     (this is the backtracking / pruning: a wrong branch is never expanded)
-First complete grid found is the answer.
-"""
 import time
 from collections import deque
-from model import PEERS, candidates, is_solved
+from model import candidates, is_solved
+
+nodes = 0          # grida të marra nga radha
+dead_ends = 0      # degë të prera
+max_queue = 0      # madhësia maksimale e radhës (memoria e BFS)
+timed_out = False
 
 
-class Result:
-    def __init__(self):
-        self.solution = None
-        self.nodes = 0          # grids taken from the queue
-        self.dead_ends = 0      # branches cut by backtracking
-        self.max_frontier = 0   # peak queue size (memory cost of BFS)
-        self.timed_out = False
-        self.seconds = 0.0
+def best_cell(grid):
+    """MRV: qeliza bosh me më pak kandidatë -> (qeliza, kandidatët)."""
+    cell, values = None, None
+    for i in range(81):
+        if grid[i] == 0:
+            vals = candidates(grid, i)
+            if values is None or len(vals) < len(values):
+                cell, values = i, vals
+                if len(vals) <= 1:
+                    break
+    return cell, values
 
 
-def bfs_backtracking(grid, max_seconds=None, max_frontier=None):
-    res = Result()
+def bfs(grid, max_seconds=60, max_size=2_000_000):
+    """Kthen gridin e zgjidhur ose None."""
+    global nodes, dead_ends, max_queue, timed_out
+    nodes = dead_ends = max_queue = 0
+    timed_out = False
     start = time.time()
     queue = deque([tuple(grid)])
 
     while queue:
-        res.max_frontier = max(res.max_frontier, len(queue))
-        if max_seconds is not None and time.time() - start > max_seconds:
-            res.timed_out = True
-            break
-        if max_frontier is not None and len(queue) > max_frontier:
-            res.timed_out = True    # out of memory budget
-            break
+        max_queue = max(max_queue, len(queue))
+        if time.time() - start > max_seconds or len(queue) > max_size:
+            timed_out = True              # limit kohe ose memorie
+            return None
 
         current = queue.popleft()
-        res.nodes += 1
+        nodes += 1
+        cell, values = best_cell(current)
 
-        # MRV: empty cell with fewest candidates
-        best_cell, best_vals = None, None
-        for i in range(81):
-            if current[i] == 0:
-                vals = candidates(current, i)
-                if best_vals is None or len(vals) < len(best_vals):
-                    best_cell, best_vals = i, vals
-                    if len(vals) <= 1:
-                        break
-
-        if best_cell is None:                 # no empty cell left
+        if cell is None:                  # s'ka qeliza boshe
             if is_solved(current):
-                res.solution = list(current)
-                break
+                return list(current)
             continue
-        if not best_vals:                     # dead end -> backtrack
-            res.dead_ends += 1
+        if not values:                    # dead end -> backtrack
+            dead_ends += 1
             continue
-        for v in best_vals:
+        for v in values:
             child = list(current)
-            child[best_cell] = v
+            child[cell] = v
             queue.append(tuple(child))
-
-    res.seconds = time.time() - start
-    return res
+    return None

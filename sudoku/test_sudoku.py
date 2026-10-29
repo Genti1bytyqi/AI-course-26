@@ -1,33 +1,33 @@
 import unittest
-from model import PUZZLES, parse, objective, is_solved
-from bfs import bfs_backtracking
-import landscape
 import random
+from model import PUZZLES, parse, objective, is_solved
+import bfs
+from landscape import random_state
 
 
-class Tests(unittest.TestCase):
-    def test_objective_empty_and_solved(self):
+class TestSudoku(unittest.TestCase):
+    def test_objective(self):
         self.assertEqual(objective([0] * 81), 27 * 9)
-        r = bfs_backtracking(parse(PUZZLES["easy"]))
-        self.assertEqual(objective(r.solution), 0)
+        self.assertEqual(objective(bfs.bfs(parse(PUZZLES["easy"]))), 0)
 
-    def test_levels_solved_keep_givens(self):
+    def test_levels(self):
         for level, text in PUZZLES.items():
             p = parse(text)
-            r = bfs_backtracking(p, max_seconds=120)
-            self.assertIsNotNone(r.solution, level)
-            self.assertTrue(is_solved(r.solution))
-            self.assertTrue(all(not g or g == s for g, s in zip(p, r.solution)))
+            solution = bfs.bfs(p)
+            self.assertIsNotNone(solution, level)
+            self.assertTrue(is_solved(solution))
+            # të dhënat fillestare s'ndryshojnë
+            self.assertTrue(all(not g or g == s for g, s in zip(p, solution)))
 
     def test_unsolvable(self):
         p = parse(PUZZLES["easy"])
-        p[2] = 5  # row already has a 5 -> contradiction found by search
-        p[1] = 5
-        self.assertIsNone(bfs_backtracking(p).solution)
+        p[1] = 5            # rreshti 1 e ka 5 -> kontradiktë
+        p[2] = 5
+        self.assertIsNone(bfs.bfs(p))
 
-    def test_landscape_state_keeps_givens(self):
+    def test_landscape_keeps_givens(self):
         p = parse(PUZZLES["medium"])
-        g = landscape.random_state(p, random.Random(1))
+        g = random_state(p, random.Random(1))
         self.assertTrue(all(not a or a == b for a, b in zip(p, g)))
 
 
