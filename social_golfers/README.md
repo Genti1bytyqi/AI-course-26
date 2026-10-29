@@ -3,13 +3,12 @@
 Python 3, pa varësi të jashtme.
 
 ```
-python3 main.py                          # 32 lojtarë, 8x4, 3 javë, DFS
-python3 main.py -w 5                     # 5 javë
-python3 main.py -g 3 -p 3 -w 4           # instancë e vogël (9 lojtarë)
-python3 main.py -g 2 -p 2 -w 2 --landscape exhaustive
-python3 main.py -g 3 -p 2 -w 3 --landscape sample
-python3 -m unittest -v                   # teste
+python3 main.py          # kërkon grupet, madhësinë, javët; printon DFS + Landscape
+python3 -m unittest -v   # teste
 ```
+
+Shembuj: `8 4 3` (32 lojtarë, 3 javë), `3 3 4` (instancë e vogël),
+`2 2 2` (landscape i plotë), `3 2 3` (landscape me mostra).
 
 ## Struktura
 | Skedari | Roli |
@@ -17,7 +16,7 @@ python3 -m unittest -v                   # teste
 | `model.py` | modeli, reprezentimi, objective function |
 | `dfs.py` | DFS me backtracking |
 | `landscape.py` | kalkulimi i landscape |
-| `main.py` | CLI |
+| `main.py` | merr të dhënat nga përdoruesi dhe ekzekuton gjithçka |
 | `test_golfers.py` | teste |
 
 ## 1. Modeli
@@ -53,8 +52,8 @@ f(S) = Σ_{çifte}  max(0, m(a,b) − 1)
   - shpërndarjen e vlerave f (sa gjendje kanë f = 0, 1, 2, …)
   - minimumet globale (f = minimumi i hapësirës)
   - minimumet lokale (asnjë fqinj më i mirë) dhe minimumet lokale strikte
-  - `exhaustive` – gjitha gjendjet (vetëm instanca të vogla);
-    `sample` – 2000 gjendje të rastit (instanca më të mëdha).
+  - `exhaustive_landscape` – të gjitha gjendjet (vetëm instanca të vogla);
+    `sample_landscape` – 2000 gjendje të rastit (instanca më të mëdha).
 - **Rezultat shembull** (2 grupe × 2, 2 javë, 576 gjendje):
   384 gjendje me f=0, 192 me f=2; 384 minimume globale, asnjë minimum lokal
   strikt → landscape me **plateau** të mëdha (shumë gjendje të barabarta,
@@ -80,7 +79,7 @@ shumë më e vogël pa humbur zgjidhje.
 | Javë | Rezultat |
 |---|---|
 | 3–5 | zgjidhje menjëherë (<0.01s) |
-| 7, 9, 10 | timeout 20s – DFS i painformuar nuk mjafton |
+| 7, 9, 10 | timeout 30s – DFS i painformuar nuk mjafton |
 
 Instanca e vogël 3×3, 4 javë gjendet me 28 nyje. Instanca 2×2 me 4 javë
 është e pamundur – DFS e provon duke eksploruar gjithë hapësirën.
