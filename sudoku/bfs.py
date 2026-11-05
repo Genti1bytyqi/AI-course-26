@@ -12,6 +12,7 @@ import time
 from collections import deque
 from model import candidates, is_solved
 
+# Statistika që i lexon main.py
 nodes = 0          # grida të marra nga radha
 dead_ends = 0      # degë të prera
 max_queue = 0      # madhësia maksimale e radhës (memoria e BFS)
@@ -39,6 +40,7 @@ def bfs(grid, max_seconds=60, max_size=2_000_000):
     start = time.time()
     queue = deque([tuple(grid)])
 
+    # Cikli kryesor: gridi më i vjetër del i pari nga radha
     while queue:
         max_queue = max(max_queue, len(queue))
         if time.time() - start > max_seconds or len(queue) > max_size:
@@ -56,6 +58,7 @@ def bfs(grid, max_seconds=60, max_size=2_000_000):
         if not values:                    # dead end -> backtrack
             dead_ends += 1
             continue
+        # Çdo vlerë e lejuar krijon një grid fëmijë në fund të radhës
         for v in values:
             child = list(current)
             child[cell] = v

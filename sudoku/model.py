@@ -8,6 +8,7 @@
 #             f = 0 -> Sudoku i zgjidhur
 # Gridi është listë me 81 numra, 0 = bosh.
 
+# Indekset e qelizave për 9 rreshta, 9 kolona dhe 9 kuti (27 njësi)
 ROWS = [[r * 9 + c for c in range(9)] for r in range(9)]
 COLS = [[r * 9 + c for r in range(9)] for c in range(9)]
 BOXES = [[(br * 3 + r) * 9 + bc * 3 + c for r in range(3) for c in range(3)]
@@ -26,6 +27,7 @@ PUZZLES = {
 }
 
 
+# Teksti -> lista me 81 numra ('.' dhe '0' janë bosh)
 def parse(text):
     digits = [0 if ch in ".0" else int(ch) for ch in text if ch in "0123456789."]
     assert len(digits) == 81, "duhen 81 qeliza"
@@ -38,14 +40,17 @@ def candidates(grid, i):
     return [v for v in range(1, 10) if v not in used]
 
 
+# f: për çdo njësi sa shifra mungojnë
 def objective(grid):
     return sum(9 - len({grid[i] for i in u if grid[i]}) for u in UNITS)
 
 
+# E zgjidhur: f = 0 dhe asnjë qelizë bosh
 def is_solved(grid):
     return objective(grid) == 0 and all(grid)
 
 
+# Printon gridin me ndarje për kutitë 3x3
 def print_grid(grid):
     for r in range(9):
         if r and r % 3 == 0:

@@ -13,6 +13,7 @@ from math import factorial
 from model import BOXES, objective
 
 
+# Gjendje e rastit: çdo kuti mbushet me shifrat që i mungojnë
 def random_state(puzzle, rnd):
     grid = list(puzzle)
     for box in BOXES:
@@ -25,6 +26,7 @@ def random_state(puzzle, rnd):
     return grid
 
 
+# Të gjithë fqinjët: këmbime të qelizave të lira brenda kutisë
 def neighbours(puzzle, grid):
     result = []
     for box in BOXES:
@@ -52,6 +54,7 @@ def hill_climb(puzzle, grid):
     return f
 
 
+# Madhësia e hapësirës: shumëzimi i (qeliza të lira)! për çdo kuti
 def space_size(puzzle):
     total = 1
     for box in BOXES:
@@ -59,6 +62,7 @@ def space_size(puzzle):
     return total
 
 
+# Për çdo mostër matim f, plateau dhe ku ndalon hill climbing
 def landscape(puzzle, samples=200, seed=0):
     rnd = random.Random(seed)
     start_f = []
@@ -73,6 +77,7 @@ def landscape(puzzle, samples=200, seed=0):
         end = hill_climb(puzzle, grid)
         end_f[end] = end_f.get(end, 0) + 1
 
+    # Përmbledhja e rezultateve
     print("Mostra:", samples)
     print("Madhësia e hapësirës:", space_size(puzzle))
     print("Fqinjë për gjendje:", len(nbs))
