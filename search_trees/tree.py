@@ -12,6 +12,7 @@
 from collections import deque
 
 
+# Nyja e pemës së kërkimit
 class Node:
     def __init__(self, state, parent=None, action=None):
         self.state = state
@@ -50,9 +51,11 @@ def build_tree(problem, max_depth):
     queue = deque([root])
     while queue:
         node = queue.popleft()
+        # Gjendje e përsëritur në degë: e shënojmë dhe s'e zgjerojmë
         if node.in_ancestors():
             node.repeated = True
             continue
+        # Ndalojmë te limiti i thellësisë ose te qëllimi
         if node.depth == max_depth or problem.is_goal(node.state):
             continue
         queue.extend(node.expand(problem))
@@ -61,6 +64,7 @@ def build_tree(problem, max_depth):
 
 def print_tree(problem, node, prefix="", last=True):
     """Printon pemën si strukturë direktoriumesh."""
+    # Teksti i nyjes: veprimi, gjendja dhe shënimet
     label = problem.show(node.state)
     if node.action is not None:
         label = "[" + node.action + "] " + label
@@ -69,6 +73,7 @@ def print_tree(problem, node, prefix="", last=True):
     if node.repeated:
         label += "  (përsëritje)"
 
+    # Rrënja printohet pa degë, të tjerat me ├── ose └──
     if node.parent is None:
         print(label)
     else:
@@ -104,6 +109,7 @@ def bfs(problem):
     while queue:
         node = queue.popleft()
         expanded += 1
+        # Qëllimin e testojmë kur krijohet fëmija, që të ndalojmë më herët
         for child in node.expand(problem):
             if child.state in visited:
                 continue
@@ -118,11 +124,13 @@ def dfs(problem):
     """Depth-First Search (backtracking): shko thellë, kthehu kur s'ka fëmijë.
     Kthen (nyja_qëllim, nyje_të_zgjeruara)."""
     expanded = 0
+    # Stack (LIFO) e çon kërkimin në thellësi
     stack = [Node(problem.initial)]
     while stack:
         node = stack.pop()
         if problem.is_goal(node.state):
             return node, expanded
+        # Cikël në degë: kjo nyje s'zgjerohet
         if node.in_ancestors():
             continue
         expanded += 1
@@ -130,6 +138,7 @@ def dfs(problem):
     return None, expanded
 
 
+# Printon hapat e zgjidhjes nga fillimi deri te qëllimi
 def print_solution(problem, goal, expanded):
     if goal is None:
         print("S'u gjet zgjidhje. Nyje të zgjeruara:", expanded)

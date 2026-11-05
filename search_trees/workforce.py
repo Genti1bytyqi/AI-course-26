@@ -17,6 +17,7 @@
 # Qëllimi  : të 7·n ditët e caktuara dhe të gjitha kufizimet e plotësuara
 # Thellësia e pemës = 7·n (çdo nivel = një ditë)
 
+# Ndërrimet, ditët e javës dhe kufijtë e blloqeve
 SHIFTS = ["D", "N", "-"]
 DAYS = ["Hë", "Ma", "Më", "En", "Pr", "Sh", "Di"]
 MIN_WORK, MAX_WORK = 2, 5
@@ -37,6 +38,7 @@ def blocks(seq):
     return result
 
 
+# Kontrollon kufizimet 2, 3 dhe 4 mbi vargun (të plotë ose të paplotë)
 def sequence_ok(seq, cyclic=False):
     if cyclic:
         # rrotullojmë vargun që të fillojë në fillim të një blloku,
@@ -49,10 +51,12 @@ def sequence_ok(seq, cyclic=False):
     else:
         pairs = zip(seq, seq[1:])
 
+    # Kufizimi 2: pas N s'mund të vijë D
     for a, b in pairs:
         if a == "N" and b == "D":
             return False
 
+    # Kufizimet 3 dhe 4: gjatësia e çdo blloku
     runs = blocks(seq)
     for i, run in enumerate(runs):
         if run[0] == "-":
@@ -68,6 +72,7 @@ def sequence_ok(seq, cyclic=False):
     return True
 
 
+# Problemi për pemën e kërkimit (i njëjti interfejs si te 8-Puzzle)
 class Workforce:
     def __init__(self, employees=3, demand=DEMAND):
         self.employees = employees
@@ -79,6 +84,7 @@ class Workforce:
         """Sa herë është caktuar shift në këtë ditë të javës (në të gjitha javët)."""
         return sum(1 for i in range(day, len(state), 7) if state[i] == shift)
 
+    # Sa herë kërkohet ky ndërrim në këtë ditë
     def needed(self, day, shift):
         d, n = self.demand[day]
         return {"D": d, "N": n, "-": self.employees - d - n}[shift]
@@ -88,12 +94,14 @@ class Workforce:
             return []
         day = len(state) % 7
         result = []
+        # Mbajmë vetëm ndërrimet e lejuara, kështu dega pritet herët
         for shift in SHIFTS:
             if self.count(state, day, shift) >= self.needed(day, shift):
                 continue                         # kjo ditë e ka mjaft këtë ndërrim
             new = state + shift
             if not sequence_ok(new):
                 continue
+            # Në ditën e fundit kontrollojmë edhe kalimin ciklik
             if len(new) == self.length and not sequence_ok(new, cyclic=True):
                 continue
             week = len(state) // 7 + 1
@@ -108,6 +116,7 @@ class Workforce:
         return "|".join(weeks) if state else "(bosh)"
 
 
+# Printon orarin si tabelë, një rresht për javë
 def print_schedule(state):
     print("Java  " + " ".join(DAYS))
     for w in range(0, len(state), 7):
