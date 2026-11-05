@@ -128,13 +128,3 @@ Java  Hë Ma Më En Pr Sh Di
 - **RWS:** s'ka "rrugë më të shkurtër" – çdo zgjidhje është në thellësinë 21.
   BFS duhet të kalojë të gjitha nivelet para se të arrijë te 21 (12 993 nyje);
   DFS shkon direkt poshtë dhe kthehet mbrapa vetëm kur pritet dega (86 nyje).
-
-## Pyetje të mundshme në mbrojtje
-- **Ç'dallim ka pema nga grafi?** Pema mund ta ketë të njëjtën gjendje në shumë
-  nyje; grafi e ka çdo gjendje një herë.
-- **Si e shmang pemën e pafundme?** Nuk e zgjeroj nyjen nëse gjendja e saj
-  është te një paraardhës (`in_ancestors`), dhe/ose me limit thellësie.
-- **Kompleksiteti?** BFS: kohë dhe memorie O(b^d). DFS: kohë O(b^m), memorie O(b·m)
-  (b = degëzimi, d = thellësia e zgjidhjes, m = thellësia maksimale).
-- **Pse disa 8-Puzzle s'kanë zgjidhje?** Çdo lëvizje e ruan paritetin e
-  inversioneve, prandaj nga tek s'arrihet në çift (qëllimi ka 0).

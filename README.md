@@ -8,7 +8,7 @@ Detyrat semestrale në AI – Python 3, pa librari të jashtme.
 | 3 | Latin Square | IDDFS dhe backtracking | [latin_square/](latin_square/) |
 | 4 | Search Trees: 8-Puzzle, Missionaries and Cannibals, Rotating Workforce Scheduling | Search Tree, BFS, DFS | [search_trees/](search_trees/) |
 
-Çdo folder ka `README.md` me modelin, rezultatet dhe pyetje për mbrojtje.
+Çdo folder ka `README.md` me modelin dhe rezultatet.
 
 ```
 cd <folderi>
