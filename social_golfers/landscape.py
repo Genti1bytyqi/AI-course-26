@@ -14,6 +14,7 @@ from itertools import permutations, product
 from model import objective
 
 
+# Të gjithë fqinjët: çdo këmbim i dy lojtarëve brenda një jave
 def neighbours(problem, state):
     n = problem.players
     result = []
@@ -27,6 +28,7 @@ def neighbours(problem, state):
     return result
 
 
+# Kalojmë të gjitha gjendjet dhe ruajmë f për secilën
 def exhaustive_landscape(problem):
     weeks = list(permutations(range(problem.players)))
     value = {}
@@ -34,6 +36,7 @@ def exhaustive_landscape(problem):
         state = [p for week in combo for p in week]
         value[tuple(state)] = objective(problem, state)
 
+    # Krahasojmë çdo gjendje me fqinjët për të gjetur minimumet
     best = min(value.values())
     stats = {"gjendje": len(value), "f": {}, "min_global": 0,
              "min_lokal": 0, "min_lokal_strikt": 0, "f_min": best}
@@ -49,6 +52,7 @@ def exhaustive_landscape(problem):
     return stats
 
 
+# Për instanca të mëdha: gjendje të rastit, seed fiks që rezultati të përsëritet
 def sample_landscape(problem, samples=2000, seed=0):
     rnd = random.Random(seed)
     stats = {"mostra": samples, "f": {}, "min_lokal": 0}
@@ -65,6 +69,7 @@ def sample_landscape(problem, samples=2000, seed=0):
     return stats
 
 
+# Printon statistikat e landscape
 def print_stats(stats):
     for key, value in stats.items():
         if key == "f":

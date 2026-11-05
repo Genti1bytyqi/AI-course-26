@@ -14,6 +14,7 @@
 from itertools import combinations
 
 
+# Të dhënat e instancës dhe llogaritja e pozicionit të çdo vendi
 class Problem:
     def __init__(self, groups, size, weeks):
         self.groups = groups
@@ -35,6 +36,7 @@ def groups_of(problem, assignment):
     return [assignment[i:i + size] for i in range(0, problem.slots, size)]
 
 
+# Numërojmë sa herë takohet çdo çift; çdo takim shtesë e rrit f për 1
 def objective(problem, assignment):
     meetings = {}
     for group in groups_of(problem, assignment):
@@ -43,6 +45,7 @@ def objective(problem, assignment):
     return sum(c - 1 for c in meetings.values() if c > 1)
 
 
+# Zgjidhja vlen nëse çdo javë i ka të gjithë lojtarët (C1) dhe f = 0 (C2)
 def is_valid(problem, assignment):
     n = problem.players
     for w in range(problem.weeks):
@@ -51,6 +54,7 @@ def is_valid(problem, assignment):
     return objective(problem, assignment) == 0   # C2
 
 
+# Printon orarin, një rresht për çdo javë
 def print_schedule(problem, assignment):
     groups = groups_of(problem, assignment)
     for w in range(problem.weeks):

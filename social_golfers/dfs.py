@@ -12,6 +12,7 @@
 import time
 from model import is_valid
 
+# Statistika që i lexon main.py
 nodes = 0
 timed_out = False
 
@@ -33,20 +34,24 @@ def dfs(problem, max_seconds=None):
             if a != b and a // size == b // size:
                 met[a][b] = True
 
+    # Rekursioni: mbush vendin i dhe vazhdon me i + 1
     def solve(i):
         global nodes, timed_out
         if i == problem.slots:
             return True               # të gjitha vendet plot -> zgjidhje
         nodes += 1
+        # Koha kontrollohet çdo 1000 nyje, jo në çdo nyje
         if max_seconds and nodes % 1000 == 0 and time.time() - start > max_seconds:
             timed_out = True
             return False
 
+        # Ku ndodhet vendi i dhe kush është vendosur tashmë këtë javë
         w, g, s = problem.slot_to_pos(i)
         week_start = w * n
         group_start = week_start + g * size
         used_in_week = assignment[week_start:i]
 
+        # Provojmë çdo lojtar; kontrollet hedhin ata që s'vlejnë
         for p in range(n):
             if p in used_in_week:                          # C1
                 continue
@@ -58,6 +63,7 @@ def dfs(problem, max_seconds=None):
             if any(met[p][q] for q in mates):              # C2
                 continue
 
+            # Vendosim lojtarin, shënojmë takimet dhe shkojmë më thellë
             assignment[i] = p
             for q in mates:
                 met[p][q] = met[q][p] = True
