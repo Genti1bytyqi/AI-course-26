@@ -12,6 +12,7 @@ from itertools import permutations, product
 from model import objective
 
 
+# Gjeneron të gjitha gjendjet: rreshti 1 fiks, të tjerët permutacione
 def all_states(n):
     first_row = list(range(1, n + 1))
     rows = [list(p) for p in permutations(range(1, n + 1))]
@@ -19,6 +20,7 @@ def all_states(n):
         yield [first_row] + [list(r) for r in other_rows]
 
 
+# Fqinjët: këmbime në rreshtat 2..n (rreshti 1 s'preket)
 def neighbours(grid):
     n = len(grid)
     result = []
@@ -31,6 +33,7 @@ def neighbours(grid):
     return result
 
 
+# Kalojmë çdo gjendje dhe numërojmë minimumet
 def landscape(n):
     total = 0
     global_min = 0
@@ -49,6 +52,7 @@ def landscape(n):
             if len(better) == 0:
                 local_min += 1
 
+    # Rezultatet
     print("Numri i gjendjeve:", total)
     print("Vlerat e f (f: sa gjendje):", dict(sorted(f_count.items())))
     print("Minimume globale (f = 0):", global_min)

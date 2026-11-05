@@ -7,6 +7,7 @@
 #             f = 0 -> katror latin i saktë
 
 
+# Krijon gridin bosh me rreshtin e parë të mbushur
 def create_grid(n):
     grid = [[0] * n for _ in range(n)]
     grid[0] = list(range(1, n + 1))   # rreshti i parë fiks: 1 2 ... n
@@ -35,6 +36,7 @@ def find_empty(grid):
     return None
 
 
+# f: numrat që mungojnë në çdo rresht dhe në çdo kolonë
 def objective(grid):
     n = len(grid)
     f = 0
@@ -47,6 +49,7 @@ def objective(grid):
     return f
 
 
+# Printon gridin rresht pas rreshti
 def print_grid(grid):
     for row in grid:
         print(" ".join(str(v) for v in row))

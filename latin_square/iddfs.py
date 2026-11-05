@@ -6,6 +6,7 @@
 
 from model import is_valid, find_empty, create_grid
 
+# Numëron nyjet e të gjitha iteracioneve
 nodes = 0
 
 
@@ -22,6 +23,7 @@ def dls(grid, depth, limit):
 
     row, col = empty
     n = len(grid)
+    # Provojmë vlerat e lejuara për qelizën bosh
     for value in range(1, n + 1):
         if is_valid(grid, row, col, value):
             grid[row][col] = value
@@ -31,6 +33,7 @@ def dls(grid, depth, limit):
     return False
 
 
+# Rrisim limitin derisa DLS të gjejë grid të plotë
 def iddfs(n):
     max_depth = n * n - n    # qelizat bosh (rreshti i parë është fiks)
     for limit in range(max_depth + 1):
