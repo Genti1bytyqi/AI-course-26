@@ -1,14 +1,14 @@
-"""Formulation A: incremental (constructive) search.
+"""Formulimi A: kërkimi inkremental (konstruktiv).
 
-State   : tuple of columns for rows 0..k-1, every queen on a free, non-attacked square.
-Start   : () - empty board.
-Action  : place a queen in row k on a free square not attacked by rows 0..k-1.
-Cost    : 1 per queen, so g(state) = k.
-Goal    : k = N.
+Gjendja : tuple me kolonat për rreshtat 0..k-1, çdo mbretëreshë në katror të lirë e të pasulmuar.
+Fillimi : () - tabelë bosh.
+Veprimi : vendos një mbretëreshë në rreshtin k në një katror të lirë që nuk sulmohet nga rreshtat 0..k-1.
+Kostoja : 1 për mbretëreshë, kështu g(gjendja) = k.
+Qëllimi : k = N.
 
-Every goal sits at depth N, so the true remaining cost is
-    h*(s) = N - k  if s can be completed,   h*(s) = inf  otherwise.
-A heuristic is admissible here iff h(s) <= N - k for every completable s.
+Çdo qëllim ndodhet në thellësinë N, kështu kostoja e vërtetë e mbetur është
+    h*(s) = N - k  nëse s mund të plotësohet,   h*(s) = inf  përndryshe.
+Një heuristikë është e pranueshme këtu vetëm nëse h(s) <= N - k për çdo s që mund të plotësohet.
 """
 from __future__ import annotations
 
@@ -43,30 +43,30 @@ class IncrementalProblem:
             yield s + (c,), 1
 
     def domains(self, s: tuple[int, ...]) -> list[list[int]]:
-        """Still-available columns for every row that has no queen yet."""
+        """Kolonat ende të disponueshme për çdo rresht që nuk ka ende mbretëreshë."""
         cols, d1, d2 = self._attacked(s)
         return [self._domain(r, cols, d1, d2) for r in range(len(s), self.n)]
 
 
-# ------------------------------------------------------------------ heuristics
+# ------------------------------------------------------------------ heuristikat
 
 def h1_remaining(p: IncrementalProblem, s) -> float:
-    """Queens still to place. Admissible and consistent, but f = N everywhere."""
+    """Mbretëreshat që mbeten për t'u vendosur. E pranueshme dhe konsistente, por f = N kudo."""
     return p.n - len(s)
 
 
 def h2_dead_end(p: IncrementalProblem, s) -> float:
-    """inf if some empty row has no available square (forward checking), else N - k."""
+    """inf nëse ndonjë rresht bosh nuk ka katror të disponueshëm (forward checking), përndryshe N - k."""
     if any(not d for d in p.domains(s)):
         return INF
     return p.n - len(s)
 
 
 def h3_constrainedness(p: IncrementalProblem, s) -> float:
-    """Sum over empty rows of N / |domain|. Each term >= 1, so h >= N - k: NOT admissible.
+    """Shuma mbi rreshtat bosh e N / |domeni|. Çdo term >= 1, kështu h >= N - k: JO e pranueshme.
 
-    Rows with few options cost more, so the search prefers placements that keep
-    the rest of the board open (least-constraining-value idea)."""
+    Rreshtat me pak mundësi kushtojnë më shumë, kështu kërkimi preferon vendosjet që e mbajnë
+    pjesën tjetër të tabelës të hapur (ideja e vlerës më pak kufizuese)."""
     total = 0.0
     for d in p.domains(s):
         if not d:
@@ -76,8 +76,8 @@ def h3_constrainedness(p: IncrementalProblem, s) -> float:
 
 
 def h4_lost_squares(p: IncrementalProblem, s) -> float:
-    """(N - k) * (1 + lost / free), where 'lost' counts free squares in empty rows
-    that are now attacked. Overestimates as soon as a square is lost: NOT admissible."""
+    """(N - k) * (1 + humbur / lirë), ku 'humbur' numëron katrorët e lirë në rreshtat bosh
+    që tani janë të sulmuar. Mbivlerëson sapo humbet një katror: JO e pranueshme."""
     doms = p.domains(s)
     if any(not d for d in doms):
         return INF
@@ -89,7 +89,7 @@ def h4_lost_squares(p: IncrementalProblem, s) -> float:
 
 
 def _perfect_row_column_matching(domains: list[list[int]]) -> bool:
-    """Can every empty row get its own column? (Kuhn's augmenting paths.)"""
+    """A mund të marrë çdo rresht bosh kolonën e vet? (rrugët shtuese të Kuhn-it)."""
     owner: dict[int, int] = {}
 
     def augment(i: int, seen: set[int]) -> bool:
@@ -104,18 +104,18 @@ def _perfect_row_column_matching(domains: list[list[int]]) -> bool:
 
     for i in sorted(range(len(domains)), key=lambda i: len(domains[i])):
         if not augment(i, set()):
-            return False  # a row that cannot be augmented now never will be
+            return False  # një rresht që nuk mund të shtohet tani nuk do të shtohet kurrë
     return True
 
 
 def h5_hall(p: IncrementalProblem, s) -> float:
-    """PROPOSED ADMISSIBLE heuristic: N - k, or inf if the empty rows cannot be matched
-    one-to-one to distinct available columns (Hall's condition fails).
+    """HEURISTIKA E PRANUESHME E PROPOZUAR: N - k, ose inf nëse rreshtat bosh nuk mund t'u
+    çiftohen një-me-një kolonave të ndryshme të disponueshme (kushti i Hall-it dështon).
 
-    This is a relaxation: it keeps the row/column rule and ignores the diagonals between
-    the queens still to place. If the real problem can be completed, the relaxation can be
-    too, so h5 never returns inf for a completable state and h5 <= h*. It catches every
-    dead end that h2 catches, plus "two rows fighting over one column" dead ends."""
+    Ky është një relaksim: mban rregullin rresht/kolonë dhe injoron diagonalet mes mbretëreshave
+    që ende duhen vendosur. Nëse problemi real mund të plotësohet, edhe relaksimi mundet, kështu
+    h5 nuk kthen kurrë inf për një gjendje që mund të plotësohet dhe h5 <= h*. Kap çdo rrugë pa
+    krye që kap h2, plus rrugët pa krye ku "dy rreshta luftojnë për një kolonë"."""
     doms = p.domains(s)
     if any(not d for d in doms):
         return INF

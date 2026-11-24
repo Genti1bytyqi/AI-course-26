@@ -1,4 +1,4 @@
-"""Command line interface.
+"""Ndërfaqja e komandave.
 
     python -m bqueens solve instances/example_4.lp
     python -m bqueens solve FILE --formulation repair --heuristic h_matching --seed 3

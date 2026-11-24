@@ -1,8 +1,8 @@
-"""Experiments behind the report. Writes CSV files and results/summary.md.
+"""Eksperimentet e raportit. Shkruan skedarë CSV dhe results/summary.md.
 
-Experiment 1 - Formulation A: BFS, DFS, UCS and A* with every heuristic.
-Experiment 2 - Formulation B: A* minimum-move repair, optimal cost vs. heuristic.
-Experiment 3 - Exact admissibility check of every heuristic on small boards.
+Eksperimenti 1 - Formulimi A: BFS, DFS, UCS dhe A* me secilën heuristikë.
+Eksperimenti 2 - Formulimi B: riparimi me A* me numër minimal lëvizjesh, kostoja optimale sipas heuristikës.
+Eksperimenti 3 - Kontrolli i saktë i pranueshmërisë së secilës heuristikë në tabela të vogla.
 """
 from __future__ import annotations
 
@@ -82,7 +82,7 @@ def experiment_exact(sizes, density, seeds):
     return admissibility.merge(inc), admissibility.merge(rep)
 
 
-# ------------------------------------------------------------------ reporting
+# ------------------------------------------------------------------ raportimi
 
 def _write_csv(path: Path, rows: list[dict]) -> None:
     with path.open("w", newline="") as f:
@@ -123,7 +123,7 @@ def summarize_incremental(rows: list[dict]) -> str:
         ["algorithm", "runs", "solved", "proved unsolvable", "hit limit",
          "mean expanded", "median expanded", "mean ms"], body))
 
-    # expanded nodes by board size, only runs that finished
+    # nyjet e zgjeruara sipas madhësisë së tabelës, vetëm ekzekutimet që përfunduan
     sizes = sorted({r["n"] for r in rows})
     body = []
     for a in algs:

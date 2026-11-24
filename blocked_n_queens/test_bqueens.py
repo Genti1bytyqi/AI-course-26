@@ -1,4 +1,4 @@
-"""Run with:  python3 -m unittest -v"""
+"""Ekzekutimi:  python3 -m unittest -v"""
 import unittest
 
 from bqueens import admissibility, incremental, repair
@@ -63,7 +63,7 @@ class IncrementalTests(unittest.TestCase):
         self.assertFalse(astar(p, lambda s: incremental.h5_hall(p, s)).solved)
 
     def test_hall_catches_column_dead_end(self):
-        # rows 1 and 2 can only use column 0 -> h2 misses it, h5 catches it
+        # rreshtat 1 dhe 2 mund të përdorin vetëm kolonën 0 -> h2 nuk e kap, h5 e kap
         blocked = {(r, c) for r in (1, 2) for c in range(1, 6)}
         p = incremental.IncrementalProblem(Instance(6, frozenset(blocked)))
         self.assertEqual(incremental.h2_dead_end(p, ()), 6)
@@ -82,7 +82,7 @@ class RepairTests(unittest.TestCase):
         self.assertEqual(repair.conflict_pairs((0, 0, 2)), [(0, 1), (0, 2)])
 
     def test_heuristics_on_example(self):
-        s = (0, 0, 0, 0)  # all queens in one column: 6 pairs, 4 queens, matching 2
+        s = (0, 0, 0, 0)  # të gjitha mbretëreshat në një kolonë: 6 çifte, 4 mbretëresha, çiftimi 2
         p = repair.RepairProblem(Instance(4, frozenset()), s)
         self.assertEqual(repair.h_pairs(p, s), 6)
         self.assertEqual(repair.h_conflicted(p, s), 4)
@@ -102,7 +102,7 @@ class RepairTests(unittest.TestCase):
             self.assertEqual(violations(inst, res.goal), [])
 
     def test_pairs_heuristic_overestimates(self):
-        # all four queens in one column: K4 conflict graph, 6 pairs, but 3 moves suffice
+        # të katër mbretëreshat në një kolonë: grafi i konflikteve K4, 6 çifte, por mjaftojnë 3 lëvizje
         inst = Instance(4, frozenset())
         s = (1, 1, 1, 1)
         p = repair.RepairProblem(inst, s)

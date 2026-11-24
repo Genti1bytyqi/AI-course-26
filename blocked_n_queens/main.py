@@ -1,7 +1,7 @@
-"""Blocked N-Queens demo.
+"""Demo e Blocked N-Queens.
 
-    python3 main.py              # solve the example instance with every method
-    python3 main.py <args...>    # same as: python3 -m bqueens <args...>
+    python3 main.py              # zgjidh instancën shembull me çdo metodë
+    python3 main.py <args...>    # njësoj si: python3 -m bqueens <args...>
 """
 import sys
 

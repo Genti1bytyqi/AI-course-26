@@ -1,13 +1,13 @@
-"""Formulation B: complete-state (repair) search.
+"""Formulimi B: kërkimi me gjendje të plotë (riparimi).
 
-State   : tuple of N columns, one queen per row, each on a free square. Conflicts allowed.
-Start   : a given (e.g. random) placement.
-Action  : move one queen to another free square in the same row.
-Cost    : 1 per move.
-Goal    : no two queens attack each other.
+Gjendja : tuple me N kolona, një mbretëreshë për rresht, secila në katror të lirë. Konfliktet lejohen.
+Fillimi : një vendosje e dhënë (p.sh. e rastësishme).
+Veprimi : lëviz një mbretëreshë në një katror tjetër të lirë në të njëjtin rresht.
+Kostoja : 1 për lëvizje.
+Qëllimi : asnjë çift mbretëreshash nuk sulmohet.
 
-A* returns the MINIMUM number of moves that turns the start placement into a solution.
-Here path costs really differ, so admissibility decides whether that answer is optimal.
+A* kthen numrin MINIMAL të lëvizjeve që e kthejnë vendosjen fillestare në zgjidhje.
+Këtu kostot e rrugëve ndryshojnë vërtet, kështu pranueshmëria vendos nëse përgjigjja është optimale.
 """
 from __future__ import annotations
 
@@ -18,7 +18,7 @@ from .instance import Instance
 
 
 def conflict_pairs(s: tuple[int, ...]) -> list[tuple[int, int]]:
-    """Pairs of rows (i, j), i < j, whose queens share a column or a diagonal."""
+    """Çiftet e rreshtave (i, j), i < j, mbretëreshat e të cilëve ndajnë kolonë ose diagonale."""
     n = len(s)
     return [
         (i, j)
@@ -56,7 +56,7 @@ class RepairProblem:
 
 
 def random_start(inst: Instance, seed: int) -> tuple[int, ...] | None:
-    """Random queen on a free square in each row; None if some row is fully blocked."""
+    """Mbretëreshë e rastësishme në një katror të lirë në çdo rresht; None nëse një rresht është krejt i bllokuar."""
     rng = random.Random(seed)
     start = []
     for r in range(inst.n):
@@ -67,22 +67,22 @@ def random_start(inst: Instance, seed: int) -> tuple[int, ...] | None:
     return tuple(start)
 
 
-# ------------------------------------------------------------------ heuristics
+# ------------------------------------------------------------------ heuristikat
 
 def h0_zero(p: RepairProblem, s) -> float:
-    """h = 0: A* becomes Uniform-Cost Search. Reference for the true optimum."""
+    """h = 0: A* bëhet Uniform-Cost Search. Referenca për optimumin e vërtetë."""
     return 0
 
 
 def h_pairs(p: RepairProblem, s) -> float:
-    """Number of attacking pairs. NOT admissible: moving one queen that attacks
-    k others removes k pairs with a single move."""
+    """Numri i çifteve që sulmohen. JO e pranueshme: lëvizja e një mbretëreshe që sulmon
+    k të tjera heq k çifte me një lëvizje të vetme."""
     return len(conflict_pairs(s))
 
 
 def h_conflicted(p: RepairProblem, s) -> float:
-    """Number of queens involved in at least one conflict. NOT admissible: two queens
-    attacking one third are both fixed by moving that third queen (3 > 1)."""
+    """Numri i mbretëreshave në të paktën një konflikt. JO e pranueshme: dy mbretëresha që sulmojnë
+    një të tretë rregullohen të dyja duke lëvizur atë të tretën (3 > 1)."""
     rows = set()
     for i, j in conflict_pairs(s):
         rows.add(i)
@@ -91,15 +91,15 @@ def h_conflicted(p: RepairProblem, s) -> float:
 
 
 def h_matching(p: RepairProblem, s) -> float:
-    """PROPOSED ADMISSIBLE heuristic: size of a matching in the conflict graph.
+    """HEURISTIKA E PRANUESHME E PROPOZUAR: madhësia e një çiftimi në grafin e konflikteve.
 
-    Conflict graph: one vertex per queen, one edge per attacking pair.
-    * Every edge needs at least one of its two queens to move -> the set of moved queens
-      is a vertex cover, so  optimal moves >= minimum vertex cover.
-    * Edges of a matching share no vertex, so each needs its own moved queen ->
-      minimum vertex cover >= |any matching|.
-    Hence |matching| <= h*(s). We build a maximal matching greedily, taking edges whose
-    end points have the lowest degree first (this tends to give a larger matching)."""
+    Grafi i konflikteve: një kulm për çdo mbretëreshë, një brinjë për çdo çift që sulmohet.
+    * Çdo brinjë kërkon që të paktën njëra nga dy mbretëreshat të lëvizë -> bashkësia e
+      mbretëreshave të lëvizura është mbulim kulmesh, kështu  lëvizjet optimale >= mbulimi minimal.
+    * Brinjët e një çiftimi nuk ndajnë kulme, kështu secila kërkon mbretëreshën e vet të lëvizur ->
+      mbulimi minimal i kulmeve >= |çdo çiftim|.
+    Pra |çiftimi| <= h*(s). Çiftimin maksimal e ndërtojmë në mënyrë lakmitare, duke marrë fillimisht
+    brinjët me skaje me shkallë më të ulët (kjo zakonisht jep çiftim më të madh)."""
     pairs = conflict_pairs(s)
     if not pairs:
         return 0

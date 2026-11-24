@@ -1,9 +1,9 @@
-"""Blocked N-Queens instances: parsing, generation, output and validation.
+"""Instancat e Blocked N-Queens: leximi, gjenerimi, shkrimi i daljes dhe validimi.
 
-Coordinates are 0-based internally. The ASP competition format is 1-based:
-    num(1). ... num(N).   -> board size N
-    block(i,j).           -> square (row i, column j) is blocked
-A solution is written as queen(i,j). facts.
+Brenda programit koordinatat fillojnë nga 0. Formati i garës ASP fillon nga 1:
+    num(1). ... num(N).   -> madhësia e tabelës N
+    block(i,j).           -> katrori (rreshti i, kolona j) është i bllokuar
+Zgjidhja shkruhet si fakte queen(i,j).
 """
 from __future__ import annotations
 
@@ -33,7 +33,7 @@ class Instance:
         return len(self.blocked) / (self.n * self.n)
 
 
-# ---------------------------------------------------------------- parsing / output
+# ---------------------------------------------------------------- leximi / dalja
 
 def parse_asp(text: str, name: str = "instance") -> Instance:
     nums = [int(x) for x in _NUM.findall(text)]
@@ -61,12 +61,12 @@ def to_asp(inst: Instance) -> str:
 
 
 def solution_to_asp(cols: tuple[int, ...]) -> str:
-    """cols[r] = column of the queen in row r."""
+    """cols[r] = kolona e mbretëreshës në rreshtin r."""
     return " ".join(f"queen({r + 1},{c + 1})." for r, c in enumerate(cols))
 
 
 def render(inst: Instance, cols: tuple[int, ...] = ()) -> str:
-    """Text board: Q = queen, # = blocked, . = free. Rows without a queen yet stay empty."""
+    """Tabela si tekst: Q = mbretëreshë, # = i bllokuar, . = i lirë. Rreshtat pa mbretëreshë mbeten bosh."""
     lines = []
     for r in range(inst.n):
         row = []
@@ -81,14 +81,14 @@ def render(inst: Instance, cols: tuple[int, ...] = ()) -> str:
     return "\n".join(lines)
 
 
-# ---------------------------------------------------------------- validation
+# ---------------------------------------------------------------- validimi
 
 def attacks(r1: int, c1: int, r2: int, c2: int) -> bool:
     return r1 == r2 or c1 == c2 or abs(r1 - r2) == abs(c1 - c2)
 
 
 def violations(inst: Instance, cols: tuple[int, ...]) -> list[str]:
-    """Empty list means cols is a valid blocked N-queens solution."""
+    """Lista bosh do të thotë që cols është zgjidhje e vlefshme e blocked N-queens."""
     errs = []
     if len(cols) != inst.n:
         errs.append(f"expected {inst.n} queens, got {len(cols)}")
@@ -104,10 +104,10 @@ def violations(inst: Instance, cols: tuple[int, ...]) -> list[str]:
     return errs
 
 
-# ---------------------------------------------------------------- generation
+# ---------------------------------------------------------------- gjenerimi
 
 def random_solution(n: int, rng: random.Random) -> tuple[int, ...]:
-    """A random plain N-queens solution (randomized backtracking with restarts)."""
+    """Një zgjidhje e rastësishme e N-queens të zakonshëm (backtracking i rastësishëm me rinisje)."""
     if n in (2, 3):
         raise ValueError(f"plain {n}-queens has no solution")
     while True:
@@ -139,10 +139,10 @@ def random_solution(n: int, rng: random.Random) -> tuple[int, ...]:
 
 
 def generate(n: int, density: float, seed: int, planted: bool = True) -> Instance:
-    """Random instance with about density * n^2 blocked squares.
+    """Instancë e rastësishme me rreth density * n^2 katrorë të bllokuar.
 
-    planted=True keeps a hidden random solution free, so the instance is solvable.
-    planted=False blocks squares uniformly; the instance may have no solution.
+    planted=True e mban të lirë një zgjidhje të fshehtë të rastësishme, kështu instanca ka zgjidhje.
+    planted=False i bllokon katrorët në mënyrë uniforme; instanca mund të mos ketë zgjidhje.
     """
     rng = random.Random(seed)
     cells = [(r, c) for r in range(n) for c in range(n)]

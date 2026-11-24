@@ -1,8 +1,8 @@
-"""Exact h* on small boards, used to check every heuristic against the truth.
+"""h* e saktë në tabela të vogla, për të kontrolluar secilën heuristikë kundrejt së vërtetës.
 
-Formulation A: h*(s) = N - k if s can be completed, inf otherwise (found by DFS).
-Formulation B: moves are reversible, so h* for every state is the BFS distance
-from the set of all solutions (multi-source BFS over the whole state space).
+Formulimi A: h*(s) = N - k nëse s mund të plotësohet, inf përndryshe (gjendet me DFS).
+Formulimi B: lëvizjet janë të kthyeshme, kështu h* për çdo gjendje është distanca BFS
+nga bashkësia e të gjitha zgjidhjeve (BFS me shumë burime mbi gjithë hapësirën e gjendjeve).
 """
 from __future__ import annotations
 
@@ -19,13 +19,13 @@ from .search import INF
 class HeuristicCheck:
     heuristic: str
     claimed_admissible: bool
-    states: int = 0            # states with finite h*
+    states: int = 0            # gjendjet me h* të fundme
     overestimates: int = 0     # h > h*
     max_overestimate: float = 0
-    sum_ratio: float = 0       # sum of h/h* over states with h* > 0 (informedness)
+    sum_ratio: float = 0       # shuma e h/h* mbi gjendjet me h* > 0 (sa e informuar është)
     ratio_states: int = 0
-    dead_states: int = 0       # formulation A only: states with h* = inf
-    dead_detected: int = 0     # ... for which h = inf as well
+    dead_states: int = 0       # vetëm formulimi A: gjendjet me h* = inf
+    dead_detected: int = 0     # ... për të cilat edhe h = inf
 
     @property
     def mean_ratio(self) -> float:
@@ -42,16 +42,16 @@ class HeuristicCheck:
             self.max_overestimate = max(self.max_overestimate, h - hstar)
         if hstar > 0:
             self.ratio_states += 1
-            self.sum_ratio += min(h, 10 * hstar) / hstar  # cap inf/huge values
+            self.sum_ratio += min(h, 10 * hstar) / hstar  # kufizo vlerat inf/shumë të mëdha
 
 
-# ------------------------------------------------------------------ formulation A
+# ------------------------------------------------------------------ formulimi A
 
 def check_incremental(inst: Instance) -> list[HeuristicCheck]:
     p = incremental.IncrementalProblem(inst)
     completable: dict[tuple, bool] = {}
 
-    def visit(s: tuple) -> bool:  # explores the whole tree of reachable partial states
+    def visit(s: tuple) -> bool:  # eksploron gjithë pemën e gjendjeve të pjesshme të arritshme
         ok = p.is_goal(s)
         for child, _ in p.successors(s):
             ok = visit(child) or ok
@@ -68,7 +68,7 @@ def check_incremental(inst: Instance) -> list[HeuristicCheck]:
     return checks
 
 
-# ------------------------------------------------------------------ formulation B
+# ------------------------------------------------------------------ formulimi B
 
 def exact_repair_costs(inst: Instance, max_states: int = 2_000_000) -> dict[tuple, int]:
     free = [inst.free_columns(r) for r in range(inst.n)]

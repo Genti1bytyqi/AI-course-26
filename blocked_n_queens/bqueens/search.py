@@ -1,10 +1,10 @@
-"""Generic search algorithms: BFS, DFS (uninformed), UCS and A*.
+"""Algoritmet e përgjithshme të kërkimit: BFS, DFS (të painformuara), UCS dhe A*.
 
-A problem object must provide:
-    initial()            -> start state (hashable)
+Objekti i problemit duhet të ofrojë:
+    initial()            -> gjendja fillestare (hashable)
     is_goal(state)       -> bool
-    successors(state)    -> iterable of (child_state, step_cost)
-A heuristic is a function state -> float (math.inf means "goal unreachable").
+    successors(state)    -> iterable me (gjendja_fëmijë, kostoja_e_hapit)
+Heuristika është funksion gjendje -> float (math.inf do të thotë "qëllimi është i paarritshëm").
 """
 from __future__ import annotations
 
@@ -29,7 +29,7 @@ class SearchResult:
     cost: float | None = None
     expanded: int = 0
     generated: int = 0
-    pruned: int = 0  # children dropped because h = inf
+    pruned: int = 0  # fëmijët e hedhur sepse h = inf
     reopened: int = 0
     max_frontier: int = 0
     seconds: float = 0.0
@@ -56,10 +56,10 @@ def _done(res: SearchResult, t0: float, parent=None, goal=None, cost=None) -> Se
     return res
 
 
-# ------------------------------------------------------------------ uninformed
+# ------------------------------------------------------------------ të painformuara
 
 def bfs(problem, limit: int | None = None) -> SearchResult:
-    """Breadth-first graph search (goal test on generation). Optimal for unit costs."""
+    """Kërkim në gjerësi në graf (testi i qëllimit kur nyja gjenerohet). Optimal për kosto njësi."""
     t0, res = time.perf_counter(), SearchResult("BFS")
     s0 = problem.initial()
     parent, depth = {s0: None}, {s0: 0}
@@ -85,7 +85,7 @@ def bfs(problem, limit: int | None = None) -> SearchResult:
 
 
 def dfs(problem, limit: int | None = None) -> SearchResult:
-    """Depth-first graph search. Complete on finite spaces, not optimal in general."""
+    """Kërkim në thellësi në graf. I plotë në hapësira të fundme, jo optimal në përgjithësi."""
     t0, res = time.perf_counter(), SearchResult("DFS")
     s0 = problem.initial()
     parent, depth = {s0: None}, {s0: 0}
@@ -107,20 +107,20 @@ def dfs(problem, limit: int | None = None) -> SearchResult:
             if child not in closed and child not in parent:
                 parent[child], depth[child] = s, depth[s] + cost
                 children.append(child)
-        stack.extend(reversed(children))  # first successor is explored first
+        stack.extend(reversed(children))  # pasardhësi i parë eksplorohet i pari
         res.max_frontier = max(res.max_frontier, len(stack))
     return _done(res, t0)
 
 
-# ------------------------------------------------------------------ informed
+# ------------------------------------------------------------------ të informuara
 
 def best_first(problem, h: Heuristic, name: str, limit: int | None = None) -> SearchResult:
-    """A* graph search with f = g + h.
+    """Kërkim A* në graf me f = g + h.
 
-    * Ties on f are broken in favour of larger g (deeper nodes), then FIFO.
-    * Children with h = inf are pruned (they cannot reach a goal).
-    * A node is re-opened when a cheaper path to it is found, so A* stays optimal
-      with any admissible heuristic, even one that is not consistent.
+    * Barazimet në f zgjidhen në favor të g më të madh (nyjet më të thella), pastaj FIFO.
+    * Fëmijët me h = inf priten (nuk mund të arrijnë qëllimin).
+    * Një nyje rihapet kur gjendet një rrugë më e lirë drejt saj, kështu A* mbetet optimal
+      me çdo heuristikë të pranueshme, edhe me një që nuk është konsistente.
     """
     t0, res = time.perf_counter(), SearchResult(name)
     s0 = problem.initial()
@@ -141,7 +141,7 @@ def best_first(problem, h: Heuristic, name: str, limit: int | None = None) -> Se
     closed: set = set()
     while heap:
         _, neg_g, _, s = heapq.heappop(heap)
-        if -neg_g != g[s] or s in closed:  # stale queue entry
+        if -neg_g != g[s] or s in closed:  # element i vjetëruar në radhë
             continue
         if problem.is_goal(s):
             return _done(res, t0, parent, s, g[s])
