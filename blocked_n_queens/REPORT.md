@@ -1,23 +1,23 @@
-# Blocked N-Queens with A* — Report
+# Blocked N-Queens me A* — Raporti
 
-**Course topics:** uninformed search, informed search (A*), heuristics and admissibility
-**Code:** `bqueens/` (Python, standard library only). Reproduce every number below with
-`python3 -m bqueens benchmark` (raw data in `results/*.csv`, tables in `results/summary.md`).
+**Temat e lëndës:** kërkimi i painformuar, kërkimi i informuar (A*), heuristikat dhe pranueshmëria (admissibility)
+**Kodi:** `bqueens/` (Python, vetëm libraria standarde). Çdo numër më poshtë riprodhohet me
+`python3 -m bqueens benchmark` (të dhënat bruto në `results/*.csv`, tabelat në `results/summary.md`).
 
 ---
 
-## 1. The problem
+## 1. Problemi
 
-Problem source: [ASP Competition — Blocked N-Queens](https://dtai.cs.kuleuven.be/events/ASP-competition/Benchmarks/BlockedQueens.shtml).
+Burimi: [ASP Competition — Blocked N-Queens](https://dtai.cs.kuleuven.be/events/ASP-competition/Benchmarks/BlockedQueens.shtml).
 
-- Place **N queens** on an **N×N** board.
-- Some squares are **blocked** and cannot hold a queen.
-- No two queens may share a **row, column or diagonal**.
-- Blocked squares only forbid placement. They do **not** stop a queen's line of attack (the problem
-  statement gives no such exception).
-- Input: `num(1). … num(N).` and `block(i,j).` facts. Output: one `queen(i,j).` fact per queen.
+- Vendosen **N mbretëresha** në një tabelë **N×N**.
+- Disa katrorë janë **të bllokuar** dhe nuk mund të mbajnë mbretëreshë.
+- Asnjë çift mbretëreshash nuk mund të ndajë të njëjtin **rresht, kolonë ose diagonale**.
+- Katrorët e bllokuar vetëm ndalojnë vendosjen. Ata **nuk** e ndalin vijën e sulmit të mbretëreshës
+  (përshkrimi i problemit nuk jep një përjashtim të tillë).
+- Hyrja: faktet `num(1). … num(N).` dhe `block(i,j).`. Dalja: një fakt `queen(i,j).` për secilën mbretëreshë.
 
-Example from the problem page (N = 4, blocked (1,1), (2,2), (4,3)), solved by our program:
+Shembulli nga faqja e problemit (N = 4, të bllokuar (1,1), (2,2), (4,3)), i zgjidhur nga programi ynë:
 
 ```
 # . Q .        queen(1,3). queen(2,1). queen(3,4). queen(4,2).
@@ -26,87 +26,89 @@ Q # . .
 . Q # .
 ```
 
-Unlike plain N-Queens (which has a solution for every N ≥ 4), a blocked instance **may have no
-solution**. A solver must therefore both find solutions and prove that none exist.
+Ndryshe nga N-Queens i zakonshëm (që ka zgjidhje për çdo N ≥ 4), një instancë me katrorë të bllokuar
+**mund të mos ketë zgjidhje**. Prandaj zgjidhësi duhet edhe të gjejë zgjidhje, edhe të vërtetojë që nuk ka.
 
-## 2. Why A* needs care here
+## 2. Pse A* kërkon kujdes këtu
 
-A* finds the **cheapest path** to a goal. In the usual constructive model every solution costs the
-same (N placements), so "cheapest" says nothing and f = g + h is often the same for every node.
-For that reason we model the problem in two ways:
+A* gjen **rrugën më të lirë** deri te qëllimi. Në modelin e zakonshëm konstruktiv çdo zgjidhje ka të
+njëjtën kosto (N vendosje), kështu që "më e lira" nuk thotë asgjë dhe f = g + h shpesh është e njëjtë për
+çdo nyje. Për këtë arsye problemin e modelojmë në dy mënyra:
 
-| | **Formulation A — incremental** | **Formulation B — repair** |
+| | **Formulimi A — inkremental** | **Formulimi B — riparim** |
 |---|---|---|
-| State | queens in rows 1..k, none attacked, none on a blocked square | N queens, one per row, on free squares; conflicts allowed |
-| Start | empty board | a given (random) placement |
-| Action | put a queen in row k+1 on a free, unattacked square | move one queen to another free square in its row |
-| Step cost | 1 | 1 |
-| Goal | k = N | no two queens attack each other |
-| Meaning of an optimal path | none, every solution costs N | **fewest moves** to repair the placement |
-| True remaining cost h\*(s) | N − k if s can be completed, ∞ if not | real minimum number of moves |
+| Gjendja | mbretëresha në rreshtat 1..k, asnjë e sulmuar, asnjë në katror të bllokuar | N mbretëresha, një për rresht, në katrorë të lirë; konfliktet lejohen |
+| Fillimi | tabelë bosh | një vendosje e dhënë (e rastësishme) |
+| Veprimi | vendos një mbretëreshë në rreshtin k+1 në një katror të lirë e të pasulmuar | lëviz një mbretëreshë në një katror tjetër të lirë në rreshtin e saj |
+| Kostoja e hapit | 1 | 1 |
+| Qëllimi | k = N | asnjë çift mbretëreshash nuk sulmohet |
+| Kuptimi i rrugës optimale | asnjë, çdo zgjidhje kushton N | **numri më i vogël i lëvizjeve** për ta riparuar vendosjen |
+| Kostoja e vërtetë e mbetur h\*(s) | N − k nëse s mund të plotësohet, ∞ nëse jo | numri real minimal i lëvizjeve |
 
-In A, the heuristic decides **how fast** a solution is found and whether dead ends are cut early.
-In B, it also decides whether the answer is **optimal**. That is where admissibility matters.
+Në A, heuristika vendos **sa shpejt** gjendet zgjidhja dhe nëse rrugët pa krye priten herët.
+Në B, ajo vendos edhe nëse përgjigjja është **optimale**. Pikërisht aty pranueshmëria ka rëndësi.
 
-Every row needs exactly one queen, so filling rows in order loses no solution. Both state spaces
-are finite, so all the graph-search algorithms below are complete.
+Çdo rresht ka nevojë për saktësisht një mbretëreshë, kështu që mbushja e rreshtave me radhë nuk humb
+asnjë zgjidhje. Të dy hapësirat e gjendjeve janë të fundme, prandaj të gjithë algoritmet e kërkimit në
+graf më poshtë janë të plotë (complete).
 
-## 3. Algorithms (`bqueens/search.py`)
+## 3. Algoritmet (`bqueens/search.py`)
 
-- **BFS:** FIFO queue, goal test when a node is generated.
-- **DFS:** LIFO stack.
-- **UCS:** priority queue on g.
-- **A\*:** priority queue on f = g + h. Ties go to the larger g (deeper node), then FIFO.
-  A child with h = ∞ is pruned. If a cheaper path to an already-expanded state is found, that
-  state is reopened, so A\* stays optimal with any admissible h, even an inconsistent one.
+- **BFS:** radhë FIFO, testi i qëllimit kur nyja gjenerohet.
+- **DFS:** stivë LIFO.
+- **UCS:** radhë me prioritet sipas g.
+- **A\*:** radhë me prioritet sipas f = g + h. Barazimet zgjidhen në favor të g më të madh (nyja më e
+  thellë), pastaj FIFO. Një fëmijë me h = ∞ pritet (prune). Nëse gjendet një rrugë më e lirë drejt një
+  gjendjeje të zgjeruar më parë, ajo gjendje rihapet, kështu A\* mbetet optimal me çdo h të pranueshme,
+  edhe kur nuk është konsistente.
 
-All four are graph searches with duplicate detection and an optional limit on expanded nodes.
+Të katër janë kërkime në graf me zbulim të dublikatave dhe me kufi opsional për numrin e nyjeve të zgjeruara.
 
-## 4. Heuristics (requirement 2)
+## 4. Heuristikat (kërkesa 2)
 
-### Formulation A (`bqueens/incremental.py`)
+### Formulimi A (`bqueens/incremental.py`)
 
-Let k be the number of queens placed, and the **domain** of an empty row be its free squares
-that are not attacked yet.
+Le të jetë k numri i mbretëreshave të vendosura, dhe **domeni** i një rreshti bosh katrorët e tij të lirë
+që ende nuk janë të sulmuar.
 
-| Name | Definition | Admissible? | Idea |
+| Emri | Përkufizimi | E pranueshme? | Ideja |
 |---|---|---|---|
-| **h1_remaining** | N − k | yes | Baseline: f = N for every node |
-| **h2_dead_end** | ∞ if some empty row has an empty domain, otherwise N − k | yes | Forward checking: detects dead ends early |
-| **h3_constrainedness** | Σ over empty rows of N / \|domain\| (∞ if a domain is empty) | **no** | Prefer states where the remaining rows still have many options |
-| **h4_lost_squares** | (N − k)·(1 + lost/free), where *lost* = free squares in empty rows that are now attacked | **no** | Least-constraining value: punish placements that remove many squares |
-| **h5_hall** *(proposed, §6)* | ∞ if the empty rows cannot be matched to distinct columns, otherwise N − k | yes | Stronger dead-end detection |
+| **h1_remaining** | N − k | po | Pikë reference: f = N për çdo nyje |
+| **h2_dead_end** | ∞ nëse ndonjë rresht bosh ka domen bosh, përndryshe N − k | po | Forward checking: zbulon herët rrugët pa krye |
+| **h3_constrainedness** | Σ mbi rreshtat bosh e N / \|domeni\| (∞ nëse një domen është bosh) | **jo** | Prefero gjendjet ku rreshtat e mbetur kanë ende shumë mundësi |
+| **h4_lost_squares** | (N − k)·(1 + humbur/lirë), ku *humbur* = katrorët e lirë në rreshtat bosh që tani janë të sulmuar | **jo** | Vlera më pak kufizuese: ndëshko vendosjet që heqin shumë katrorë |
+| **h5_hall** *(e propozuar, §6)* | ∞ nëse rreshtat bosh nuk mund t'u çiftohen kolonave të ndryshme, përndryshe N − k | po | Zbulim më i fortë i rrugëve pa krye |
 
-h3 and h4 overestimate. In h3 every term is ≥ 1 and is > 1 as soon as one square of a row is
-lost, so h3 > N − k = h\*. h4 is > N − k once any square is lost.
+h3 dhe h4 e mbivlerësojnë koston. Te h3 çdo term është ≥ 1 dhe bëhet > 1 sapo humbet një katror i
+rreshtit, kështu h3 > N − k = h\*. h4 është > N − k sapo humbet ndonjë katror.
 
-### Formulation B (`bqueens/repair.py`)
+### Formulimi B (`bqueens/repair.py`)
 
-Conflict graph: one vertex per queen, one edge for every pair of queens that attack each other.
+Grafi i konflikteve: një kulm për çdo mbretëreshë, një brinjë për çdo çift mbretëreshash që sulmojnë njëra-tjetrën.
 
-| Name | Definition | Admissible? | Why |
+| Emri | Përkufizimi | E pranueshme? | Pse |
 |---|---|---|---|
-| **h0_zero** | 0 | yes | A\* turns into UCS. Used as the ground truth for the optimum |
-| **h_pairs** | number of attacking pairs (edges) | **no** | One move of a queen that attacks k others removes k pairs |
-| **h_conflicted** | number of queens in at least one conflict | **no** | Two queens that both attack a third are both fixed by moving that third queen |
-| **h_matching** *(proposed, §6)* | size of a matching in the conflict graph | yes | See §6 |
+| **h0_zero** | 0 | po | A\* bëhet UCS. Përdoret si e vërteta për optimumin |
+| **h_pairs** | numri i çifteve që sulmohen (brinjët) | **jo** | Një lëvizje e mbretëreshës që sulmon k të tjera heq k çifte |
+| **h_conflicted** | numri i mbretëreshave në të paktën një konflikt | **jo** | Dy mbretëresha që sulmojnë të njëjtën të tretë rregullohen të dyja duke lëvizur atë të tretën |
+| **h_matching** *(e propozuar, §6)* | madhësia e një çiftimi (matching) në grafin e konflikteve | po | Shih §6 |
 
-Small counter-example (no blocked squares, N = 4): all four queens in one column. The true
-optimum is 3 moves. h_pairs = 6 and h_conflicted = 4 overestimate it. h_matching = 2 does not.
-This case is a unit test.
+Kundërshembull i vogël (pa katrorë të bllokuar, N = 4): të katër mbretëreshat në një kolonë. Optimumi i
+vërtetë është 3 lëvizje. h_pairs = 6 dhe h_conflicted = 4 e mbivlerësojnë. h_matching = 2 jo.
+Ky rast është një nga testet.
 
-## 5. Experiments and results (the results of requirement 2)
+## 5. Eksperimentet dhe rezultatet (rezultatet e kërkesës 2)
 
-**Setup**
-- Random instances: N ∈ {6, 8, 10, 12, 16, 20, 25}, blocked density ∈ {10%, 20%, 30%}, 3 seeds each.
-- *planted*: a hidden random solution is kept free, so the instance is solvable. *unplanted*: the
-  blocked squares are uniform, so the instance may be unsolvable.
-- 126 instances × 8 algorithms. Limit: 50 000 expanded nodes per run.
-- Every returned solution was checked by an independent validator. All of them were valid.
+**Konfigurimi**
+- Instanca të rastësishme: N ∈ {6, 8, 10, 12, 16, 20, 25}, dendësia e bllokimit ∈ {10%, 20%, 30%}, 3 seed për secilën.
+- *planted*: një zgjidhje e fshehtë e rastësishme mbahet e lirë, kështu instanca ka zgjidhje. *unplanted*:
+  katrorët e bllokuar janë uniformë, kështu instanca mund të mos ketë zgjidhje.
+- 126 instanca × 8 algoritme. Kufiri: 50 000 nyje të zgjeruara për ekzekutim.
+- Çdo zgjidhje e kthyer u kontrollua nga një validator i pavarur. Të gjitha ishin të vlefshme.
 
-### 5.1 Experiment 1 — Formulation A, all algorithms
+### 5.1 Eksperimenti 1 — Formulimi A, të gjithë algoritmet
 
-| algorithm | solved | proved unsolvable | hit limit | median expanded | mean ms |
+| algoritmi | të zgjidhura | të vërtetuara pa zgjidhje | arritën kufirin | mediana e nyjeve të zgjeruara | mesatarja ms |
 |---|---|---|---|---|---|
 | BFS | 54 | 1 | 71 | 50 000 | 103 |
 | UCS | 54 | 1 | 71 | 50 000 | 173 |
@@ -117,45 +119,46 @@ This case is a unit test.
 | A\*[h4_lost_squares] | 93 | 1 | 32 | 265 | 2 498 |
 | **A\*[h5_hall]** | **125** | **1** | **0** | **121** | **71** |
 
-Mean expanded nodes per board size. "lim" counts runs that hit the limit; they are left out of the mean.
+Mesatarja e nyjeve të zgjeruara sipas madhësisë së tabelës. "kufi" numëron ekzekutimet që arritën
+kufirin; ato nuk hyjnë në mesatare.
 
-| algorithm | N=6 | N=8 | N=10 | N=12 | N=16 | N=20 | N=25 |
+| algoritmi | N=6 | N=8 | N=10 | N=12 | N=16 | N=20 | N=25 |
 |---|---|---|---|---|---|---|---|
-| BFS | 66 | 628 | 9 002 | 42 283 (17 lim) | all lim | all lim | all lim |
-| DFS / A\*[h1] | 34 | 93 | 260 | 479 | 5 599 | 25 805 (10 lim) | 27 369 (13 lim) |
-| A\*[h2] | 18 | 44 | 98 | 171 | 2 226 | 18 293 (4 lim) | 20 553 (6 lim) |
-| A\*[h3] | 17 | 81 | 549 | 3 812 | 43 957 (16 lim) | all lim | all lim |
-| A\*[h4] | 14 | 31 | 108 | 301 | 4 569 | 28 704 (14 lim) | all lim |
+| BFS | 66 | 628 | 9 002 | 42 283 (17 kufi) | të gjitha kufi | të gjitha kufi | të gjitha kufi |
+| DFS / A\*[h1] | 34 | 93 | 260 | 479 | 5 599 | 25 805 (10 kufi) | 27 369 (13 kufi) |
+| A\*[h2] | 18 | 44 | 98 | 171 | 2 226 | 18 293 (4 kufi) | 20 553 (6 kufi) |
+| A\*[h3] | 17 | 81 | 549 | 3 812 | 43 957 (16 kufi) | të gjitha kufi | të gjitha kufi |
+| A\*[h4] | 14 | 31 | 108 | 301 | 4 569 | 28 704 (14 kufi) | të gjitha kufi |
 | **A\*[h5]** | 15 | 32 | 68 | 102 | 1 265 | 11 452 | 8 909 |
 
-### 5.2 Experiment 2 — Formulation B, minimum-move repair
+### 5.2 Eksperimenti 2 — Formulimi B, riparimi me numër minimal lëvizjesh
 
-Planted instances, N ∈ {5, 6, 7, 8}, density 15%, 6 seeds, random start placement, limit 100 000 nodes.
+Instanca planted, N ∈ {5, 6, 7, 8}, dendësia 15%, 6 seed, vendosje fillestare e rastësishme, kufiri 100 000 nyje.
 
-| heuristic | admissible | solved | **suboptimal answers** | h(start) > optimum | mean expanded |
+| heuristika | e pranueshme | të zgjidhura | **përgjigje jo-optimale** | h(fillimi) > optimumi | mesatarja e nyjeve të zgjeruara |
 |---|---|---|---|---|---|
-| h0_zero (UCS) | yes | 19 / 24 | 0 | 0 | 8 372 |
-| h_pairs | no | 24 / 24 | **6 of 19** (up to +3 moves at N=8) | 18 of 19 | 23 |
-| h_conflicted | no | 24 / 24 | **7 of 19** (up to +2 moves) | 19 of 19 | 32 |
-| **h_matching** | yes | **24 / 24** | **0** | 0 | 112 |
+| h0_zero (UCS) | po | 19 / 24 | 0 | 0 | 8 372 |
+| h_pairs | jo | 24 / 24 | **6 nga 19** (deri +3 lëvizje te N=8) | 18 nga 19 | 23 |
+| h_conflicted | jo | 24 / 24 | **7 nga 19** (deri +2 lëvizje) | 19 nga 19 | 32 |
+| **h_matching** | po | **24 / 24** | **0** | 0 | 112 |
 
-Notes:
-- UCS hit the limit on 5 of the 6 N = 8 cases. On the 19 instances where UCS finished,
-  A\*[h_matching] gave exactly the same cost every time.
-- "Suboptimal" is counted against the UCS optimum, so only those 19 instances are included.
-- If h_matching's optimum is used as the reference (valid by §6), h_pairs returns 14 extra moves
-  in total over all 24 runs, and h_conflicted returns 14.
+Shënime:
+- UCS arriti kufirin në 5 nga 6 rastet me N = 8. Në 19 instancat ku UCS përfundoi,
+  A\*[h_matching] dha çdo herë saktësisht të njëjtën kosto.
+- "Jo-optimale" numërohet kundrejt optimumit të UCS, kështu përfshihen vetëm ato 19 instanca.
+- Nëse optimumi i h_matching përdoret si referencë (i vlefshëm sipas §6), h_pairs kthen gjithsej 14
+  lëvizje të tepërta në të 24 ekzekutimet, dhe h_conflicted 14.
 
-### 5.3 Experiment 3 — Exact check against h\*
+### 5.3 Eksperimenti 3 — Kontrolli i saktë kundrejt h\*
 
-On small boards (N ∈ {5, 6}, 5 seeds) we computed the true h\* for **every** state:
-- Formulation A: complete DFS over all reachable partial placements.
-- Formulation B: multi-source BFS from all solutions. Moves can be undone, so this distance is
-  exactly h\*.
+Në tabela të vogla (N ∈ {5, 6}, 5 seed) llogaritëm h\* të vërtetë për **çdo** gjendje:
+- Formulimi A: DFS e plotë mbi të gjitha vendosjet e pjesshme të arritshme.
+- Formulimi B: BFS me shumë burime nga të gjitha zgjidhjet. Lëvizjet mund të kthehen mbrapsht, kështu
+  kjo distancë është saktësisht h\*.
 
-**Formulation A** (318 completable states, 909 dead-end states):
+**Formulimi A** (318 gjendje që mund të plotësohen, 909 gjendje pa krye):
 
-| heuristic | h > h\* | max(h − h\*) | dead ends detected |
+| heuristika | h > h\* | max(h − h\*) | rrugë pa krye të zbuluara |
 |---|---|---|---|
 | h1_remaining | 0 % | 0 | 0 / 909 |
 | h2_dead_end | 0 % | 0 | 504 / 909 |
@@ -163,101 +166,102 @@ On small boards (N ∈ {5, 6}, 5 seeds) we computed the true h\* for **every** s
 | h4_lost_squares | 75.5 % | 2.4 | 504 / 909 |
 | **h5_hall** | **0 %** | **0** | **619 / 909** |
 
-**Formulation B** (90 790 states):
+**Formulimi B** (90 790 gjendje):
 
-| heuristic | h > h\* | max(h − h\*) | mean h / h\* |
+| heuristika | h > h\* | max(h − h\*) | mesatarja h / h\* |
 |---|---|---|---|
 | h0_zero | 0 % | 0 | 0.00 |
 | h_pairs | 61.3 % | 10 | 1.30 |
 | h_conflicted | 66.7 % | 4 | 1.29 |
 | **h_matching** | **0 %** | **0** | **0.57** |
 
-### 5.4 What the results show
+### 5.4 Çfarë tregojnë rezultatet
 
-1. **Uninformed search does not scale.** BFS and UCS must visit every partial placement at depth
-   k before depth k + 1. They give up from N = 12 onward. DFS dives to depth N directly and does
-   much better.
-2. **A\* with h1 behaves exactly like DFS** (the same node counts in every run). With f = N
-   everywhere, only the tie-break (deeper first) decides the order. A heuristic that is the same
-   for all nodes gives no information, which is why h1 counts as an uninformed baseline.
-3. **Dead-end detection is what helps in Formulation A.** h2 already prunes many states that
-   cannot be completed and solves 115 of 126.
-4. **Inadmissible h3 and h4 make things worse here.** They make f grow as the board fills up. A\*
-   then keeps jumping back to shallow, unconstrained nodes and behaves more like breadth-first
-   search: mean frontier 135 000–167 000 nodes versus 54 for h1, plus 40–60× more time per node.
-   In A they cannot return a wrong answer, because every goal costs N. But they cost a lot of
-   effort.
-5. **In Formulation B, overestimation costs optimality.** h_pairs and h_conflicted are very
-   fast (23–32 nodes), but about one answer in three uses more moves than needed. The exact check
-   explains why: they overestimate in 61–67 % of all states.
-6. **What makes a good admissible heuristic.** From h2 and h3/h4: the useful signal in A is
-   proving that a state is dead, not ranking the live states. From h_pairs and h_conflicted: the
-   useful signal in B is counting conflicts, but not counting the same move twice. These two
-   lessons give the heuristics in §6.
+1. **Kërkimi i painformuar nuk shkallëzohet.** BFS dhe UCS duhet të vizitojnë çdo vendosje të pjesshme
+   në thellësinë k para thellësisë k + 1. Ato dorëzohen që nga N = 12. DFS zbret direkt në thellësinë N
+   dhe del shumë më mirë.
+2. **A\* me h1 sillet saktësisht si DFS** (i njëjti numër nyjesh në çdo ekzekutim). Me f = N kudo,
+   vetëm zgjidhja e barazimeve (më e thella e para) vendos rendin. Një heuristikë që është e njëjtë për
+   të gjitha nyjet nuk jep informacion, prandaj h1 llogaritet si pikë reference e painformuar.
+3. **Zbulimi i rrugëve pa krye është ajo që ndihmon në Formulimin A.** h2 tashmë pret shumë gjendje
+   që nuk mund të plotësohen dhe zgjidh 115 nga 126.
+4. **h3 dhe h4 jo të pranueshme i përkeqësojnë gjërat këtu.** Ato e bëjnë f të rritet ndërsa tabela
+   mbushet. A\* atëherë kthehet vazhdimisht te nyjet e cekëta e pak të kufizuara dhe sillet më shumë si
+   kërkimi në gjerësi: kufiri mesatar 135 000–167 000 nyje kundrejt 54 për h1, plus 40–60× më shumë kohë
+   për nyje. Në A ato nuk mund të japin përgjigje të gabuar, sepse çdo qëllim kushton N. Por kushtojnë
+   shumë punë.
+5. **Në Formulimin B, mbivlerësimi kushton optimalitetin.** h_pairs dhe h_conflicted janë shumë të
+   shpejta (23–32 nyje), por afërsisht një përgjigje në tre përdor më shumë lëvizje se ç'duhet. Kontrolli i
+   saktë e shpjegon: ato mbivlerësojnë në 61–67 % të të gjitha gjendjeve.
+6. **Çfarë e bën të mirë një heuristikë të pranueshme.** Nga h2 dhe h3/h4: sinjali i dobishëm në A
+   është vërtetimi që një gjendje është pa krye, jo renditja e gjendjeve të gjalla. Nga h_pairs dhe
+   h_conflicted: sinjali i dobishëm në B është numërimi i konflikteve, por pa e numëruar të njëjtën lëvizje
+   dy herë. Këto dy mësime japin heuristikat e §6.
 
-## 6. Proposed admissible heuristics (requirement 3)
+## 6. Heuristikat e pranueshme të propozuara (kërkesa 3)
 
-### 6.1 h_matching for Formulation B — the main proposal
+### 6.1 h_matching për Formulimin B — propozimi kryesor
 
-> **h_matching(s)** = size of a matching M in the conflict graph of s, i.e. a set of attacking
-> pairs in which no queen appears twice. M is built greedily, taking pairs of low-degree queens
-> first.
+> **h_matching(s)** = madhësia e një çiftimi M në grafin e konflikteve të s, pra një bashkësi çiftesh
+> që sulmohen ku asnjë mbretëreshë nuk shfaqet dy herë. M ndërtohet në mënyrë lakmitare (greedy), duke
+> marrë fillimisht çiftet e mbretëreshave me shkallë të ulët.
 
-**Proof of admissibility.**
-1. Let X be the set of queens moved by an optimal repair. Every attacking pair in s must lose its
-   conflict. A pair whose two queens both stay still keeps its conflict, so every edge has at
-   least one end in X. That makes X a vertex cover, and h\*(s) ≥ |X| ≥ minimum vertex cover.
-2. The edges of a matching share no vertex. A vertex cover needs a different vertex for each of
-   them, so minimum vertex cover ≥ |M|.
-3. Together: **h_matching(s) = |M| ≤ h\*(s)**. Also h = 0 exactly at goal states.
+**Vërtetimi i pranueshmërisë.**
+1. Le të jetë X bashkësia e mbretëreshave që lëviz një riparim optimal. Çdo çift që sulmohet në s duhet
+   ta humbasë konfliktin. Një çift ku të dyja mbretëreshat qëndrojnë në vend e ruan konfliktin, kështu çdo
+   brinjë ka të paktën një skaj në X. Kjo e bën X një mbulim kulmesh (vertex cover), dhe
+   h\*(s) ≥ |X| ≥ mbulimi minimal i kulmeve.
+2. Brinjët e një çiftimi nuk ndajnë asnjë kulm. Një mbulim kulmesh ka nevojë për një kulm të ndryshëm për
+   secilën prej tyre, kështu mbulimi minimal i kulmeve ≥ |M|.
+3. Bashkë: **h_matching(s) = |M| ≤ h\*(s)**. Gjithashtu h = 0 saktësisht në gjendjet qëllim.
 
-It is built from the conflict counts in h_pairs and h_conflicted, but removes their
-double-counting. A queen in many conflicts can be counted only once, because it can be in at most
-one matched pair. It costs O(N²) per state.
+Ndërtohet mbi numërimin e konflikteve te h_pairs dhe h_conflicted, por heq numërimin e dyfishtë të tyre.
+Një mbretëreshë në shumë konflikte mund të numërohet vetëm një herë, sepse mund të jetë në më së shumti
+një çift të çiftuar. Kushton O(N²) për gjendje.
 
-**Evidence.**
-- It never overestimated in the 90 790 exactly-checked states.
-- It returned the true optimum in every case where the optimum is known.
-- It expands about **75× fewer nodes than UCS** (112 vs 8 372 on average, and UCS fails at N = 8).
-- It is less informed than the inadmissible heuristics (mean h/h\* = 0.57). That is the price of
-  the optimality guarantee.
+**Dëshmia.**
+- Nuk mbivlerësoi asnjëherë në 90 790 gjendjet e kontrolluara saktësisht.
+- Ktheu optimumin e vërtetë në çdo rast ku optimumi dihet.
+- Zgjeron rreth **75× më pak nyje se UCS** (112 kundrejt 8 372 mesatarisht, dhe UCS dështon te N = 8).
+- Është më pak e informuar se heuristikat jo të pranueshme (mesatarja h/h\* = 0.57). Ky është çmimi i
+  garancisë së optimalitetit.
 
-Note: a maximum matching would be the strongest bound of this kind. A greedy (maximal) matching is
-smaller or equal, so it is still admissible, and it is cheaper to compute.
+Shënim: një çiftim maksimal do të ishte kufiri më i fortë i këtij lloji. Një çiftim lakmitar (maximal)
+është më i vogël ose i barabartë, kështu mbetet i pranueshëm dhe llogaritet më lirë.
 
-### 6.2 h5_hall for Formulation A
+### 6.2 h5_hall për Formulimin A
 
-> **h5_hall(s)** = ∞ if the empty rows cannot each be assigned a **different** column from their
-> domains (no perfect bipartite matching rows → columns, i.e. Hall's condition fails);
-> otherwise N − k.
+> **h5_hall(s)** = ∞ nëse rreshtave bosh nuk mund t'u caktohet secilit një kolonë **e ndryshme** nga
+> domenet e tyre (nuk ka çiftim të përsosur bipartit rreshta → kolona, pra kushti i Hall-it dështon);
+> përndryshe N − k.
 
-**Proof of admissibility.** Ignoring the diagonal rule among the queens still to place gives a
-relaxed problem. Any real completion of s is also a completion of the relaxed problem, and the
-relaxed completion gives every empty row its own column. So if s can be completed, the matching
-exists and h5 = N − k = h\*(s). h5 returns ∞ only for states that truly cannot be completed, where
-h\* = ∞. Hence h5 ≤ h\* always.
+**Vërtetimi i pranueshmërisë.** Duke injoruar rregullin e diagonaleve mes mbretëreshave që ende duhen
+vendosur, marrim një problem të relaksuar. Çdo plotësim real i s është gjithashtu plotësim i problemit të
+relaksuar, dhe plotësimi i relaksuar i jep çdo rreshti bosh kolonën e vet. Kështu nëse s mund të
+plotësohet, çiftimi ekziston dhe h5 = N − k = h\*(s). h5 kthen ∞ vetëm për gjendje që me të vërtetë nuk
+mund të plotësohen, ku h\* = ∞. Pra h5 ≤ h\* gjithmonë.
 
-It extends h2: an empty domain is the special case of Hall's condition with one row. It also catches
-cases such as *two rows whose only free column is the same one*, which h2 misses. In the exact
-check it detected **619 / 909** dead ends versus **504** for h2. It was the only algorithm to solve
-**all 125 solvable instances** and proved the unsolvable one. It expanded 2.7× fewer nodes than h2
-and 4× fewer than DFS on average.
+E zgjeron h2: një domen bosh është rasti i veçantë i kushtit të Hall-it me një rresht. Kap gjithashtu raste
+si *dy rreshta, kolona e vetme e lirë e të cilëve është e njëjta*, të cilat h2 i humbet. Në kontrollin e
+saktë zbuloi **619 / 909** rrugë pa krye kundrejt **504** për h2. Ishte i vetmi algoritëm që zgjidhi
+**të 125 instancat me zgjidhje** dhe vërtetoi atë pa zgjidhje. Zgjeroi 2.7× më pak nyje se h2 dhe 4× më
+pak se DFS mesatarisht.
 
-## 7. Conclusion
+## 7. Përfundimi
 
-- **Uninformed search** (BFS, UCS) fails quickly. DFS works only because solutions are deep.
-- **A\* with a constant h** is just DFS. A heuristic has to tell states apart to help.
-- **Inadmissible heuristics** were either slow (h3, h4 in Formulation A) or fast but wrong about
-  optimality (h_pairs, h_conflicted in Formulation B).
-- **The two proposed admissible heuristics** keep A\* correct and optimal and give the best results:
-  - h5_hall: dead-end pruning by a row/column matching relaxation.
-  - h_matching: a matching lower bound on the vertex cover of the conflict graph.
+- **Kërkimi i painformuar** (BFS, UCS) dështon shpejt. DFS funksionon vetëm sepse zgjidhjet janë të thella.
+- **A\* me h konstante** është thjesht DFS. Një heuristikë duhet t'i dallojë gjendjet që të ndihmojë.
+- **Heuristikat jo të pranueshme** ishin ose të ngadalta (h3, h4 në Formulimin A) ose të shpejta por
+  të gabuara për optimalitetin (h_pairs, h_conflicted në Formulimin B).
+- **Dy heuristikat e pranueshme të propozuara** e mbajnë A\* korrekt dhe optimal dhe japin rezultatet më të mira:
+  - h5_hall: prerje e rrugëve pa krye me relaksimin e çiftimit rreshta/kolona.
+  - h_matching: kufi i poshtëm me çiftim për mbulimin e kulmeve të grafit të konflikteve.
 
-## 8. Reproducing
+## 8. Riprodhimi
 
 ```bash
-python3 -m unittest -v          # 13 tests
+python3 -m unittest -v                      # 13 teste
 python3 -m bqueens solve instances/example_4.lp
 python3 -m bqueens solve instances/example_4.lp --formulation repair --seed 2
-python3 -m bqueens benchmark                # ~80 min on a laptop; --quick for a smoke test
+python3 -m bqueens benchmark                # ~80 min në laptop; --quick për provë të shpejtë
 ```

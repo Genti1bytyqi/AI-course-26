@@ -1,49 +1,51 @@
-# Blocked N-Queens with A*
+# Blocked N-Queens me A*
 
-Assignment 2 (AI): solve the
-[Blocked N-Queens problem](https://dtai.cs.kuleuven.be/events/ASP-competition/Benchmarks/BlockedQueens.shtml)
-with A*, define at least three heuristics, and propose an admissible heuristic
-based on the experimental results. The full write-up is in [REPORT.md](REPORT.md).
+Detyra 2 (AI): zgjidhja e
+[problemit Blocked N-Queens](https://dtai.cs.kuleuven.be/events/ASP-competition/Benchmarks/BlockedQueens.shtml)
+me algoritmin A*. Përfshin të paktën tri heuristika dhe një propozim për heuristikë "admissible"
+të bazuar në rezultatet eksperimentale. Raporti i plotë është në [REPORT.md](REPORT.md).
 
-Pure Python 3.10+, standard library only.
+Python 3.10+, vetëm libraria standarde.
 
-## Layout
+## Struktura
 
 ```
 bqueens/
-  instance.py       ASP parser/writer, random generator, solution validator
-  search.py         BFS, DFS (uninformed), UCS and A* (graph search with re-opening)
-  incremental.py    Formulation A: place queens row by row + heuristics h1..h5
-  repair.py         Formulation B: minimum-move repair + heuristics h_pairs, h_conflicted, h_matching
-  admissibility.py  exact h* on small boards, checks every heuristic
-  benchmark.py      experiments -> results/*.csv, results/summary.md
-  __main__.py       command line interface
-instances/          example instance from the problem page
-test_bqueens.py     unit tests
-main.py             demo (example instance, both formulations)
+  instance.py       lexuesi/shkruesi i formatit ASP, gjeneratori i rastësishëm, validimi i zgjidhjes
+  search.py         BFS, DFS (të painformuara), UCS dhe A* (kërkim në graf me rihapje)
+  incremental.py    Formulimi A: vendosja e mbretëreshave rresht pas rreshti + heuristikat h1..h5
+  repair.py         Formulimi B: riparimi me numër minimal lëvizjesh + h_pairs, h_conflicted, h_matching
+  admissibility.py  h* e saktë në tabela të vogla, kontrollon secilën heuristikë
+  benchmark.py      eksperimentet -> results/*.csv, results/summary.md
+  __main__.py       ndërfaqja e komandave
+instances/          instanca shembull nga faqja e problemit
+test_bqueens.py     testet
+main.py             demo (instanca shembull, të dy formulimet)
 ```
 
-## Usage
+## Përdorimi
 
 ```bash
-# solve (default: Formulation A, A* with the proposed admissible heuristic h5_hall)
+python3 main.py                         # demo
+python3 -m unittest -v                  # testet
+
+# zgjidhja (parazgjedhur: Formulimi A, A* me heuristikën e propozuar h5_hall)
 python3 -m bqueens solve instances/example_4.lp
 
-# other heuristics / uninformed algorithms
+# heuristika të tjera / algoritme të painformuara
 python3 -m bqueens solve instances/example_4.lp --heuristic h3_constrainedness
-python3 -m bqueens solve instances/example_4.lp --algorithm bfs     # or dfs, ucs
+python3 -m bqueens solve instances/example_4.lp --algorithm bfs     # ose dfs, ucs
 
-# Formulation B: minimum number of moves from a random start placement
+# Formulimi B: numri minimal i lëvizjeve nga një vendosje fillestare e rastësishme
 python3 -m bqueens solve instances/example_4.lp --formulation repair --heuristic h_matching --seed 2
 
-# random instance (planted = guaranteed solvable; --unplanted may have no solution)
+# instancë e rastësishme (planted = ka zgjidhje me siguri; --unplanted mund të mos ketë zgjidhje)
 python3 -m bqueens generate --n 12 --density 0.2 --seed 7 -o instances/n12.lp
 
-python3 -m bqueens heuristics           # list heuristics
-python3 -m bqueens benchmark            # all experiments (~80 min; results in results/)
+python3 -m bqueens heuristics           # lista e heuristikave
+python3 -m bqueens benchmark            # të gjitha eksperimentet (~80 min; rezultatet në results/)
 python3 -m bqueens benchmark --quick
-python3 -m unittest -v
 ```
 
-Input is the competition format (`num(1). ... num(N).` and `block(i,j).`).
-The solution is printed as `queen(i,j).` facts and checked by the validator.
+Hyrja është në formatin e garës (`num(1). ... num(N).` dhe `block(i,j).`).
+Zgjidhja shtypet si fakte `queen(i,j).` dhe kontrollohet nga validatori.
