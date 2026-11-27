@@ -1,0 +1,11 @@
+Variables: 16780   Clauses: 42610
+  C1 at-least-one table            100
+  C2 at-most-one table            4500
+  C3 capacity                    20690
+  C4 conflicts                    3000
+  C5 together                      800
+  C6 gender balance              12620
+  C7 symmetry breaking             900
+Encoding time: 0.01s
+Solve time: 0.05s   decisions=0  propagations=484  conflicts=0  learned=0  restarts=0
+UNSATISFIABLE: no seating satisfies all conditions.

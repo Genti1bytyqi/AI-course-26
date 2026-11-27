@@ -1,0 +1,23 @@
+Variables: 16780   Clauses: 46010
+  C1 at-least-one table            100
+  C2 at-most-one table            4500
+  C3 capacity                    20690
+  C4 conflicts                    6000
+  C5 together                     1200
+  C6 gender balance              12620
+  C7 symmetry breaking             900
+Encoding time: 0.01s
+Solve time: 0.09s   decisions=970  propagations=19734  conflicts=3  learned=3  restarts=0
+SATISFIABLE
+Table  1 [10 guests, 6M/4F]: M1(M) M3(F) M7(F) M58(F) M62(M) M64(M) M72(M) M77(M) M96(F) M100(M)
+Table  2 [10 guests, 5M/5F]: M2(M) M26(M) M27(F) M31(F) M34(F) M38(M) M67(M) M74(M) M79(F) M81(F)
+Table  3 [10 guests, 6M/4F]: M4(M) M30(F) M35(F) M52(M) M57(F) M60(M) M65(F) M83(M) M87(M) M98(M)
+Table  4 [10 guests, 4M/6F]: M5(F) M24(F) M29(M) M44(F) M49(M) M55(F) M59(F) M61(M) M85(M) M92(F)
+Table  5 [10 guests, 6M/4F]: M6(F) M10(M) M13(M) M14(M) M25(M) M42(F) M50(M) M73(F) M76(M) M84(F)
+Table  6 [10 guests, 4M/6F]: M8(F) M19(F) M43(F) M46(M) M53(F) M54(M) M80(F) M90(M) M93(F) M97(M)
+Table  7 [10 guests, 5M/5F]: M9(F) M18(F) M32(F) M39(M) M41(M) M45(M) M69(M) M71(F) M88(M) M89(F)
+Table  8 [10 guests, 4M/6F]: M11(F) M20(F) M22(F) M36(M) M40(M) M47(F) M70(F) M78(M) M86(M) M95(F)
+Table  9 [10 guests, 4M/6F]: M12(F) M21(F) M28(F) M33(M) M37(M) M51(M) M56(F) M75(F) M82(M) M91(F)
+Table 10 [10 guests, 5M/5F]: M15(F) M16(F) M17(F) M23(F) M48(M) M63(M) M66(M) M68(F) M94(M) M99(M)
+Independent check: OK, all conditions hold
+Seating written to results/aheng_100_hard_seating.json
