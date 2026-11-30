@@ -1,0 +1,27 @@
+# Killer Sudoku, level=hard, seed=3, 25 cages, unique solution
+# format: <sum>: <cells>   (rows A-I, columns 1-9)
+12: A1 A2 B1 B2
+28: A3 B3 C3 C4
+28: A4 B4 B5 C5 D5
+17: A5 A6 A7
+16: A8 A9
+6: B6 C6
+17: B7 B8 B9
+16: C1 C2 D2 E2
+18: C7 C8 D6 D7 D8
+1: C9
+29: D1 E1 F1 F2
+21: D3 D4 E4
+19: D9 E9 F9 G8 G9
+14: E3 F3 G3
+3: E5 F5
+19: E6 E7 E8
+20: F4 G4 G5 H4 I4
+5: F6 G6
+17: F7 G7 H6 H7
+8: F8
+17: G1 G2
+8: H1 H2 H3
+29: H5 I5 I6 I7
+24: H8 H9 I8 I9
+13: I1 I2 I3

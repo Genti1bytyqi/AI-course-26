@@ -1,0 +1,100 @@
+easy_1     bt    static  solved    nodes=    820372 backtracks=    712904 time=  0.311s
+easy_1     fc    static  solved    nodes=      4461 backtracks=      2719 time=  0.006s
+easy_1     fc    mrv     solved    nodes=      3669 backtracks=       953 time=  0.007s
+easy_1     mac   static  solved    nodes=        81 backtracks=         0 time=  0.001s
+easy_1     mac   mrv     solved    nodes=        81 backtracks=         0 time=  0.001s
+easy_1     mac+  static  solved    nodes=        81 backtracks=         0 time=  0.006s
+easy_1     mac+  mrv     solved    nodes=        81 backtracks=         0 time=  0.005s
+easy_2     bt    static  solved    nodes=    610654 backtracks=    533816 time=  0.228s
+easy_2     fc    static  solved    nodes=      6979 backtracks=      3038 time=  0.010s
+easy_2     fc    mrv     solved    nodes=      3624 backtracks=      1229 time=  0.007s
+easy_2     mac   static  solved    nodes=        87 backtracks=         2 time=  0.001s
+easy_2     mac   mrv     solved    nodes=        87 backtracks=         2 time=  0.001s
+easy_2     mac+  static  solved    nodes=        81 backtracks=         0 time=  0.004s
+easy_2     mac+  mrv     solved    nodes=        81 backtracks=         0 time=  0.004s
+easy_3     bt    static  solved    nodes=    217798 backtracks=    193128 time=  0.078s
+easy_3     fc    static  solved    nodes=      5575 backtracks=      2519 time=  0.008s
+easy_3     fc    mrv     solved    nodes=      1680 backtracks=       397 time=  0.003s
+easy_3     mac   static  solved    nodes=       108 backtracks=         4 time=  0.002s
+easy_3     mac   mrv     solved    nodes=        91 backtracks=         4 time=  0.001s
+easy_3     mac+  static  solved    nodes=        81 backtracks=         0 time=  0.005s
+easy_3     mac+  mrv     solved    nodes=        81 backtracks=         0 time=  0.005s
+easy_4     bt    static  solved    nodes=     42948 backtracks=     37963 time=  0.015s
+easy_4     fc    static  solved    nodes=       403 backtracks=       140 time=  0.001s
+easy_4     fc    mrv     solved    nodes=       558 backtracks=       127 time=  0.001s
+easy_4     mac   static  solved    nodes=        81 backtracks=         0 time=  0.001s
+easy_4     mac   mrv     solved    nodes=        81 backtracks=         0 time=  0.001s
+easy_4     mac+  static  solved    nodes=        81 backtracks=         0 time=  0.004s
+easy_4     mac+  mrv     solved    nodes=        81 backtracks=         0 time=  0.004s
+hard_1     bt    static  solved    nodes=  60683002 backtracks=  53939056 time= 23.428s
+hard_1     fc    static  solved    nodes=     25439 backtracks=     13384 time=  0.036s
+hard_1     fc    mrv     solved    nodes=      2948 backtracks=       873 time=  0.006s
+hard_1     mac   static  solved    nodes=       124 backtracks=        23 time=  0.010s
+hard_1     mac   mrv     solved    nodes=        85 backtracks=         2 time=  0.005s
+hard_1     mac+  static  solved    nodes=        89 backtracks=         8 time=  0.012s
+hard_1     mac+  mrv     solved    nodes=        82 backtracks=         1 time=  0.009s
+hard_2     bt    static  solved    nodes=    404609 backtracks=    354793 time=  0.163s
+hard_2     fc    static  solved    nodes=      2742 backtracks=      1303 time=  0.004s
+hard_2     fc    mrv     solved    nodes=      2061 backtracks=       688 time=  0.004s
+hard_2     mac   static  solved    nodes=        91 backtracks=         7 time=  0.004s
+hard_2     mac   mrv     solved    nodes=        88 backtracks=         4 time=  0.005s
+hard_2     mac+  static  solved    nodes=        83 backtracks=         2 time=  0.007s
+hard_2     mac+  mrv     solved    nodes=        81 backtracks=         0 time=  0.007s
+hard_3     bt    static  solved    nodes=  14468583 backtracks=  12859749 time=  5.006s
+hard_3     fc    static  solved    nodes=    118105 backtracks=     63041 time=  0.166s
+hard_3     fc    mrv     solved    nodes=    100427 backtracks=     38444 time=  0.207s
+hard_3     mac   static  solved    nodes=       554 backtracks=       292 time=  0.055s
+hard_3     mac   mrv     solved    nodes=       139 backtracks=        19 time=  0.009s
+hard_3     mac+  static  solved    nodes=       270 backtracks=       138 time=  0.045s
+hard_3     mac+  mrv     solved    nodes=        87 backtracks=         4 time=  0.010s
+hard_4     bt    static  timeout   nodes=  87551488 backtracks=  77665936 time= 30.000s
+hard_4     fc    static  timeout   nodes=  19901440 backtracks=   9580252 time= 30.000s
+hard_4     fc    mrv     timeout   nodes=  14308864 backtracks=   4804481 time= 30.000s
+hard_4     mac   static  timeout   nodes=    238080 backtracks=     89018 time= 30.002s
+hard_4     mac   mrv     solved    nodes=       162 backtracks=        29 time=  0.028s
+hard_4     mac+  static  solved    nodes=     44238 backtracks=     19593 time= 12.489s
+hard_4     mac+  mrv     solved    nodes=        87 backtracks=         3 time=  0.016s
+medium_1   bt    static  solved    nodes=  82256625 backtracks=  73116964 time= 28.150s
+medium_1   fc    static  solved    nodes=   1092214 backtracks=    582400 time=  1.574s
+medium_1   fc    mrv     solved    nodes=    531100 backtracks=    256570 time=  0.998s
+medium_1   mac   static  solved    nodes=     18954 backtracks=      8590 time=  2.041s
+medium_1   mac   mrv     solved    nodes=      1169 backtracks=       279 time=  0.136s
+medium_1   mac+  static  solved    nodes=      3299 backtracks=      1563 time=  0.746s
+medium_1   mac+  mrv     solved    nodes=       308 backtracks=        80 time=  0.085s
+medium_2   bt    static  solved    nodes=   1366054 backtracks=   1160772 time=  0.525s
+medium_2   fc    static  solved    nodes=     12534 backtracks=      6537 time=  0.017s
+medium_2   fc    mrv     solved    nodes=      2612 backtracks=       834 time=  0.005s
+medium_2   mac   static  solved    nodes=        95 backtracks=        11 time=  0.005s
+medium_2   mac   mrv     solved    nodes=        89 backtracks=         6 time=  0.004s
+medium_2   mac+  static  solved    nodes=        83 backtracks=         2 time=  0.007s
+medium_2   mac+  mrv     solved    nodes=        83 backtracks=         1 time=  0.008s
+medium_3   bt    static  solved    nodes=  76049962 backtracks=  67599907 time= 26.761s
+medium_3   fc    static  solved    nodes=   1262389 backtracks=    603850 time=  1.766s
+medium_3   fc    mrv     solved    nodes=   3498606 backtracks=   1365411 time=  7.577s
+medium_3   mac   static  solved    nodes=     12037 backtracks=      4715 time=  0.739s
+medium_3   mac   mrv     solved    nodes=      1853 backtracks=       593 time=  0.224s
+medium_3   mac+  static  solved    nodes=      4168 backtracks=      1990 time=  0.554s
+medium_3   mac+  mrv     solved    nodes=       656 backtracks=       171 time=  0.151s
+medium_4   bt    static  solved    nodes=  42545262 backtracks=  37346172 time= 14.104s
+medium_4   fc    static  solved    nodes=    113378 backtracks=     53575 time=  0.169s
+medium_4   fc    mrv     solved    nodes=      8236 backtracks=      3016 time=  0.016s
+medium_4   mac   static  solved    nodes=       228 backtracks=        86 time=  0.007s
+medium_4   mac   mrv     solved    nodes=       121 backtracks=        11 time=  0.004s
+medium_4   mac+  static  solved    nodes=        81 backtracks=         0 time=  0.006s
+medium_4   mac+  mrv     solved    nodes=        81 backtracks=         0 time=  0.005s
+# Rezultatet (kufiri i kohës 30 s për enigmë)
+
+Mesatarja e nyjeve dhe kohës mbi enigmat e zgjidhura; `zgj.` = sa enigma u zgjidhën brenda kufirit.
+
+| Algoritmi | Renditja | easy: zgj. | easy: nyje | easy: koha (s) | medium: zgj. | medium: nyje | medium: koha (s) | hard: zgj. | hard: nyje | hard: koha (s) |
+|---|---|---|---|---|---|---|---|---|---|---|
+| bt | static | 4/4 | 422,943 | 0.158 | 4/4 | 50,554,476 | 17.385 | 3/4 | 25,185,398 | 9.532 |
+| fc | static | 4/4 | 4,354 | 0.006 | 4/4 | 620,129 | 0.881 | 3/4 | 48,762 | 0.069 |
+| fc | mrv | 4/4 | 2,383 | 0.005 | 4/4 | 1,010,138 | 2.149 | 3/4 | 35,145 | 0.072 |
+| mac | static | 4/4 | 89 | 0.001 | 4/4 | 7,828 | 0.698 | 3/4 | 256 | 0.023 |
+| mac | mrv | 4/4 | 85 | 0.001 | 4/4 | 808 | 0.092 | 4/4 | 118 | 0.012 |
+| mac+ | static | 4/4 | 81 | 0.005 | 4/4 | 1,908 | 0.328 | 4/4 | 11,170 | 3.138 |
+| mac+ | mrv | 4/4 | 81 | 0.004 | 4/4 | 282 | 0.062 | 4/4 | 84 | 0.010 |
+
+Të gjitha zgjidhjet e gjetura u kontrolluan nga validatori i pavarur: OK
+
