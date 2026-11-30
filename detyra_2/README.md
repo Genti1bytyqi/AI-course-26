@@ -9,7 +9,7 @@
 Çdo folder ka `README.md` (përdorimi) dhe `REPORT.md` (modeli, formula dhe rezultatet).
 
 ```
-cd "Detyra 2/<folderi>"
+cd detyra_2/<folderi>
 python3 main.py          # ekzekuton detyrën
 python3 -m unittest -v   # teste
 ```
