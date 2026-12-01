@@ -1,8 +1,8 @@
 """Zgjidhës SAT i thjeshtë CDCL (Conflict-Driven Clause Learning), vetëm me librarinë standarde.
 
 Përmban: dy literale të vëzhguara (two watched literals), mësimin e klauzolave me 1-UIP,
-minimizimin e klauzolës së mësuar, heuristikën VSIDS, ruajtjen e fazës (phase saving),
-rifillimet Luby dhe fshirjen periodike të klauzolave të mësuara.
+minimizimin e klauzolës së mësuar, heuristikën VSIDS, ruajtjen e fazës (phase saving)
+dhe rifillimet Luby.
 
 Literalet janë numra të plotë si në DIMACS: v > 0 është variabla e vërtetë, -v e mohuar.
 Kthen (True, modeli) / (False, None) / (None, None) kur mbaron kufiri i konflikteve.
@@ -41,7 +41,6 @@ class Solver:
         self.trail: list[int] = []
         self.trail_lim: list[int] = []
         self.qhead = 0
-        self.learnts: list[list[int]] = []
         self.var_inc = 1.0
         self.heap = [(0.0, v) for v in range(1, num_vars + 1)]
         heapq.heapify(self.heap)
@@ -204,26 +203,6 @@ class Solver:
         del self.trail_lim[lvl:]
         self.qhead = len(self.trail)
 
-    def _reduce_db(self) -> None:
-        """Mbaj gjysmën e klauzolave të mësuara: ato të shkurtra dhe ato që janë arsye aktive."""
-        locked = {id(self.reason[abs(c[0])]) for c in self.learnts
-                  if self.value[abs(c[0])] != 0 and self.reason[abs(c[0])] is c}
-        self.learnts.sort(key=len)
-        half = len(self.learnts) // 2
-        keep, drop = [], set()
-        for i, c in enumerate(self.learnts):
-            if i < half or len(c) <= 2 or id(c) in locked:
-                keep.append(c)
-            else:
-                drop.add(id(c))
-        if not drop:
-            return
-        for lit in self.watches:
-            ws = self.watches[lit]
-            if ws:
-                self.watches[lit] = [c for c in ws if id(c) not in drop]
-        self.learnts = keep
-
     # ---------------------------------------------------------------- kryesorja
     def solve(self, max_conflicts: int | None = None, time_limit: float | None = None):
         if not self.ok:
@@ -234,7 +213,6 @@ class Solver:
         restart_i = 1
         budget = 100 * luby(restart_i)
         since_restart = 0
-        max_learnts = max(2000, self.n // 2)
         while True:
             confl = self._propagate()
             if confl is not None:
@@ -249,7 +227,6 @@ class Solver:
                 else:
                     self.watches[-learnt[0]].append(learnt)
                     self.watches[-learnt[1]].append(learnt)
-                    self.learnts.append(learnt)
                     self.stats["learned"] += 1
                     self._assign(learnt[0], learnt)
                 self.var_inc /= 0.95
@@ -264,9 +241,6 @@ class Solver:
                     budget = 100 * luby(restart_i)
                     since_restart = 0
                     self._backtrack(0)
-                    if len(self.learnts) > max_learnts:
-                        self._reduce_db()
-                        max_learnts = int(max_learnts * 1.1)
                     continue
                 v = self._pick()
                 if v == 0:

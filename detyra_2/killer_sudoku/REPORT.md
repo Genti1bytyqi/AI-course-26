@@ -87,14 +87,23 @@ Zgjidhja e kërkesës funksionon me çdo enigmë në formatin tekst (`README.md`
 shkruar me dorë. Për eksperimentet u gjeneruan 12 enigma (`killer/generator.py`):
 
 1. Ndërtohet një rrjetë e plotë Sudoku e rastësishme.
-2. Rrjeta ndahet në kafaze të lidhura pa shifra të përsëritura. Niveli përcakton madhësinë e kafazeve:
-   *easy* 1–3 qeliza, *medium* 2–4, *hard* 2–5 (kafazet e mëdha i lënë më shumë kombinime secilit kafaz).
+2. Rrjeta ndahet në kafaze të lidhura pa shifra të përsëritura. Niveli përcakton madhësinë **e synuar** të
+   kafazeve: *easy* 1–3 qeliza, *medium* 2–4, *hard* 2–5 (kafazet e mëdha lejojnë më shumë kombinime).
 3. **Uniciteti:** zgjidhësi MAC+ kërkon deri në 2 zgjidhje. Nëse gjen 2, kafazi i një qelize ku ato ndryshojnë
    ndahet dhe kontrolli përsëritet. Kështu çdo enigmë ka **saktësisht një zgjidhje** (si te sudoku.com).
    Testi `test_generated_puzzles_are_unique` e verifikon këtë për të 12 enigmat.
 
-Hapi 3 mund të krijojë kafaze me 1 qelizë edhe te *medium/hard*. Prandaj niveli përshkruan madhësinë e kafazeve,
-jo vështirësinë e matur. Vështirësinë reale e tregon më mirë numri i nyjeve të FC (§5).
+Hapat 2 dhe 3 i ndryshojnë pak madhësitë (një qelizë e mbetur vetëm bashkohet me fqinjin, ose një kafaz
+ndahet). Madhësitë reale në 12 enigmat:
+
+| Niveli | Kafaze për enigmë | 1 qelizë | 2 | 3 | 4 | 5 | 6–7 |
+|---|---|---:|---:|---:|---:|---:|---:|
+| easy | 38–44 | 46 | 71 | 44 | 1 | – | – |
+| medium | 26–32 | 15 | 32 | 41 | 21 | 4 | 3 |
+| hard | 23–32 | 19 | 24 | 30 | 18 | 14 | 4 |
+
+Pra niveli përshkruan madhësinë e kafazeve, jo vështirësinë e matur. Vështirësinë reale e tregon më mirë
+numri i nyjeve të FC (§5): p.sh. `medium_1` dhe `medium_3` dolën më të vështira se shumica e *hard*.
 
 ## 5. Rezultatet
 
@@ -160,7 +169,7 @@ i domeneve). Megjithatë numri i nyjeve bie aq shumë sa MAC+/MRV ka kohën mesa
 **Përfundim:** Killer Sudoku zgjidhet në mënyrë efikase si CSP me **MAC + GAC për kafazet + hidden singles
 + MRV**: nën 0.2 s për secilën enigmë, me pak ose aspak kthim mbrapa. BT i thjeshtë provon deri në
 88 milion caktime dhe nuk e zgjidh `hard_4` brenda 30 s. Kjo tregon pse propagimi i kufizimeve është
-thelbi i Constraint Programming.
+ideja kryesore e Constraint Programming: sa më shumë kufizimet "punojnë" para kërkimit, aq më pak kërkim duhet.
 
 ## 7. Verifikimi (`test_killer.py`)
 
@@ -171,3 +180,11 @@ thelbi i Constraint Programming.
 - Enigmat me shuma të ndryshuara: FC dhe MAC+ pajtohen nëse ka zgjidhje apo jo.
 - Të 12 enigmat kanë zgjidhje unike.
 - Çdo zgjidhje kontrollohet nga një validator i pavarur (`puzzle.violations`) që nuk e përdor modelin CSP.
+
+## 8. Kufizimet e zgjidhjes
+
+- Enigmat për eksperimente i gjeneruam vetë (me zgjidhje unike), sepse sudoku.com nuk i jep enigmat në
+  format që lexohet nga programi. Një enigmë nga faqja mund të shkruhet me dorë në formatin tekst.
+- Koha matet në Python dhe varet nga kompjuteri. Prandaj krahasimin kryesor e bëjmë me numrin e nyjeve.
+- AllDifferent e trajtojmë me kufizime binare ≠ plus rregullin "hidden single". Ekzistojnë propagues më
+  të fortë për AllDifferent (p.sh. algoritmi i Régin me çiftim në graf), por për këto enigma nuk ishin të nevojshëm.

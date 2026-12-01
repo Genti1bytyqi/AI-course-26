@@ -138,7 +138,7 @@ Instanca planted, N ∈ {5, 6, 7, 8}, dendësia 15%, 6 seed, vendosje fillestare
 | heuristika | e pranueshme | të zgjidhura | **përgjigje jo-optimale** | h(fillimi) > optimumi | mesatarja e nyjeve të zgjeruara |
 |---|---|---|---|---|---|
 | h0_zero (UCS) | po | 19 / 24 | 0 | 0 | 8 372 |
-| h_pairs | jo | 24 / 24 | **6 nga 19** (deri +3 lëvizje te N=8) | 18 nga 19 | 23 |
+| h_pairs | jo | 24 / 24 | **6 nga 19** (deri +2 lëvizje) | 18 nga 19 | 23 |
 | h_conflicted | jo | 24 / 24 | **7 nga 19** (deri +2 lëvizje) | 19 nga 19 | 32 |
 | **h_matching** | po | **24 / 24** | **0** | 0 | 112 |
 
@@ -147,7 +147,8 @@ Shënime:
   A\*[h_matching] dha çdo herë saktësisht të njëjtën kosto.
 - "Jo-optimale" numërohet kundrejt optimumit të UCS, kështu përfshihen vetëm ato 19 instanca.
 - Nëse optimumi i h_matching përdoret si referencë (i vlefshëm sipas §6), h_pairs kthen gjithsej 14
-  lëvizje të tepërta në të 24 ekzekutimet, dhe h_conflicted 14.
+  lëvizje të tepërta në të 24 ekzekutimet, dhe h_conflicted 14. Rasti më i keq është +3 lëvizje
+  (h_pairs, një instancë me N = 8 ku UCS nuk përfundoi).
 
 ### 5.3 Eksperimenti 3 — Kontrolli i saktë kundrejt h\*
 
