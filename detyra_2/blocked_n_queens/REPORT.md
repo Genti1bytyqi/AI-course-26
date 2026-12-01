@@ -6,6 +6,14 @@
 
 ---
 
+## Kërkesat dhe ku trajtohen
+
+| Kërkesa | Ku në raport | Ku në kod |
+|---|---|---|
+| 1. Zgjidhja e problemit Blocked N-Queens me algoritmin A\* | §2, §3 | `bqueens/search.py`, `incremental.py`, `repair.py` |
+| 2. Të paktën tri heuristika dhe krahasimi i tyre eksperimental | §4, §5 | `incremental.py`, `repair.py`, `benchmark.py` |
+| 3. Propozimi i një heuristike të pranueshme (admissible) bazuar në rezultatet | §6 | `h5_hall`, `h_matching`, `admissibility.py` |
+
 ## 1. Problemi
 
 Burimi: [ASP Competition — Blocked N-Queens](https://dtai.cs.kuleuven.be/events/ASP-competition/Benchmarks/BlockedQueens.shtml).
@@ -188,7 +196,7 @@ Në tabela të vogla (N ∈ {5, 6}, 5 seed) llogaritëm h\* të vërtetë për *
    që nuk mund të plotësohen dhe zgjidh 115 nga 126.
 4. **h3 dhe h4 jo të pranueshme i përkeqësojnë gjërat këtu.** Ato e bëjnë f të rritet ndërsa tabela
    mbushet. A\* atëherë kthehet vazhdimisht te nyjet e cekëta e pak të kufizuara dhe sillet më shumë si
-   kërkimi në gjerësi: kufiri mesatar 135 000–167 000 nyje kundrejt 54 për h1, plus 40–60× më shumë kohë
+   kërkimi në gjerësi: radha (frontier) arrin mesatarisht 135 000–167 000 nyje, kundrejt 54 për h1, plus 40–60× më shumë kohë
    për nyje. Në A ato nuk mund të japin përgjigje të gabuar, sepse çdo qëllim kushton N. Por kushtojnë
    shumë punë.
 5. **Në Formulimin B, mbivlerësimi kushton optimalitetin.** h_pairs dhe h_conflicted janë shumë të

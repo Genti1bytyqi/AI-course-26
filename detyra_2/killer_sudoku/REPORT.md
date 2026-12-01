@@ -7,6 +7,14 @@
 
 ---
 
+## Kërkesat dhe ku trajtohen
+
+| Kërkesa | Ku në raport | Ku në kod |
+|---|---|---|
+| 1. Modelimi i Killer Sudoku si CSP (variablat, domenet, kufizimet) | §2 | `killer/csp.py` (`KillerCSP`) |
+| 2. Zgjidhja me teknika të Constraint Programming (BT, FC, MAC, MRV) | §3 | `KillerCSP.solve`, `propagate`, `cage_supports` |
+| 3. Eksperimentet dhe krahasimi i algoritmeve | §4, §5, §6 | `killer/benchmark.py`, `results/` |
+
 ## 1. Problemi
 
 Burimi: [sudoku.com/killer](https://sudoku.com/killer).

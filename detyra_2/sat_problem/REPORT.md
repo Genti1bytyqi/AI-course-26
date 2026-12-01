@@ -6,6 +6,14 @@ dhe zgjidhet me zgjidhësin CDCL në `seating/solver.py`.
 
 ---
 
+## Kërkesat dhe ku trajtohen
+
+| Kërkesa | Ku në raport | Ku në kod |
+|---|---|---|
+| 1. Variablat propozicionale të problemit | §2 | `Encoder.x` në `seating/encoding.py` |
+| 2. Formula SAT (CNF) për të gjitha kushtet: një tavolinë për mysafir, kapaciteti, çiftet që nuk ulen bashkë, çiftet që ulen bashkë, balanci i gjinisë | §3, §4, §5 | `seating/encoding.py` |
+| 3. Kontrolli që formula është e saktë (zgjidhja dhe verifikimi) | §6, §7, §8 | `seating/solver.py`, `instance.violations`, `test_seating.py` |
+
 ## 1. Problemi
 
 - **n = 100** mysafirë M1..M100, **T = 10** tavolina, **S = 10** karriga për tavolinë.

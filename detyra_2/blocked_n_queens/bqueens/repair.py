@@ -98,8 +98,10 @@ def h_matching(p: RepairProblem, s) -> float:
       mbretëreshave të lëvizura është mbulim kulmesh, kështu  lëvizjet optimale >= mbulimi minimal.
     * Brinjët e një çiftimi nuk ndajnë kulme, kështu secila kërkon mbretëreshën e vet të lëvizur ->
       mbulimi minimal i kulmeve >= |çdo çiftim|.
-    Pra |çiftimi| <= h*(s). Çiftimin maksimal e ndërtojmë në mënyrë lakmitare, duke marrë fillimisht
-    brinjët me skaje me shkallë më të ulët (kjo zakonisht jep çiftim më të madh)."""
+    Pra |çiftimi| <= h*(s). Çiftimin e ndërtojmë në mënyrë lakmitare (greedy), duke marrë fillimisht
+    brinjët me skaje me shkallë më të ulët (kjo zakonisht jep çiftim më të madh). Çiftimi lakmitar
+    nuk mund të zgjerohet më (maximal), por nuk është domosdo më i madhi i mundshëm (maximum);
+    meqë |çdo çiftim| <= h*, heuristika mbetet e pranueshme."""
     pairs = conflict_pairs(s)
     if not pairs:
         return 0
