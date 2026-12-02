@@ -79,7 +79,7 @@ së fundit > w. Prandaj çdo permutacion i gjetur jep shumë pika njëherësh.
 
 - **Bitset:** fqinjësia e çdo kulmi është një numër i plotë Python (biti u = 1 nëse ka brinjë).
   Eliminimi i v është `adj[u] |= adj[v]` për çdo fqinj u, që Python e bën në C. Një vlerësim i plotë
-  zgjat ~2 ms (easy), ~15 ms (medium) dhe ~70 ms (hard).
+  zgjat ~4 ms (easy), ~20 ms (medium) dhe ~100 ms (hard).
 - **Vlerësim inkremental:** ruajmë një "fotografi" të grafit çdo 32 pozicione. Një lëvizje që ndryshon
   permutacionin nga pozicioni a rillogaritet vetëm nga fotografia para a.
 - **Klika përfundimtare:** kur kulmet e mbetura janë klikë (shuma e shkallëve = r(r − 1)), shkallët e
@@ -173,7 +173,37 @@ Prandaj në optimizuesin e plotë SA ekzekutohet në raunde të shkurtra që rin
 
 ## 6. Rezultatet përfundimtare
 
-RESULTS_PLACEHOLDER
+Optimizuesi u ekzekutua në një laptop: easy dhe hard 5 orë (3 dhe 4 procese), medium ~3 orë
+(4 procese). Rezultatet janë rillogaritur nga e para me `python3 -m torso evaluate` (score = −HV, më i
+vogël = më mirë).
+
+| graf | n | pas konstruktimit | rezultati përfundimtar | gjerësia me t = 0 | vektorë | HV maksimal i mundshëm (n²) |
+|---|---:|---:|---:|---:|---:|---:|
+| easy (`small-graph`) | 1357 | −1 824 930 | **−1 826 900** | 19 → **17** | 18 | 1 841 449 (99.2 %) |
+| medium (`medium-graph`) | 1399 | −1 639 972 | **−1 641 957** | **261** | 20 | 1 957 201 (83.9 %) |
+| hard (`large-graph`) | 2426 | −5 500 634 | **−5 501 817** | **499** (optimale) | 20 | 5 885 476 (93.5 %) |
+
+- **easy:** kërkimi lokal (SA mbi gjerësinë) e uli gjerësinë me t = 0 nga 19 në 18 (raundi 18) dhe në 17
+  (raundi 25), secili hap vlen ~1357 pikë HV. Gjerësitë e mundshme janë vetëm 0…17, prandaj 18 vektorë
+  janë maksimumi i dobishëm (një vektor i 19-të do të ishte i dominuar nga (17, 0)).
+- **medium:** gjerësia 261 me t = 0 erdhi nga GRASP min-fill. Raundet e SA-së përmirësuan pikat e
+  ndërmjetme të frontit (+2 000 HV).
+- **hard:** klika me 500 kulme e bën 499 kufi të poshtëm, pra pika (499, 0) është optimale. Pjesa tjetër
+  e frontit vjen nga peeling dhe SA.
+
+Pikat përfundimtare (gjerësia, t):
+
+- **easy:** (0, 1356), (1, 1085), (2, 1071), (3, 1057), (4, 1047), (5, 1037), (6, 1029), (7, 1017),
+  (8, 1011), (9, 934), (10, 905), (11, 777), (12, 713), (13, 671), (14, 428), (15, 207), (16, 204), (17, 0)
+- **medium:** (7, 1375), (19, 1355), (31, 1337), (45, 1315), (57, 1295), (70, 1282), (84, 1268),
+  (98, 1254), (112, 1240), (126, 1226), (140, 1212), (154, 1198), (168, 1180), (181, 1165), (196, 1089),
+  (204, 1064), (219, 1030), (230, 1011), (245, 991), (261, 0)
+- **hard:** (19, 2286), (39, 2112), (54, 1967), (67, 1723), (85, 1491), (99, 1320), (113, 1203),
+  (127, 1016), (145, 912), (168, 802), (193, 697), (215, 609), (238, 515), (267, 405), (299, 300),
+  (332, 234), (365, 168), (399, 100), (449, 50), (499, 0)
+
+Dorëzimet janë në `results/submission_easy.json`, `submission_medium.json`, `submission_hard.json`
+(formati i ESA-s) dhe ngarkohen në <https://optimize.esa.int/submit>.
 
 ## 7. Verifikimi (`test_torso.py`)
 

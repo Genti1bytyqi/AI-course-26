@@ -267,3 +267,560 @@
 [medium   1720.2s] sa_target w=19 -> t=1355 it=2421 (60s) new points: 0
 [medium   1720.2s] sa_target w=45 -> t=1315 it=2487 (60s) new points: 1
 [medium   1720.2s] sa_target w=7 -> t=1375 it=2315 (60s) new points: 0
+[medium   1780.3s] sa_target w=57 -> t=1295 it=2545 (60s) new points: 0
+[medium   1780.4s] sa_target w=71 -> t=1281 it=2347 (60s) new points: 0
+[medium   1780.5s] sa_target w=99 -> t=1253 it=2231 (60s) new points: 0
+[medium   1780.5s] sa_target w=85 -> t=1267 it=2174 (60s) new points: 0
+[medium   1840.6s] sa_target w=113 -> t=1239 it=2124 (60s) new points: 0
+[medium   1840.9s] sa_target w=127 -> t=1225 it=2274 (60s) new points: 0
+[medium   1840.9s] sa_target w=141 -> t=1211 it=1959 (60s) new points: 0
+[medium   1841.1s] sa_target w=155 -> t=1197 it=2074 (61s) new points: 0
+[medium   1900.9s] sa_target w=169 -> t=1183 it=2175 (60s) new points: 0
+[medium   1901.1s] sa_target w=183 -> t=1169 it=2090 (60s) new points: 0
+[medium   1901.2s] sa_target w=197 -> t=1113 it=2465 (60s) new points: 8
+[medium   1901.3s] sa_target w=204 -> t=1080 it=2313 (60s) new points: 12
+[medium   1961.1s] sa_target w=220 -> t=1047 it=1820 (60s) new points: 8
+[medium   1961.3s] sa_target w=230 -> t=1021 it=1690 (60s) new points: 14
+[medium   1961.5s] sa_target w=244 -> t=1006 it=1465 (60s) new points: 14
+[medium   1961.5s] sa_target w=11 -> t=1370 it=1982 (60s) new points: 2
+[medium   2021.2s] sa_target w=29 -> t=1341 it=2175 (60s) new points: 0
+[medium   2021.6s] sa_target w=40 -> t=1324 it=2143 (60s) new points: 0
+[medium   2021.7s] sa_target w=48 -> t=1312 it=2099 (60s) new points: 0
+[medium   2021.8s] sa_target w=63 -> t=1289 it=2121 (60s) new points: 0
+[medium   2081.4s] sa_target w=81 -> t=1271 it=2364 (60s) new points: 0
+[medium   2081.8s] sa_target w=93 -> t=1259 it=2217 (60s) new points: 0
+[medium   2082.0s] sa_target w=110 -> t=1242 it=2190 (60s) new points: 0
+[medium   2082.1s] sa_target w=123 -> t=1229 it=2294 (60s) new points: 0
+[medium   2141.7s] sa_target w=129 -> t=1223 it=2570 (60s) new points: 0
+[medium   2142.1s] sa_target w=151 -> t=1201 it=2454 (60s) new points: 0
+[medium   2142.1s] sa_target w=156 -> t=1196 it=2484 (60s) new points: 0
+[medium   2142.3s] sa_target w=177 -> t=1175 it=2418 (60s) new points: 0
+[medium   2201.9s] sa_target w=188 -> t=1164 it=1999 (60s) new points: 0
+[medium   2202.4s] sa_target w=208 -> t=1079 it=2296 (60s) new points: 0
+[medium   2202.4s] sa_target w=202 -> t=1114 it=2456 (60s) new points: 0
+[medium   2202.4s] sa_target w=224 -> t=1042 it=2390 (60s) new points: 7
+[medium   2262.1s] sa_target w=242 -> t=1010 it=1573 (60s) new points: 0
+[medium   2262.6s] sa_target w=260 -> t=990 it=1595 (60s) new points: 0
+[medium   2322.4s] sa_width (261, 1.33374) it=12830 (120s) new points: 0
+[medium   2322.5s] sa_width (261, 1.33374) it=10067 (120s) new points: 0
+[medium   2382.2s] sa_width (261, 1.33374) it=12320 (120s) new points: 0
+[medium   2382.6s] sa_width (261, 1.33374) it=9384 (120s) new points: 0
+[medium   2382.8s] round 3: HV20 = 1,640,758  score = -1,640,758  t=0 width = 261  points = [(7, 1375), (19, 1355), (31, 1337), (45, 1315), (57, 1295), (70, 1282), (84, 1268), (98, 1254), (112, 1240), (126, 1226), (140, 1212), (154, 1198), (168, 1184), (182, 1170), (196, 1117), (204, 1080), (220, 1047), (230, 1021), (245, 1005), (261, 0)]
+[medium   2443.0s] sa_target w=7 -> t=1375 it=2445 (60s) new points: 0
+[medium   2443.1s] sa_target w=31 -> t=1337 it=2358 (60s) new points: 0
+[medium   2443.1s] sa_target w=19 -> t=1355 it=2232 (60s) new points: 0
+[medium   2443.1s] sa_target w=45 -> t=1315 it=2651 (60s) new points: 0
+[medium   2503.2s] sa_target w=57 -> t=1295 it=2385 (60s) new points: 0
+[medium   2503.3s] sa_target w=84 -> t=1268 it=2297 (60s) new points: 0
+[medium   2503.3s] sa_target w=98 -> t=1254 it=2384 (60s) new points: 1
+[medium   2503.3s] sa_target w=70 -> t=1282 it=2308 (60s) new points: 0
+[medium   2563.5s] sa_target w=112 -> t=1240 it=2027 (60s) new points: 0
+[medium   2563.5s] sa_target w=126 -> t=1226 it=1970 (60s) new points: 0
+[medium   2563.5s] sa_target w=154 -> t=1198 it=1932 (60s) new points: 0
+[medium   2563.6s] sa_target w=140 -> t=1212 it=2131 (60s) new points: 0
+[medium   2623.8s] sa_target w=204 -> t=1077 it=2337 (60s) new points: 11
+[medium   2623.8s] sa_target w=182 -> t=1170 it=2132 (60s) new points: 0
+[medium   2623.8s] sa_target w=196 -> t=1106 it=2439 (60s) new points: 8
+[medium   2623.8s] sa_target w=168 -> t=1184 it=1877 (60s) new points: 0
+[medium   2683.9s] sa_target w=220 -> t=1045 it=2300 (60s) new points: 10
+[medium   2684.0s] sa_target w=230 -> t=1021 it=1871 (60s) new points: 1
+[medium   2684.0s] sa_target w=245 -> t=1004 it=1916 (60s) new points: 26
+[medium   2684.0s] sa_target w=11 -> t=1369 it=2490 (60s) new points: 0
+[medium   2744.2s] sa_target w=65 -> t=1287 it=2673 (60s) new points: 0
+[medium   2744.2s] sa_target w=33 -> t=1335 it=2667 (60s) new points: 0
+[medium   2744.2s] sa_target w=24 -> t=1348 it=2797 (60s) new points: 0
+[medium   2744.3s] sa_target w=52 -> t=1306 it=2695 (60s) new points: 0
+[medium   2804.4s] sa_target w=73 -> t=1279 it=1922 (60s) new points: 0
+[medium   2804.5s] sa_target w=86 -> t=1266 it=2166 (60s) new points: 0
+[medium   2804.5s] sa_target w=113 -> t=1239 it=2137 (60s) new points: 0
+[medium   2804.6s] sa_target w=100 -> t=1252 it=2061 (60s) new points: 0
+[medium   2864.6s] sa_target w=133 -> t=1219 it=1943 (60s) new points: 0
+[medium   2864.7s] sa_target w=159 -> t=1193 it=1798 (60s) new points: 0
+[medium   2864.8s] sa_target w=181 -> t=1171 it=1864 (60s) new points: 0
+[medium   2864.8s] sa_target w=149 -> t=1203 it=1922 (60s) new points: 0
+[medium   2924.9s] sa_target w=197 -> t=1108 it=2520 (60s) new points: 0
+[medium   2924.9s] sa_target w=195 -> t=1157 it=2105 (60s) new points: 0
+[medium   2924.9s] sa_target w=208 -> t=1074 it=2183 (60s) new points: 1
+[medium   2925.0s] sa_target w=229 -> t=1037 it=2226 (60s) new points: 0
+[medium   2985.1s] sa_target w=239 -> t=1012 it=1803 (60s) new points: 0
+[medium   2985.2s] sa_target w=251 -> t=999 it=1840 (60s) new points: 0
+[medium   3045.0s] sa_width (261, 1.33374) it=11676 (120s) new points: 0
+[medium   3045.0s] sa_width (261, 1.33374) it=13002 (120s) new points: 0
+[medium   3105.1s] sa_width (261, 1.33374) it=11935 (120s) new points: 0
+[medium   3105.2s] sa_width (261, 1.33374) it=11814 (120s) new points: 0
+[medium   3105.4s] round 4: HV20 = 1,640,930  score = -1,640,930  t=0 width = 261  points = [(7, 1375), (19, 1355), (31, 1337), (45, 1315), (57, 1295), (70, 1282), (84, 1268), (98, 1254), (112, 1240), (126, 1226), (140, 1212), (154, 1198), (168, 1184), (182, 1170), (196, 1106), (204, 1077), (220, 1045), (230, 1021), (245, 1004), (261, 0)]
+[medium   3165.6s] sa_target w=7 -> t=1375 it=2371 (60s) new points: 0
+[medium   3165.7s] sa_target w=31 -> t=1337 it=2239 (60s) new points: 0
+[medium   3165.7s] sa_target w=19 -> t=1355 it=2266 (60s) new points: 0
+[medium   3165.7s] sa_target w=45 -> t=1315 it=2055 (60s) new points: 0
+[medium   3226.0s] sa_target w=84 -> t=1268 it=2338 (60s) new points: 0
+[medium   3226.0s] sa_target w=57 -> t=1295 it=2346 (60s) new points: 0
+[medium   3226.0s] sa_target w=98 -> t=1254 it=2223 (60s) new points: 0
+[medium   3226.1s] sa_target w=70 -> t=1282 it=2429 (60s) new points: 0
+[medium   3286.2s] sa_target w=140 -> t=1212 it=2042 (60s) new points: 0
+[medium   3286.2s] sa_target w=112 -> t=1240 it=2134 (60s) new points: 0
+[medium   3286.3s] sa_target w=154 -> t=1198 it=2092 (60s) new points: 0
+[medium   3286.3s] sa_target w=126 -> t=1226 it=2100 (60s) new points: 0
+[medium   3346.4s] sa_target w=182 -> t=1170 it=1924 (60s) new points: 0
+[medium   3346.5s] sa_target w=196 -> t=1102 it=2305 (60s) new points: 8
+[medium   3346.5s] sa_target w=168 -> t=1184 it=1875 (60s) new points: 0
+[medium   3346.6s] sa_target w=204 -> t=1075 it=2237 (60s) new points: 17
+[medium   3406.6s] sa_target w=220 -> t=1044 it=2283 (60s) new points: 10
+[medium   3406.7s] sa_target w=230 -> t=1020 it=1963 (60s) new points: 14
+[medium   3406.8s] sa_target w=245 -> t=1003 it=1843 (60s) new points: 26
+[medium   3406.9s] sa_target w=17 -> t=1361 it=2043 (60s) new points: 1
+[medium   3466.9s] sa_target w=43 -> t=1319 it=2381 (60s) new points: 0
+[medium   3466.9s] sa_target w=24 -> t=1350 it=2344 (60s) new points: 0
+[medium   3467.0s] sa_target w=51 -> t=1307 it=2312 (60s) new points: 0
+[medium   3467.1s] sa_target w=69 -> t=1283 it=2060 (60s) new points: 0
+[medium   3527.1s] sa_target w=95 -> t=1257 it=1881 (60s) new points: 0
+[medium   3527.1s] sa_target w=82 -> t=1270 it=2049 (60s) new points: 0
+[medium   3527.2s] sa_target w=107 -> t=1245 it=1868 (60s) new points: 0
+[medium   3527.4s] sa_target w=113 -> t=1239 it=1571 (60s) new points: 0
+[medium   3587.3s] sa_target w=153 -> t=1199 it=1917 (60s) new points: 0
+[medium   3587.4s] sa_target w=158 -> t=1194 it=1985 (60s) new points: 0
+[medium   3587.4s] sa_target w=134 -> t=1218 it=1971 (60s) new points: 0
+[medium   3587.6s] sa_target w=179 -> t=1173 it=1976 (60s) new points: 0
+[medium   3647.4s] sa_target w=183 -> t=1169 it=2127 (60s) new points: 0
+[medium   3647.5s] sa_target w=206 -> t=1073 it=2474 (60s) new points: 0
+[medium   3647.5s] sa_target w=198 -> t=1103 it=2569 (60s) new points: 0
+[medium   3647.8s] sa_target w=226 -> t=1037 it=2408 (60s) new points: 4
+[medium   3707.7s] sa_target w=238 -> t=1011 it=2071 (60s) new points: 7
+[medium   3707.7s] sa_target w=259 -> t=988 it=1908 (60s) new points: 12
+[medium   3767.6s] sa_width (261, 1.33374) it=12907 (120s) new points: 0
+[medium   3767.8s] sa_width (261, 1.33374) it=12517 (120s) new points: 0
+[medium   3827.7s] sa_width (261, 1.33374) it=11948 (120s) new points: 0
+[medium   3827.8s] sa_width (261, 1.33374) it=10470 (120s) new points: 0
+[medium   3827.9s] round 5: HV20 = 1,641,035  score = -1,641,035  t=0 width = 261  points = [(7, 1375), (19, 1355), (31, 1337), (45, 1315), (57, 1295), (70, 1282), (84, 1268), (98, 1254), (112, 1240), (126, 1226), (140, 1212), (154, 1198), (168, 1184), (182, 1170), (196, 1102), (204, 1075), (220, 1044), (230, 1020), (245, 1003), (261, 0)]
+[medium   3888.2s] sa_target w=19 -> t=1355 it=2332 (60s) new points: 0
+[medium   3888.2s] sa_target w=7 -> t=1375 it=2586 (60s) new points: 0
+[medium   3888.3s] sa_target w=31 -> t=1337 it=2364 (60s) new points: 0
+[medium   3888.3s] sa_target w=45 -> t=1315 it=2424 (60s) new points: 0
+[medium   3948.4s] sa_target w=57 -> t=1295 it=3122 (60s) new points: 0
+[medium   3948.4s] sa_target w=70 -> t=1282 it=2856 (60s) new points: 0
+[medium   3948.5s] sa_target w=84 -> t=1268 it=2882 (60s) new points: 0
+[medium   3948.6s] sa_target w=98 -> t=1254 it=3087 (60s) new points: 0
+[medium   4008.6s] sa_target w=126 -> t=1226 it=2138 (60s) new points: 0
+[medium   4008.6s] sa_target w=112 -> t=1240 it=2254 (60s) new points: 0
+[medium   4008.7s] sa_target w=140 -> t=1212 it=2376 (60s) new points: 0
+[medium   4008.8s] sa_target w=154 -> t=1198 it=2035 (60s) new points: 0
+[medium   4068.8s] sa_target w=182 -> t=1170 it=1772 (60s) new points: 0
+[medium   4068.8s] sa_target w=196 -> t=1100 it=2069 (60s) new points: 8
+[medium   4068.9s] sa_target w=168 -> t=1184 it=1885 (60s) new points: 0
+[medium   4069.0s] sa_target w=204 -> t=1074 it=2108 (60s) new points: 16
+[medium   4129.0s] sa_target w=220 -> t=1042 it=2412 (60s) new points: 10
+[medium   4129.0s] sa_target w=230 -> t=1020 it=2156 (60s) new points: 0
+[medium   4129.1s] sa_target w=245 -> t=1002 it=2037 (60s) new points: 14
+[medium   4129.2s] sa_target w=17 -> t=1359 it=2493 (60s) new points: 0
+[medium   4189.2s] sa_target w=21 -> t=1353 it=2404 (60s) new points: 0
+[medium   4189.4s] sa_target w=39 -> t=1325 it=2641 (60s) new points: 0
+[medium   4189.4s] sa_target w=58 -> t=1294 it=2790 (60s) new points: 0
+[medium   4189.5s] sa_target w=50 -> t=1310 it=2523 (60s) new points: 0
+[medium   4249.5s] sa_target w=71 -> t=1281 it=2237 (60s) new points: 0
+[medium   4249.7s] sa_target w=87 -> t=1265 it=2330 (60s) new points: 0
+[medium   4249.7s] sa_target w=122 -> t=1230 it=2035 (60s) new points: 0
+[medium   4249.8s] sa_target w=109 -> t=1243 it=2190 (60s) new points: 0
+[medium   4309.7s] sa_target w=134 -> t=1218 it=2114 (60s) new points: 0
+[medium   4309.9s] sa_target w=153 -> t=1199 it=2238 (60s) new points: 0
+[medium   4310.0s] sa_target w=174 -> t=1178 it=2047 (60s) new points: 0
+[medium   4310.1s] sa_target w=166 -> t=1186 it=2112 (60s) new points: 0
+[medium   4370.0s] sa_target w=188 -> t=1164 it=2154 (60s) new points: 0
+[medium   4370.0s] sa_target w=203 -> t=1090 it=2496 (60s) new points: 1
+[medium   4370.2s] sa_target w=205 -> t=1073 it=2426 (60s) new points: 0
+[medium   4370.2s] sa_target w=225 -> t=1039 it=2431 (60s) new points: 0
+[medium   4430.2s] sa_target w=238 -> t=1012 it=1923 (60s) new points: 0
+[medium   4430.4s] sa_target w=258 -> t=990 it=1834 (60s) new points: 0
+[medium   4490.3s] sa_width (261, 1.33374) it=12569 (120s) new points: 0
+[medium   4490.3s] sa_width (261, 1.33374) it=10443 (120s) new points: 0
+[medium   4550.2s] sa_width (261, 1.33374) it=11651 (120s) new points: 0
+[medium   4550.4s] sa_width (261, 1.33374) it=10766 (120s) new points: 0
+[medium   4550.6s] round 6: HV20 = 1,641,103  score = -1,641,103  t=0 width = 261  points = [(7, 1375), (19, 1355), (31, 1337), (45, 1315), (57, 1295), (70, 1282), (84, 1268), (98, 1254), (112, 1240), (126, 1226), (140, 1212), (154, 1198), (168, 1184), (182, 1170), (196, 1100), (204, 1074), (220, 1042), (230, 1020), (245, 1002), (261, 0)]
+[medium   4610.9s] sa_target w=45 -> t=1315 it=2476 (60s) new points: 0
+[medium   4610.9s] sa_target w=19 -> t=1355 it=2499 (60s) new points: 0
+[medium   4611.0s] sa_target w=31 -> t=1337 it=2284 (60s) new points: 0
+[medium   4611.0s] sa_target w=7 -> t=1375 it=2590 (60s) new points: 0
+[medium   4671.1s] sa_target w=57 -> t=1295 it=2432 (60s) new points: 0
+[medium   4671.2s] sa_target w=84 -> t=1268 it=2467 (60s) new points: 0
+[medium   4671.4s] sa_target w=98 -> t=1254 it=2333 (60s) new points: 0
+[medium   4671.4s] sa_target w=70 -> t=1282 it=2632 (60s) new points: 0
+[medium   4731.5s] sa_target w=112 -> t=1240 it=2126 (60s) new points: 0
+[medium   4731.9s] sa_target w=126 -> t=1226 it=1962 (61s) new points: 0
+[medium   4732.0s] sa_target w=140 -> t=1212 it=1995 (61s) new points: 0
+[medium   4732.0s] sa_target w=154 -> t=1198 it=1987 (61s) new points: 0
+[medium   4791.7s] sa_target w=168 -> t=1184 it=2170 (60s) new points: 0
+[medium   4792.1s] sa_target w=182 -> t=1170 it=2034 (60s) new points: 0
+[medium   4792.2s] sa_target w=204 -> t=1072 it=2388 (60s) new points: 17
+[medium   4792.3s] sa_target w=196 -> t=1098 it=2509 (60s) new points: 7
+[medium   4851.9s] sa_target w=220 -> t=1040 it=2681 (60s) new points: 10
+[medium   4852.3s] sa_target w=230 -> t=1017 it=2123 (60s) new points: 16
+[medium   4852.3s] sa_target w=245 -> t=1000 it=2144 (60s) new points: 26
+[medium   4852.4s] sa_target w=13 -> t=1367 it=2738 (60s) new points: 0
+[medium   4912.2s] sa_target w=22 -> t=1352 it=2470 (60s) new points: 0
+[medium   4912.6s] sa_target w=38 -> t=1326 it=2417 (60s) new points: 0
+[medium   4912.6s] sa_target w=56 -> t=1302 it=2540 (60s) new points: 0
+[medium   4912.6s] sa_target w=58 -> t=1294 it=2441 (60s) new points: 0
+[medium   4972.4s] sa_target w=72 -> t=1280 it=2209 (60s) new points: 0
+[medium   4972.8s] sa_target w=93 -> t=1259 it=2071 (60s) new points: 0
+[medium   4972.8s] sa_target w=100 -> t=1252 it=2164 (60s) new points: 0
+[medium   4972.9s] sa_target w=118 -> t=1234 it=1992 (60s) new points: 0
+[medium   5032.8s] sa_target w=136 -> t=1216 it=2221 (60s) new points: 0
+[medium   5033.1s] sa_target w=163 -> t=1189 it=2129 (60s) new points: 0
+[medium   5033.2s] sa_target w=141 -> t=1211 it=2178 (60s) new points: 0
+[medium   5033.2s] sa_target w=172 -> t=1180 it=1942 (60s) new points: 0
+[medium   5093.0s] sa_target w=183 -> t=1169 it=1940 (60s) new points: 0
+[medium   5093.2s] sa_target w=197 -> t=1096 it=2491 (60s) new points: 6
+[medium   5093.3s] sa_target w=227 -> t=1034 it=2317 (60s) new points: 0
+[medium   5093.4s] sa_target w=211 -> t=1067 it=2268 (60s) new points: 0
+[medium   5153.2s] sa_target w=232 -> t=1018 it=2245 (60s) new points: 0
+[medium   5153.5s] sa_target w=249 -> t=998 it=2018 (60s) new points: 0
+[medium   5213.4s] sa_width (261, 1.33374) it=11754 (120s) new points: 0
+[medium   5213.4s] sa_width (261, 1.33374) it=11043 (120s) new points: 0
+[medium   5273.3s] sa_width (261, 1.33374) it=12033 (120s) new points: 0
+[medium   5273.5s] sa_width (261, 1.33374) it=13527 (120s) new points: 0
+[medium   5273.6s] round 7: HV20 = 1,641,248  score = -1,641,248  t=0 width = 261  points = [(7, 1375), (19, 1355), (31, 1337), (45, 1315), (57, 1295), (70, 1282), (84, 1268), (98, 1254), (112, 1240), (126, 1226), (140, 1212), (154, 1198), (168, 1184), (182, 1170), (196, 1098), (204, 1072), (220, 1040), (230, 1017), (245, 1000), (261, 0)]
+[medium   5333.9s] sa_target w=31 -> t=1337 it=2660 (60s) new points: 0
+[medium   5333.9s] sa_target w=19 -> t=1355 it=2620 (60s) new points: 0
+[medium   5333.9s] sa_target w=7 -> t=1375 it=2936 (60s) new points: 5
+[medium   5333.9s] sa_target w=45 -> t=1315 it=2704 (60s) new points: 0
+[medium   5394.1s] sa_target w=57 -> t=1295 it=2733 (60s) new points: 11
+[medium   5394.1s] sa_target w=84 -> t=1268 it=2455 (60s) new points: 0
+[medium   5394.1s] sa_target w=70 -> t=1282 it=2438 (60s) new points: 0
+[medium   5394.1s] sa_target w=98 -> t=1254 it=2474 (60s) new points: 0
+[medium   5454.3s] sa_target w=112 -> t=1240 it=2042 (60s) new points: 0
+[medium   5454.3s] sa_target w=126 -> t=1226 it=1873 (60s) new points: 0
+[medium   5454.3s] sa_target w=154 -> t=1198 it=1904 (60s) new points: 0
+[medium   5454.4s] sa_target w=140 -> t=1212 it=2060 (60s) new points: 0
+[medium   5514.4s] sa_target w=168 -> t=1184 it=2159 (60s) new points: 0
+[medium   5514.5s] sa_target w=182 -> t=1170 it=2121 (60s) new points: 0
+[medium   5514.5s] sa_target w=196 -> t=1097 it=2545 (60s) new points: 1
+[medium   5514.6s] sa_target w=204 -> t=1072 it=2406 (60s) new points: 1
+[medium   5574.6s] sa_target w=220 -> t=1038 it=2569 (60s) new points: 11
+[medium   5574.6s] sa_target w=230 -> t=1017 it=1909 (60s) new points: 0
+[medium   5574.7s] sa_target w=245 -> t=1000 it=2152 (60s) new points: 1
+[medium   5574.9s] sa_target w=11 -> t=1369 it=2329 (60s) new points: 0
+[medium   5634.7s] sa_target w=25 -> t=1347 it=2618 (60s) new points: 0
+[medium   5634.8s] sa_target w=38 -> t=1328 it=2549 (60s) new points: 0
+[medium   5634.9s] sa_target w=48 -> t=1312 it=2496 (60s) new points: 0
+[medium   5635.1s] sa_target w=61 -> t=1291 it=2444 (60s) new points: 0
+[medium   5694.9s] sa_target w=82 -> t=1270 it=2148 (60s) new points: 0
+[medium   5695.1s] sa_target w=100 -> t=1252 it=2449 (60s) new points: 0
+[medium   5695.1s] sa_target w=85 -> t=1267 it=2210 (60s) new points: 0
+[medium   5695.3s] sa_target w=115 -> t=1237 it=2147 (60s) new points: 0
+[medium   5755.2s] sa_target w=130 -> t=1222 it=2298 (60s) new points: 0
+[medium   5755.3s] sa_target w=153 -> t=1199 it=2314 (60s) new points: 0
+[medium   5755.3s] sa_target w=163 -> t=1189 it=2281 (60s) new points: 0
+[medium   5755.6s] sa_target w=172 -> t=1180 it=2127 (60s) new points: 0
+[medium   5815.4s] sa_target w=202 -> t=1086 it=2283 (60s) new points: 2
+[medium   5815.5s] sa_target w=189 -> t=1163 it=1991 (60s) new points: 0
+[medium   5815.6s] sa_target w=205 -> t=1071 it=2352 (60s) new points: 0
+[medium   5815.8s] sa_target w=228 -> t=1031 it=2363 (60s) new points: 0
+[medium   5875.7s] sa_target w=253 -> t=992 it=1866 (60s) new points: 0
+[medium   5875.7s] sa_target w=238 -> t=1008 it=1946 (60s) new points: 6
+[medium   5935.6s] sa_width (261, 1.33374) it=10775 (120s) new points: 0
+[medium   5935.8s] sa_width (261, 1.33374) it=13310 (120s) new points: 0
+[medium   5995.7s] sa_width (261, 1.33374) it=10536 (120s) new points: 0
+[medium   5995.7s] sa_width (261, 1.33374) it=8486 (120s) new points: 0
+[medium   5995.8s] round 8: HV20 = 1,641,310  score = -1,641,310  t=0 width = 261  points = [(7, 1375), (19, 1355), (31, 1337), (45, 1315), (57, 1295), (71, 1281), (85, 1267), (99, 1253), (113, 1239), (127, 1225), (141, 1211), (155, 1197), (169, 1183), (184, 1166), (196, 1097), (204, 1072), (219, 1040), (230, 1017), (244, 1001), (261, 0)]
+[medium   6056.1s] sa_target w=31 -> t=1337 it=2633 (60s) new points: 0
+[medium   6056.1s] sa_target w=19 -> t=1355 it=2274 (60s) new points: 0
+[medium   6056.1s] sa_target w=45 -> t=1315 it=2560 (60s) new points: 0
+[medium   6056.1s] sa_target w=7 -> t=1375 it=2743 (60s) new points: 0
+[medium   6116.3s] sa_target w=71 -> t=1281 it=2564 (60s) new points: 0
+[medium   6116.4s] sa_target w=99 -> t=1253 it=2398 (60s) new points: 0
+[medium   6116.4s] sa_target w=57 -> t=1295 it=2500 (60s) new points: 0
+[medium   6116.4s] sa_target w=85 -> t=1267 it=2509 (60s) new points: 0
+[medium   6176.5s] sa_target w=113 -> t=1239 it=2039 (60s) new points: 0
+[medium   6176.6s] sa_target w=141 -> t=1211 it=1801 (60s) new points: 0
+[medium   6176.7s] sa_target w=155 -> t=1197 it=1917 (60s) new points: 0
+[medium   6176.7s] sa_target w=127 -> t=1225 it=1830 (60s) new points: 0
+[medium   6236.7s] sa_target w=169 -> t=1183 it=1993 (60s) new points: 0
+[medium   6236.8s] sa_target w=196 -> t=1097 it=2373 (60s) new points: 0
+[medium   6236.9s] sa_target w=204 -> t=1070 it=2187 (60s) new points: 16
+[medium   6236.9s] sa_target w=184 -> t=1166 it=2117 (60s) new points: 0
+[medium   6296.8s] sa_target w=219 -> t=1035 it=2415 (60s) new points: 11
+[medium   6297.0s] sa_target w=244 -> t=1000 it=2127 (60s) new points: 27
+[medium   6297.0s] sa_target w=230 -> t=1015 it=2046 (60s) new points: 14
+[medium   6297.1s] sa_target w=15 -> t=1365 it=2416 (60s) new points: 0
+[medium   6357.0s] sa_target w=29 -> t=1341 it=2471 (60s) new points: 0
+[medium   6357.2s] sa_target w=37 -> t=1329 it=2489 (60s) new points: 0
+[medium   6357.2s] sa_target w=50 -> t=1310 it=2529 (60s) new points: 0
+[medium   6357.4s] sa_target w=60 -> t=1292 it=2440 (60s) new points: 3
+[medium   6417.2s] sa_target w=74 -> t=1278 it=2169 (60s) new points: 0
+[medium   6417.4s] sa_target w=100 -> t=1252 it=2353 (60s) new points: 0
+[medium   6417.5s] sa_target w=96 -> t=1256 it=2297 (60s) new points: 0
+[medium   6417.7s] sa_target w=119 -> t=1233 it=2261 (60s) new points: 0
+[medium   6477.5s] sa_target w=136 -> t=1216 it=2315 (60s) new points: 0
+[medium   6477.6s] sa_target w=149 -> t=1203 it=2130 (60s) new points: 0
+[medium   6477.8s] sa_target w=165 -> t=1187 it=2298 (60s) new points: 0
+[medium   6477.9s] sa_target w=171 -> t=1181 it=2017 (60s) new points: 0
+[medium   6537.7s] sa_target w=201 -> t=1091 it=2505 (60s) new points: 1
+[medium   6537.7s] sa_target w=190 -> t=1160 it=2127 (60s) new points: 0
+[medium   6538.0s] sa_target w=214 -> t=1056 it=2420 (60s) new points: 5
+[medium   6538.1s] sa_target w=220 -> t=1038 it=2535 (60s) new points: 0
+[medium   6597.9s] sa_target w=257 -> t=986 it=2179 (60s) new points: 14
+[medium   6597.9s] sa_target w=242 -> t=1003 it=1943 (60s) new points: 0
+[medium   6658.0s] sa_width (261, 1.33374) it=13774 (120s) new points: 0
+[medium   6658.1s] sa_width (261, 1.33374) it=14481 (120s) new points: 0
+[medium   6717.9s] sa_width (261, 1.33374) it=11453 (120s) new points: 0
+[medium   6717.9s] sa_width (261, 1.33374) it=12430 (120s) new points: 0
+[medium   6718.1s] round 9: HV20 = 1,641,441  score = -1,641,441  t=0 width = 261  points = [(7, 1375), (19, 1355), (31, 1337), (45, 1315), (57, 1295), (71, 1281), (85, 1267), (99, 1253), (113, 1239), (127, 1225), (141, 1211), (155, 1197), (169, 1183), (184, 1166), (196, 1097), (204, 1070), (219, 1035), (230, 1015), (245, 999), (261, 0)]
+[medium   6778.3s] sa_target w=7 -> t=1375 it=2756 (60s) new points: 0
+[medium   6778.3s] sa_target w=45 -> t=1315 it=2413 (60s) new points: 0
+[medium   6778.4s] sa_target w=31 -> t=1337 it=2336 (60s) new points: 0
+[medium   6778.4s] sa_target w=19 -> t=1355 it=2540 (60s) new points: 0
+[medium   6838.5s] sa_target w=71 -> t=1281 it=2386 (60s) new points: 0
+[medium   6838.5s] sa_target w=57 -> t=1295 it=2526 (60s) new points: 0
+[medium   6838.6s] sa_target w=85 -> t=1267 it=2650 (60s) new points: 0
+[medium   6838.7s] sa_target w=99 -> t=1253 it=2423 (60s) new points: 0
+[medium   6898.8s] sa_target w=127 -> t=1225 it=2141 (60s) new points: 0
+[medium   6898.8s] sa_target w=141 -> t=1211 it=1996 (60s) new points: 0
+[medium   6899.0s] sa_target w=113 -> t=1239 it=2148 (60s) new points: 0
+[medium   6899.0s] sa_target w=155 -> t=1197 it=2119 (60s) new points: 0
+[medium   6959.0s] sa_target w=184 -> t=1166 it=2004 (60s) new points: 0
+[medium   6959.0s] sa_target w=169 -> t=1183 it=2231 (60s) new points: 0
+[medium   6959.1s] sa_target w=196 -> t=1096 it=2630 (60s) new points: 5
+[medium   6959.1s] sa_target w=204 -> t=1069 it=2701 (60s) new points: 10
+[medium   7019.1s] sa_target w=219 -> t=1033 it=2747 (60s) new points: 11
+[medium   7019.2s] sa_target w=230 -> t=1014 it=2110 (60s) new points: 14
+[medium   7019.4s] sa_target w=245 -> t=998 it=2333 (60s) new points: 12
+[medium   7019.4s] sa_target w=17 -> t=1361 it=2413 (60s) new points: 0
+[medium   7079.3s] sa_target w=20 -> t=1354 it=2557 (60s) new points: 0
+[medium   7079.4s] sa_target w=38 -> t=1328 it=2551 (60s) new points: 0
+[medium   7079.6s] sa_target w=53 -> t=1305 it=2367 (60s) new points: 0
+[medium   7079.6s] sa_target w=67 -> t=1285 it=2458 (60s) new points: 0
+[medium   7139.5s] sa_target w=72 -> t=1280 it=2127 (60s) new points: 0
+[medium   7139.6s] sa_target w=89 -> t=1263 it=2508 (60s) new points: 0
+[medium   7139.8s] sa_target w=107 -> t=1245 it=2479 (60s) new points: 0
+[medium   7139.9s] sa_target w=121 -> t=1231 it=2276 (60s) new points: 0
+[medium   7199.8s] sa_target w=132 -> t=1220 it=2152 (60s) new points: 0
+[medium   7199.9s] sa_target w=152 -> t=1200 it=2274 (60s) new points: 0
+[medium   7200.2s] sa_target w=168 -> t=1184 it=2090 (60s) new points: 0
+[medium   7200.3s] sa_target w=172 -> t=1180 it=2067 (60s) new points: 0
+[medium   7259.9s] sa_target w=185 -> t=1165 it=2042 (60s) new points: 4
+[medium   7260.1s] sa_target w=201 -> t=1091 it=2408 (60s) new points: 0
+[medium   7260.3s] sa_target w=212 -> t=1058 it=2549 (60s) new points: 2
+[medium   7260.4s] sa_target w=225 -> t=1026 it=2627 (60s) new points: 5
+[medium   7320.1s] sa_target w=232 -> t=1012 it=2104 (60s) new points: 0
+[medium   7320.2s] sa_target w=249 -> t=994 it=2505 (60s) new points: 0
+[medium   7380.4s] sa_width (261, 1.33374) it=13803 (120s) new points: 0
+[medium   7380.4s] sa_width (261, 1.33374) it=13764 (120s) new points: 0
+[medium   7440.1s] sa_width (261, 1.33374) it=12911 (120s) new points: 0
+[medium   7440.2s] sa_width (261, 1.33374) it=10097 (120s) new points: 0
+[medium   7440.3s] round 10: HV20 = 1,641,524  score = -1,641,524  t=0 width = 261  points = [(7, 1375), (19, 1355), (31, 1337), (45, 1315), (57, 1295), (70, 1282), (83, 1269), (96, 1256), (110, 1242), (124, 1228), (138, 1214), (152, 1200), (166, 1186), (180, 1170), (196, 1096), (204, 1069), (219, 1033), (230, 1014), (245, 998), (261, 0)]
+[medium   7500.6s] sa_target w=45 -> t=1315 it=2333 (60s) new points: 0
+[medium   7500.7s] sa_target w=7 -> t=1375 it=2126 (60s) new points: 0
+[medium   7500.7s] sa_target w=19 -> t=1355 it=2376 (60s) new points: 0
+[medium   7500.7s] sa_target w=31 -> t=1337 it=2414 (60s) new points: 0
+[medium   7560.8s] sa_target w=57 -> t=1295 it=2778 (60s) new points: 0
+[medium   7560.8s] sa_target w=83 -> t=1269 it=2911 (60s) new points: 0
+[medium   7560.9s] sa_target w=70 -> t=1282 it=3035 (60s) new points: 0
+[medium   7560.9s] sa_target w=96 -> t=1256 it=2797 (60s) new points: 0
+[medium   7621.0s] sa_target w=110 -> t=1242 it=2336 (60s) new points: 0
+[medium   7621.0s] sa_target w=124 -> t=1228 it=2409 (60s) new points: 0
+[medium   7621.2s] sa_target w=138 -> t=1214 it=2254 (60s) new points: 0
+[medium   7621.2s] sa_target w=152 -> t=1200 it=2096 (60s) new points: 0
+[medium   7681.2s] sa_target w=180 -> t=1168 it=2107 (60s) new points: 18
+[medium   7681.3s] sa_target w=166 -> t=1186 it=2365 (60s) new points: 0
+[medium   7681.4s] sa_target w=204 -> t=1068 it=2627 (60s) new points: 8
+[medium   7681.4s] sa_target w=196 -> t=1094 it=2697 (60s) new points: 6
+[medium   7741.3s] sa_target w=219 -> t=1033 it=2533 (60s) new points: 0
+[medium   7741.5s] sa_target w=230 -> t=1013 it=1869 (60s) new points: 15
+[medium   7741.6s] sa_target w=245 -> t=997 it=2099 (60s) new points: 26
+[medium   7741.6s] sa_target w=15 -> t=1365 it=2464 (60s) new points: 0
+[medium   7801.6s] sa_target w=28 -> t=1344 it=2700 (60s) new points: 0
+[medium   7801.8s] sa_target w=53 -> t=1305 it=2496 (60s) new points: 0
+[medium   7801.8s] sa_target w=44 -> t=1318 it=2653 (60s) new points: 0
+[medium   7801.9s] sa_target w=65 -> t=1287 it=2622 (60s) new points: 0
+[medium   7861.7s] sa_target w=79 -> t=1273 it=2381 (60s) new points: 0
+[medium   7862.1s] sa_target w=100 -> t=1252 it=2209 (60s) new points: 0
+[medium   7862.1s] sa_target w=93 -> t=1259 it=2168 (60s) new points: 0
+[medium   7862.2s] sa_target w=113 -> t=1239 it=2084 (60s) new points: 0
+[medium   7922.1s] sa_target w=137 -> t=1215 it=2194 (60s) new points: 0
+[medium   7922.3s] sa_target w=147 -> t=1205 it=2232 (60s) new points: 0
+[medium   7922.3s] sa_target w=160 -> t=1192 it=2134 (60s) new points: 0
+[medium   7922.4s] sa_target w=177 -> t=1175 it=2142 (60s) new points: 0
+[medium   7982.2s] sa_target w=190 -> t=1158 it=1932 (60s) new points: 0
+[medium   7982.4s] sa_target w=207 -> t=1065 it=2085 (60s) new points: 0
+[medium   7982.5s] sa_target w=203 -> t=1088 it=2021 (60s) new points: 0
+[medium   7982.6s] sa_target w=221 -> t=1030 it=2591 (60s) new points: 4
+[medium   8042.6s] sa_target w=238 -> t=1004 it=1965 (60s) new points: 7
+[medium   8042.7s] sa_target w=250 -> t=993 it=1964 (60s) new points: 0
+[medium   8102.5s] sa_width (261, 1.33374) it=12848 (120s) new points: 0
+[medium   8102.6s] sa_width (261, 1.33374) it=10786 (120s) new points: 0
+[medium   8162.6s] sa_width (261, 1.33374) it=8920 (120s) new points: 0
+[medium   8162.8s] sa_width (261, 1.33374) it=11590 (120s) new points: 0
+[medium   8162.9s] round 11: HV20 = 1,641,619  score = -1,641,619  t=0 width = 261  points = [(7, 1375), (19, 1355), (31, 1337), (45, 1315), (57, 1295), (70, 1282), (83, 1269), (96, 1256), (109, 1243), (122, 1230), (136, 1216), (150, 1202), (164, 1188), (178, 1170), (196, 1094), (204, 1068), (219, 1033), (230, 1013), (245, 997), (261, 0)]
+[medium   8223.1s] sa_target w=7 -> t=1375 it=2499 (60s) new points: 0
+[medium   8223.1s] sa_target w=19 -> t=1355 it=2427 (60s) new points: 0
+[medium   8223.2s] sa_target w=31 -> t=1337 it=2440 (60s) new points: 0
+[medium   8223.2s] sa_target w=45 -> t=1315 it=2690 (60s) new points: 0
+[medium   8283.3s] sa_target w=70 -> t=1282 it=2206 (60s) new points: 0
+[medium   8283.4s] sa_target w=83 -> t=1269 it=2317 (60s) new points: 0
+[medium   8283.4s] sa_target w=96 -> t=1256 it=2323 (60s) new points: 0
+[medium   8283.4s] sa_target w=57 -> t=1295 it=2448 (60s) new points: 0
+[medium   8343.5s] sa_target w=150 -> t=1202 it=2128 (60s) new points: 0
+[medium   8343.6s] sa_target w=122 -> t=1230 it=2221 (60s) new points: 0
+[medium   8343.6s] sa_target w=109 -> t=1243 it=2149 (60s) new points: 0
+[medium   8343.7s] sa_target w=136 -> t=1216 it=2000 (60s) new points: 0
+[medium   8403.7s] sa_target w=164 -> t=1188 it=1917 (60s) new points: 0
+[medium   8403.8s] sa_target w=178 -> t=1170 it=1984 (60s) new points: 7
+[medium   8403.9s] sa_target w=204 -> t=1067 it=2378 (60s) new points: 8
+[medium   8403.9s] sa_target w=196 -> t=1092 it=2230 (60s) new points: 6
+[medium   8463.9s] sa_target w=219 -> t=1032 it=2808 (60s) new points: 2
+[medium   8464.1s] sa_target w=230 -> t=1012 it=2398 (60s) new points: 8
+[medium   8464.1s] sa_target w=245 -> t=995 it=2357 (60s) new points: 26
+[medium   8464.2s] sa_target w=15 -> t=1365 it=2753 (60s) new points: 0
+[medium   8524.1s] sa_target w=24 -> t=1348 it=2688 (60s) new points: 0
+[medium   8524.4s] sa_target w=68 -> t=1284 it=2558 (60s) new points: 0
+[medium   8524.4s] sa_target w=54 -> t=1304 it=2478 (60s) new points: 0
+[medium   8524.4s] sa_target w=42 -> t=1321 it=2567 (60s) new points: 0
+[medium   8584.4s] sa_target w=76 -> t=1276 it=2237 (60s) new points: 0
+[medium   8584.6s] sa_target w=103 -> t=1249 it=2166 (60s) new points: 0
+[medium   8584.7s] sa_target w=86 -> t=1266 it=2175 (60s) new points: 0
+[medium   8584.8s] sa_target w=110 -> t=1242 it=2147 (60s) new points: 0
+[medium   8644.7s] sa_target w=128 -> t=1224 it=2419 (60s) new points: 0
+[medium   8644.9s] sa_target w=144 -> t=1208 it=2047 (60s) new points: 0
+[medium   8645.0s] sa_target w=155 -> t=1197 it=2192 (60s) new points: 0
+[medium   8645.1s] sa_target w=175 -> t=1177 it=2055 (60s) new points: 0
+[medium   8704.9s] sa_target w=193 -> t=1155 it=2136 (60s) new points: 0
+[medium   8705.0s] sa_target w=202 -> t=1085 it=2314 (60s) new points: 2
+[medium   8705.2s] sa_target w=218 -> t=1050 it=2390 (60s) new points: 1
+[medium   8705.2s] sa_target w=229 -> t=1022 it=2436 (60s) new points: 0
+[medium   8765.1s] sa_target w=234 -> t=1009 it=2365 (60s) new points: 0
+[medium   8765.3s] sa_target w=254 -> t=988 it=2128 (60s) new points: 0
+[medium   8825.2s] sa_width (261, 1.33374) it=13861 (120s) new points: 0
+[medium   8825.2s] sa_width (261, 1.33374) it=13211 (120s) new points: 0
+[medium   8885.1s] sa_width (261, 1.33374) it=13703 (120s) new points: 0
+[medium   8885.3s] sa_width (261, 1.33374) it=9467 (120s) new points: 0
+[medium   8885.4s] round 12: HV20 = 1,641,719  score = -1,641,719  t=0 width = 261  points = [(7, 1375), (19, 1355), (31, 1337), (45, 1315), (57, 1295), (71, 1281), (85, 1267), (99, 1253), (113, 1239), (127, 1225), (141, 1211), (156, 1196), (171, 1179), (182, 1166), (196, 1092), (204, 1067), (219, 1032), (230, 1012), (245, 995), (261, 0)]
+[medium   8945.7s] sa_target w=19 -> t=1355 it=2576 (60s) new points: 0
+[medium   8945.7s] sa_target w=45 -> t=1315 it=2286 (60s) new points: 0
+[medium   8945.7s] sa_target w=7 -> t=1375 it=2585 (60s) new points: 0
+[medium   8945.7s] sa_target w=31 -> t=1337 it=2564 (60s) new points: 0
+[medium   9005.9s] sa_target w=85 -> t=1267 it=2483 (60s) new points: 0
+[medium   9005.9s] sa_target w=57 -> t=1295 it=2532 (60s) new points: 0
+[medium   9005.9s] sa_target w=71 -> t=1281 it=2649 (60s) new points: 0
+[medium   9006.0s] sa_target w=99 -> t=1253 it=2574 (60s) new points: 0
+[medium   9066.1s] sa_target w=127 -> t=1225 it=2240 (60s) new points: 0
+[medium   9066.1s] sa_target w=141 -> t=1211 it=2057 (60s) new points: 0
+[medium   9066.1s] sa_target w=113 -> t=1239 it=2306 (60s) new points: 0
+[medium   9066.3s] sa_target w=156 -> t=1196 it=2007 (60s) new points: 0
+[medium   9126.3s] sa_target w=171 -> t=1177 it=2039 (60s) new points: 7
+[medium   9126.3s] sa_target w=182 -> t=1166 it=1859 (60s) new points: 0
+[medium   9126.4s] sa_target w=196 -> t=1091 it=2265 (60s) new points: 6
+[medium   9126.6s] sa_target w=204 -> t=1066 it=2319 (60s) new points: 8
+[medium   9186.4s] sa_target w=219 -> t=1031 it=2546 (60s) new points: 11
+[medium   9186.5s] sa_target w=230 -> t=1012 it=1972 (60s) new points: 0
+[medium   9186.6s] sa_target w=245 -> t=993 it=2229 (60s) new points: 26
+[medium   9186.9s] sa_target w=12 -> t=1368 it=2265 (60s) new points: 0
+[medium   9246.6s] sa_target w=24 -> t=1350 it=2720 (60s) new points: 0
+[medium   9246.8s] sa_target w=56 -> t=1300 it=2425 (60s) new points: 0
+[medium   9246.9s] sa_target w=42 -> t=1322 it=2362 (60s) new points: 0
+[medium   9247.0s] sa_target w=70 -> t=1282 it=2510 (60s) new points: 0
+[medium   9306.9s] sa_target w=74 -> t=1278 it=2489 (60s) new points: 0
+[medium   9307.0s] sa_target w=96 -> t=1256 it=2349 (60s) new points: 0
+[medium   9307.1s] sa_target w=103 -> t=1249 it=2069 (60s) new points: 0
+[medium   9307.2s] sa_target w=124 -> t=1228 it=2334 (60s) new points: 0
+[medium   9367.2s] sa_target w=155 -> t=1197 it=2375 (60s) new points: 0
+[medium   9367.2s] sa_target w=130 -> t=1222 it=2458 (60s) new points: 0
+[medium   9367.3s] sa_target w=174 -> t=1174 it=2330 (60s) new points: 0
+[medium   9367.4s] sa_target w=160 -> t=1192 it=2218 (60s) new points: 0
+[medium   9427.3s] sa_target w=197 -> t=1090 it=2578 (60s) new points: 0
+[medium   9427.4s] sa_target w=185 -> t=1163 it=2220 (60s) new points: 0
+[medium   9427.4s] sa_target w=213 -> t=1057 it=2611 (60s) new points: 0
+[medium   9427.6s] sa_target w=223 -> t=1028 it=2550 (60s) new points: 0
+[medium   9487.6s] sa_target w=250 -> t=989 it=1924 (60s) new points: 0
+[medium   9487.6s] sa_target w=242 -> t=1000 it=1795 (60s) new points: 0
+[medium   9547.5s] sa_width (261, 1.33374) it=12349 (120s) new points: 0
+[medium   9547.6s] sa_width (261, 1.33374) it=12818 (120s) new points: 0
+[medium   9607.6s] sa_width (261, 1.33374) it=11731 (120s) new points: 0
+[medium   9607.7s] sa_width (261, 1.33374) it=7844 (120s) new points: 0
+[medium   9607.9s] round 13: HV20 = 1,641,815  score = -1,641,815  t=0 width = 261  points = [(7, 1375), (19, 1355), (31, 1337), (45, 1315), (57, 1295), (71, 1281), (85, 1267), (99, 1253), (113, 1239), (127, 1225), (141, 1211), (155, 1197), (170, 1178), (183, 1165), (196, 1091), (204, 1066), (219, 1031), (230, 1012), (245, 993), (261, 0)]
+[medium   9668.1s] sa_target w=45 -> t=1315 it=2187 (60s) new points: 0
+[medium   9668.1s] sa_target w=31 -> t=1337 it=2182 (60s) new points: 0
+[medium   9668.2s] sa_target w=7 -> t=1375 it=2096 (60s) new points: 0
+[medium   9668.2s] sa_target w=19 -> t=1355 it=1968 (60s) new points: 0
+[medium   9728.5s] sa_target w=71 -> t=1281 it=2233 (60s) new points: 0
+[medium   9728.5s] sa_target w=85 -> t=1267 it=2122 (60s) new points: 0
+[medium   9728.7s] sa_target w=99 -> t=1253 it=2102 (60s) new points: 0
+[medium   9728.7s] sa_target w=57 -> t=1295 it=2221 (60s) new points: 0
+[medium   9788.9s] sa_target w=141 -> t=1211 it=1706 (60s) new points: 0
+[medium   9789.0s] sa_target w=113 -> t=1239 it=1868 (60s) new points: 0
+[medium   9789.0s] sa_target w=127 -> t=1225 it=1853 (60s) new points: 0
+[medium   9789.1s] sa_target w=155 -> t=1197 it=1919 (61s) new points: 0
+[medium   9849.2s] sa_target w=170 -> t=1178 it=1895 (60s) new points: 11
+[medium   9849.2s] sa_target w=196 -> t=1089 it=2189 (60s) new points: 8
+[medium   9849.2s] sa_target w=183 -> t=1165 it=1836 (60s) new points: 0
+[medium   9849.4s] sa_target w=204 -> t=1065 it=2215 (60s) new points: 14
+[medium   9909.3s] sa_target w=245 -> t=991 it=1829 (60s) new points: 27
+[medium   9909.4s] sa_target w=230 -> t=1011 it=1653 (60s) new points: 14
+[medium   9909.4s] sa_target w=219 -> t=1030 it=2208 (60s) new points: 11
+[medium   9909.5s] sa_target w=9 -> t=1373 it=2296 (60s) new points: 0
+[medium   9969.6s] sa_target w=29 -> t=1341 it=2220 (60s) new points: 0
+[medium   9969.6s] sa_target w=43 -> t=1319 it=2228 (60s) new points: 0
+[medium   9969.6s] sa_target w=56 -> t=1302 it=2352 (60s) new points: 0
+[medium   9970.0s] sa_target w=66 -> t=1286 it=2404 (60s) new points: 0
+[medium  10029.8s] sa_target w=75 -> t=1277 it=2112 (60s) new points: 0
+[medium  10029.9s] sa_target w=90 -> t=1262 it=2269 (60s) new points: 0
+[medium  10029.9s] sa_target w=111 -> t=1241 it=2067 (60s) new points: 0
+[medium  10030.2s] sa_target w=118 -> t=1234 it=1923 (60s) new points: 0
+[medium  10090.0s] sa_target w=132 -> t=1220 it=2424 (60s) new points: 0
+[medium  10090.1s] sa_target w=153 -> t=1199 it=2056 (60s) new points: 0
+[medium  10090.2s] sa_target w=157 -> t=1195 it=2255 (60s) new points: 0
+[medium  10090.4s] sa_target w=181 -> t=1166 it=2187 (60s) new points: 20
+[medium  10150.2s] sa_target w=191 -> t=1157 it=2171 (60s) new points: 0
+[medium  10150.2s] sa_target w=199 -> t=1086 it=2410 (60s) new points: 0
+[medium  10150.3s] sa_target w=212 -> t=1056 it=2411 (60s) new points: 7
+[medium  10150.5s] sa_target w=226 -> t=1024 it=2500 (60s) new points: 0
+[medium  10210.3s] sa_target w=237 -> t=1004 it=2100 (60s) new points: 0
+[medium  10210.3s] sa_target w=258 -> t=979 it=2212 (60s) new points: 0
+[medium  10270.4s] sa_width (261, 1.33374) it=13553 (120s) new points: 0
+[medium  10270.6s] sa_width (261, 1.33374) it=10419 (120s) new points: 0
+[medium  10330.4s] sa_width (261, 1.33374) it=13792 (120s) new points: 0
+[medium  10330.4s] sa_width (261, 1.33374) it=13555 (120s) new points: 0
+[medium  10330.5s] round 14: HV20 = 1,641,927  score = -1,641,927  t=0 width = 261  points = [(7, 1375), (19, 1355), (31, 1337), (45, 1315), (57, 1295), (70, 1282), (84, 1268), (98, 1254), (112, 1240), (126, 1226), (140, 1212), (154, 1198), (168, 1180), (181, 1166), (196, 1089), (204, 1065), (219, 1030), (230, 1011), (245, 991), (261, 0)]
+[medium  10390.8s] sa_target w=19 -> t=1355 it=2295 (60s) new points: 0
+[medium  10390.8s] sa_target w=7 -> t=1375 it=2701 (60s) new points: 0
+[medium  10390.9s] sa_target w=31 -> t=1337 it=2400 (60s) new points: 0
+[medium  10391.0s] sa_target w=45 -> t=1315 it=2586 (60s) new points: 0
+[medium  10451.1s] sa_target w=57 -> t=1295 it=2390 (60s) new points: 0
+[medium  10451.1s] sa_target w=70 -> t=1282 it=2546 (60s) new points: 0
+[medium  10451.2s] sa_target w=84 -> t=1268 it=2188 (60s) new points: 0
+[medium  10451.3s] sa_target w=98 -> t=1254 it=2327 (60s) new points: 0
+[medium  10511.2s] sa_target w=112 -> t=1240 it=2167 (60s) new points: 0
+[medium  10511.4s] sa_target w=126 -> t=1226 it=2106 (60s) new points: 0
+[medium  10511.4s] sa_target w=140 -> t=1212 it=2030 (60s) new points: 0
+[medium  10511.6s] sa_target w=154 -> t=1198 it=2044 (60s) new points: 0
+[medium  10571.5s] sa_target w=168 -> t=1180 it=1946 (60s) new points: 0
+[medium  10571.5s] sa_target w=181 -> t=1165 it=1930 (60s) new points: 14
+[medium  10571.6s] sa_target w=196 -> t=1089 it=2256 (60s) new points: 1
+[medium  10571.8s] sa_target w=204 -> t=1064 it=2248 (60s) new points: 8
+[medium  10631.6s] sa_target w=219 -> t=1030 it=2209 (60s) new points: 0
+[medium  10631.6s] sa_target w=230 -> t=1011 it=1835 (60s) new points: 0
+[medium  10631.7s] sa_target w=245 -> t=991 it=1978 (60s) new points: 0
+[medium  10632.1s] sa_target w=11 -> t=1371 it=2096 (60s) new points: 0
+[medium  10691.9s] sa_target w=40 -> t=1324 it=2546 (60s) new points: 0
+[medium  10691.9s] sa_target w=20 -> t=1354 it=2409 (60s) new points: 0
+[medium  10691.9s] sa_target w=46 -> t=1314 it=2505 (60s) new points: 0
+[medium  10692.3s] sa_target w=60 -> t=1292 it=2563 (60s) new points: 0
+[medium  10752.0s] sa_target w=74 -> t=1278 it=2614 (60s) new points: 0
+[medium  10752.1s] sa_target w=85 -> t=1267 it=2556 (60s) new points: 0
+[medium  10752.1s] sa_target w=99 -> t=1253 it=2610 (60s) new points: 0
+[medium  10752.6s] sa_target w=125 -> t=1227 it=2488 (60s) new points: 0
+[medium  10812.2s] sa_target w=143 -> t=1209 it=2562 (60s) new points: 0
+[medium  10812.3s] sa_target w=137 -> t=1215 it=2800 (60s) new points: 0
+[medium  10812.3s] sa_target w=166 -> t=1186 it=2695 (60s) new points: 0
+[medium  10812.7s] sa_target w=174 -> t=1174 it=2655 (60s) new points: 0
+[medium  10872.5s] sa_target w=185 -> t=1162 it=2435 (60s) new points: 0
+[medium  10872.5s] sa_target w=197 -> t=1085 it=2512 (60s) new points: 7
+[medium  10872.5s] sa_target w=210 -> t=1058 it=2949 (60s) new points: 0
+[medium  10872.9s] sa_target w=227 -> t=1020 it=2705 (60s) new points: 3
+[medium  10932.6s] sa_target w=251 -> t=985 it=2637 (60s) new points: 0
+[medium  10932.7s] sa_target w=242 -> t=999 it=2356 (60s) new points: 0
+[medium  10992.5s] sa_width (261, 1.33374) it=12424 (120s) new points: 0
+[medium  10992.9s] sa_width (261, 1.33374) it=12297 (120s) new points: 0
+[medium  11052.7s] sa_width (261, 1.33374) it=12506 (120s) new points: 0
+[medium  11052.7s] sa_width (261, 1.33374) it=15766 (120s) new points: 0
+[medium  11052.8s] round 15: HV20 = 1,641,957  score = -1,641,957  t=0 width = 261  points = [(7, 1375), (19, 1355), (31, 1337), (45, 1315), (57, 1295), (70, 1282), (84, 1268), (98, 1254), (112, 1240), (126, 1226), (140, 1212), (154, 1198), (168, 1180), (181, 1165), (196, 1089), (204, 1064), (219, 1030), (230, 1011), (245, 991), (261, 0)]
+[medium  11055.8s] FINAL: 20 vectors, recomputed points [(7, 1375), (19, 1355), (31, 1337), (45, 1315), (57, 1295), (70, 1282), (84, 1268), (98, 1254), (112, 1240), (126, 1226), (140, 1212), (154, 1198), (168, 1180), (181, 1165), (196, 1089), (204, 1064), (219, 1030), (230, 1011), (245, 991), (261, 0)]
+[medium  11055.8s] FINAL: HV = 1,641,957   leaderboard score = -1,641,957
