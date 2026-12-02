@@ -1,0 +1,830 @@
+[easy      0.4s] grasp min_degree best width 20 (0s) new points: 22
+[easy      0.4s] grasp min_degree best width 20 (0s) new points: 0
+[easy      0.4s] grasp min_degree best width 20 (0s) new points: 0
+[easy      1.6s] grasp min_fill best width 20 (1s) new points: 2
+[easy      1.6s] grasp min_fill best width 20 (1s) new points: 0
+[easy      1.7s] grasp min_fill best width 20 (1s) new points: 0
+[easy      5.7s] peel min_degree random=False points=889 (4s) new points: 33
+[easy      6.8s] peel min_degree random=True points=1356 (5s) new points: 37
+[easy     10.4s] peel min_degree random=True points=1081 (5s) new points: 16
+[easy     11.1s] peel min_degree random=True points=984 (4s) new points: 4
+[easy     48.0s] peel min_fill random=False points=958 (46s) new points: 4
+[easy     48.0s] lower bound for the width at t = 0: 4
+[easy     48.0s] after construction: HV20 = 1,824,930  score = -1,824,930  t=0 width = 19  points = [(0, 1356), (1, 1095), (2, 1078), (3, 1063), (4, 1055), (5, 1047), (6, 1038), (7, 1030), (8, 1022), (9, 965), (10, 954), (11, 878), (12, 793), (13, 784), (14, 676), (15, 541), (16, 537), (17, 397), (18, 210), (19, 0)]
+[easy     48.0s] polish t=1356 width 0 (0s) new points: 0
+[easy     48.0s] polish t=1078 width 2 (0s) new points: 0
+[easy     48.1s] polish t=1095 width 1 (0s) new points: 0
+[easy     48.1s] polish t=1063 width 3 (0s) new points: 0
+[easy     48.1s] polish t=1047 width 5 (0s) new points: 0
+[easy     48.1s] polish t=1038 width 6 (0s) new points: 0
+[easy     48.1s] polish t=1055 width 4 (0s) new points: 0
+[easy     48.1s] polish t=1030 width 7 (0s) new points: 0
+[easy     48.1s] polish t=1022 width 8 (0s) new points: 0
+[easy     48.1s] polish t=965 width 10 (0s) new points: 0
+[easy     48.1s] polish t=954 width 10 (0s) new points: 0
+[easy     48.1s] polish t=878 width 11 (0s) new points: 0
+[easy     48.1s] polish t=793 width 13 (0s) new points: 0
+[easy     48.1s] polish t=784 width 13 (0s) new points: 0
+[easy     48.1s] polish t=676 width 14 (0s) new points: 0
+[easy     48.1s] polish t=541 width 16 (0s) new points: 0
+[easy     48.2s] polish t=537 width 16 (0s) new points: 0
+[easy     48.2s] polish t=397 width 18 (0s) new points: 0
+[easy     48.2s] polish t=210 width 19 (0s) new points: 0
+[easy     48.2s] polish t=0 width 20 (0s) new points: 0
+[easy     48.2s] after polish: HV20 = 1,824,930  score = -1,824,930  t=0 width = 19  points = [(0, 1356), (1, 1095), (2, 1078), (3, 1063), (4, 1055), (5, 1047), (6, 1038), (7, 1030), (8, 1022), (9, 965), (10, 954), (11, 878), (12, 793), (13, 784), (14, 676), (15, 541), (16, 537), (17, 397), (18, 210), (19, 0)]
+[easy     78.2s] sa_target w=2 -> t=1078 it=21950 (30s) new points: 21
+[easy     78.2s] sa_target w=1 -> t=1095 it=23291 (30s) new points: 3
+[easy     78.3s] sa_target w=0 -> t=1356 it=11155 (30s) new points: 0
+[easy    108.3s] sa_target w=3 -> t=1062 it=21248 (30s) new points: 10
+[easy    108.3s] sa_target w=5 -> t=1045 it=22504 (30s) new points: 16
+[easy    108.3s] sa_target w=4 -> t=1053 it=22012 (30s) new points: 2
+[easy    138.3s] sa_target w=6 -> t=1036 it=24856 (30s) new points: 7
+[easy    138.3s] sa_target w=7 -> t=1029 it=25108 (30s) new points: 8
+[easy    138.3s] sa_target w=8 -> t=1018 it=23737 (30s) new points: 2
+[easy    168.3s] sa_target w=9 -> t=958 it=30553 (30s) new points: 3
+[easy    168.3s] sa_target w=10 -> t=947 it=30313 (30s) new points: 2
+[easy    168.3s] sa_target w=11 -> t=872 it=29455 (30s) new points: 1
+[easy    198.3s] sa_target w=13 -> t=772 it=26042 (30s) new points: 2
+[easy    198.3s] sa_target w=12 -> t=780 it=25450 (30s) new points: 4
+[easy    198.3s] sa_target w=14 -> t=661 it=22501 (30s) new points: 5
+[easy    228.3s] sa_target w=15 -> t=530 it=21782 (30s) new points: 3
+[easy    228.3s] sa_target w=16 -> t=488 it=20887 (30s) new points: 1
+[easy    228.3s] sa_target w=17 -> t=378 it=18744 (30s) new points: 1
+[easy    258.3s] sa_target w=18 -> t=157 it=17126 (30s) new points: 3
+[easy    288.3s] sa_width (19, 4.682373) it=56359 (60s) new points: 0
+[easy    288.3s] sa_width (19, 4.682373) it=54386 (60s) new points: 0
+[easy    318.3s] sa_width (19, 4.682373) it=61113 (60s) new points: 0
+[easy    318.3s] round 1: HV20 = 1,825,134  score = -1,825,134  t=0 width = 19  points = [(0, 1356), (1, 1095), (2, 1078), (3, 1062), (4, 1053), (5, 1045), (6, 1036), (7, 1029), (8, 1018), (9, 958), (10, 947), (11, 872), (12, 780), (13, 772), (14, 661), (15, 530), (16, 488), (17, 378), (18, 157), (19, 0)]
+[easy    348.3s] sa_target w=0 -> t=1356 it=16105 (30s) new points: 0
+[easy    348.3s] sa_target w=1 -> t=1092 it=27305 (30s) new points: 4
+[easy    348.3s] sa_target w=2 -> t=1078 it=28539 (30s) new points: 1
+[easy    378.3s] sa_target w=4 -> t=1053 it=23220 (30s) new points: 0
+[easy    378.3s] sa_target w=5 -> t=1044 it=24102 (30s) new points: 1
+[easy    378.3s] sa_target w=3 -> t=1062 it=21584 (30s) new points: 0
+[easy    408.4s] sa_target w=6 -> t=1035 it=20520 (30s) new points: 1
+[easy    408.4s] sa_target w=8 -> t=1018 it=20406 (30s) new points: 0
+[easy    408.4s] sa_target w=7 -> t=1029 it=20506 (30s) new points: 1
+[easy    438.4s] sa_target w=10 -> t=945 it=19933 (30s) new points: 2
+[easy    438.4s] sa_target w=11 -> t=870 it=21236 (30s) new points: 1
+[easy    438.4s] sa_target w=9 -> t=958 it=20324 (30s) new points: 0
+[easy    468.4s] sa_target w=12 -> t=778 it=19664 (30s) new points: 1
+[easy    468.4s] sa_target w=13 -> t=765 it=19489 (30s) new points: 2
+[easy    468.4s] sa_target w=14 -> t=642 it=17054 (30s) new points: 1
+[easy    498.4s] sa_target w=15 -> t=521 it=16381 (30s) new points: 2
+[easy    498.4s] sa_target w=16 -> t=478 it=16542 (30s) new points: 2
+[easy    498.4s] sa_target w=17 -> t=367 it=14384 (30s) new points: 1
+[easy    528.4s] sa_target w=18 -> t=152 it=12185 (30s) new points: 1
+[easy    558.4s] sa_width (19, 4.682373) it=45900 (60s) new points: 0
+[easy    558.4s] sa_width (19, 4.682373) it=47788 (60s) new points: 0
+[easy    588.4s] sa_width (19, 4.682373) it=54836 (60s) new points: 0
+[easy    588.4s] round 2: HV20 = 1,825,206  score = -1,825,206  t=0 width = 19  points = [(0, 1356), (1, 1092), (2, 1078), (3, 1062), (4, 1053), (5, 1044), (6, 1035), (7, 1029), (8, 1018), (9, 958), (10, 945), (11, 870), (12, 778), (13, 765), (14, 642), (15, 521), (16, 478), (17, 367), (18, 152), (19, 0)]
+[easy    618.4s] sa_target w=1 -> t=1092 it=22728 (30s) new points: 0
+[easy    618.4s] sa_target w=0 -> t=1356 it=15890 (30s) new points: 0
+[easy    618.4s] sa_target w=2 -> t=1077 it=22946 (30s) new points: 6
+[easy    648.4s] sa_target w=3 -> t=1062 it=20735 (30s) new points: 1
+[easy    648.4s] sa_target w=5 -> t=1043 it=20850 (30s) new points: 1
+[easy    648.4s] sa_target w=4 -> t=1051 it=21208 (30s) new points: 1
+[easy    678.4s] sa_target w=6 -> t=1035 it=20953 (30s) new points: 1
+[easy    678.4s] sa_target w=7 -> t=1028 it=22363 (30s) new points: 1
+[easy    678.4s] sa_target w=8 -> t=1016 it=21938 (30s) new points: 1
+[easy    708.5s] sa_target w=10 -> t=944 it=20369 (30s) new points: 1
+[easy    708.5s] sa_target w=11 -> t=869 it=21753 (30s) new points: 2
+[easy    708.5s] sa_target w=9 -> t=958 it=20372 (30s) new points: 0
+[easy    738.5s] sa_target w=13 -> t=725 it=19893 (30s) new points: 1
+[easy    738.5s] sa_target w=12 -> t=776 it=19651 (30s) new points: 1
+[easy    738.5s] sa_target w=14 -> t=642 it=18084 (30s) new points: 1
+[easy    768.5s] sa_target w=15 -> t=496 it=16886 (30s) new points: 1
+[easy    768.5s] sa_target w=16 -> t=466 it=15478 (30s) new points: 2
+[easy    768.5s] sa_target w=17 -> t=365 it=14491 (30s) new points: 1
+[easy    798.5s] sa_target w=18 -> t=144 it=12700 (30s) new points: 1
+[easy    828.5s] sa_width (19, 4.682373) it=45033 (60s) new points: 0
+[easy    828.5s] sa_width (19, 4.682373) it=45338 (60s) new points: 0
+[easy    858.5s] sa_width (19, 4.682373) it=47884 (60s) new points: 0
+[easy    858.5s] round 3: HV20 = 1,825,304  score = -1,825,304  t=0 width = 19  points = [(0, 1356), (1, 1092), (2, 1077), (3, 1062), (4, 1051), (5, 1043), (6, 1035), (7, 1028), (8, 1016), (9, 958), (10, 944), (11, 869), (12, 776), (13, 725), (14, 642), (15, 496), (16, 466), (17, 365), (18, 144), (19, 0)]
+[easy    888.5s] sa_target w=1 -> t=1092 it=24364 (30s) new points: 0
+[easy    888.5s] sa_target w=0 -> t=1356 it=11097 (30s) new points: 0
+[easy    888.5s] sa_target w=2 -> t=1077 it=20552 (30s) new points: 0
+[easy    918.5s] sa_target w=3 -> t=1062 it=20857 (30s) new points: 0
+[easy    918.5s] sa_target w=4 -> t=1050 it=20809 (30s) new points: 1
+[easy    918.5s] sa_target w=5 -> t=1042 it=22280 (30s) new points: 1
+[easy    948.5s] sa_target w=6 -> t=1033 it=20410 (30s) new points: 2
+[easy    948.5s] sa_target w=7 -> t=1028 it=21121 (30s) new points: 0
+[easy    948.5s] sa_target w=8 -> t=1015 it=20896 (30s) new points: 1
+[easy    978.5s] sa_target w=9 -> t=958 it=20981 (30s) new points: 0
+[easy    978.5s] sa_target w=10 -> t=940 it=19680 (30s) new points: 1
+[easy    978.6s] sa_target w=11 -> t=867 it=21480 (30s) new points: 1
+[easy   1008.6s] sa_target w=12 -> t=774 it=18644 (30s) new points: 1
+[easy   1008.6s] sa_target w=13 -> t=717 it=18039 (30s) new points: 1
+[easy   1008.6s] sa_target w=14 -> t=634 it=17863 (30s) new points: 2
+[easy   1038.6s] sa_target w=16 -> t=453 it=15235 (30s) new points: 2
+[easy   1038.6s] sa_target w=15 -> t=486 it=15983 (30s) new points: 2
+[easy   1038.6s] sa_target w=17 -> t=346 it=14553 (30s) new points: 1
+[easy   1068.6s] sa_target w=18 -> t=136 it=11921 (30s) new points: 1
+[easy   1098.6s] sa_width (19, 4.682373) it=45374 (60s) new points: 0
+[easy   1098.6s] sa_width (19, 4.682373) it=47768 (60s) new points: 0
+[easy   1128.6s] sa_width (19, 4.682373) it=45292 (60s) new points: 0
+[easy   1128.6s] round 4: HV20 = 1,825,384  score = -1,825,384  t=0 width = 19  points = [(0, 1356), (1, 1092), (2, 1077), (3, 1062), (4, 1050), (5, 1042), (6, 1033), (7, 1027), (8, 1015), (9, 958), (10, 940), (11, 867), (12, 774), (13, 717), (14, 634), (15, 486), (16, 453), (17, 346), (18, 136), (19, 0)]
+[easy   1158.6s] sa_target w=1 -> t=1092 it=22225 (30s) new points: 0
+[easy   1158.6s] sa_target w=0 -> t=1356 it=14051 (30s) new points: 0
+[easy   1158.6s] sa_target w=2 -> t=1076 it=18389 (30s) new points: 1
+[easy   1188.6s] sa_target w=3 -> t=1062 it=20576 (30s) new points: 0
+[easy   1188.6s] sa_target w=4 -> t=1050 it=20476 (30s) new points: 0
+[easy   1188.6s] sa_target w=5 -> t=1041 it=21229 (30s) new points: 1
+[easy   1218.6s] sa_target w=6 -> t=1033 it=21108 (30s) new points: 0
+[easy   1218.6s] sa_target w=7 -> t=1025 it=21336 (30s) new points: 1
+[easy   1218.7s] sa_target w=8 -> t=1015 it=20550 (30s) new points: 0
+[easy   1248.6s] sa_target w=9 -> t=957 it=21870 (30s) new points: 1
+[easy   1248.7s] sa_target w=10 -> t=936 it=20743 (30s) new points: 1
+[easy   1248.7s] sa_target w=11 -> t=867 it=21639 (30s) new points: 0
+[easy   1278.6s] sa_target w=12 -> t=765 it=19188 (30s) new points: 2
+[easy   1278.7s] sa_target w=13 -> t=713 it=18855 (30s) new points: 1
+[easy   1278.7s] sa_target w=14 -> t=627 it=17559 (30s) new points: 1
+[easy   1308.6s] sa_target w=15 -> t=480 it=15881 (30s) new points: 2
+[easy   1308.7s] sa_target w=17 -> t=327 it=13250 (30s) new points: 1
+[easy   1308.7s] sa_target w=16 -> t=448 it=15086 (30s) new points: 1
+[easy   1338.7s] sa_target w=18 -> t=130 it=11707 (30s) new points: 1
+[easy   1368.7s] sa_width (19, 4.682373) it=45674 (60s) new points: 0
+[easy   1368.7s] sa_width (19, 4.682373) it=45802 (60s) new points: 0
+[easy   1398.7s] sa_width (19, 4.682373) it=49437 (60s) new points: 0
+[easy   1398.7s] round 5: HV20 = 1,825,449  score = -1,825,449  t=0 width = 19  points = [(0, 1356), (1, 1092), (2, 1076), (3, 1062), (4, 1050), (5, 1041), (6, 1033), (7, 1025), (8, 1015), (9, 957), (10, 936), (11, 867), (12, 765), (13, 713), (14, 627), (15, 480), (16, 448), (17, 327), (18, 130), (19, 0)]
+[easy   1428.7s] sa_target w=1 -> t=1092 it=24465 (30s) new points: 0
+[easy   1428.7s] sa_target w=2 -> t=1076 it=21731 (30s) new points: 0
+[easy   1428.7s] sa_target w=0 -> t=1356 it=12843 (30s) new points: 0
+[easy   1458.7s] sa_target w=3 -> t=1062 it=21536 (30s) new points: 0
+[easy   1458.7s] sa_target w=4 -> t=1050 it=22425 (30s) new points: 0
+[easy   1458.7s] sa_target w=5 -> t=1040 it=22457 (30s) new points: 1
+[easy   1488.7s] sa_target w=6 -> t=1032 it=23064 (30s) new points: 1
+[easy   1488.7s] sa_target w=7 -> t=1025 it=23717 (30s) new points: 0
+[easy   1488.7s] sa_target w=8 -> t=1015 it=23292 (30s) new points: 0
+[easy   1518.7s] sa_target w=9 -> t=956 it=21045 (30s) new points: 1
+[easy   1518.7s] sa_target w=10 -> t=933 it=20611 (30s) new points: 1
+[easy   1518.7s] sa_target w=11 -> t=865 it=21841 (30s) new points: 1
+[easy   1548.7s] sa_target w=12 -> t=760 it=18770 (30s) new points: 1
+[easy   1548.8s] sa_target w=13 -> t=711 it=18406 (30s) new points: 2
+[easy   1548.8s] sa_target w=14 -> t=623 it=16754 (30s) new points: 1
+[easy   1578.7s] sa_target w=15 -> t=473 it=15510 (30s) new points: 1
+[easy   1578.8s] sa_target w=16 -> t=441 it=15732 (30s) new points: 1
+[easy   1578.8s] sa_target w=17 -> t=307 it=14264 (30s) new points: 2
+[easy   1608.8s] sa_target w=18 -> t=125 it=12133 (30s) new points: 1
+[easy   1638.8s] sa_width (19, 4.682373) it=49159 (60s) new points: 0
+[easy   1638.8s] sa_width (19, 4.682373) it=49817 (60s) new points: 0
+[easy   1668.8s] sa_width (19, 4.682373) it=48138 (60s) new points: 0
+[easy   1668.8s] round 6: HV20 = 1,825,507  score = -1,825,507  t=0 width = 19  points = [(0, 1356), (1, 1092), (2, 1076), (3, 1062), (4, 1050), (5, 1040), (6, 1032), (7, 1025), (8, 1015), (9, 956), (10, 933), (11, 865), (12, 760), (13, 711), (14, 623), (15, 473), (16, 441), (17, 307), (18, 125), (19, 0)]
+[easy   1698.8s] sa_target w=1 -> t=1092 it=22571 (30s) new points: 0
+[easy   1698.8s] sa_target w=2 -> t=1076 it=18736 (30s) new points: 0
+[easy   1698.8s] sa_target w=0 -> t=1356 it=16448 (30s) new points: 0
+[easy   1728.8s] sa_target w=3 -> t=1061 it=19926 (30s) new points: 1
+[easy   1728.8s] sa_target w=4 -> t=1050 it=20313 (30s) new points: 0
+[easy   1728.8s] sa_target w=5 -> t=1040 it=21876 (30s) new points: 0
+[easy   1758.8s] sa_target w=6 -> t=1032 it=20590 (30s) new points: 0
+[easy   1758.8s] sa_target w=7 -> t=1024 it=19503 (30s) new points: 1
+[easy   1758.8s] sa_target w=8 -> t=1013 it=21194 (30s) new points: 1
+[easy   1788.8s] sa_target w=10 -> t=930 it=20107 (30s) new points: 1
+[easy   1788.8s] sa_target w=9 -> t=956 it=20611 (30s) new points: 0
+[easy   1788.9s] sa_target w=11 -> t=863 it=21388 (30s) new points: 1
+[easy   1818.9s] sa_target w=12 -> t=758 it=18703 (30s) new points: 2
+[easy   1818.9s] sa_target w=13 -> t=709 it=18177 (30s) new points: 1
+[easy   1818.9s] sa_target w=14 -> t=618 it=17607 (30s) new points: 1
+[easy   1848.9s] sa_target w=15 -> t=469 it=15223 (30s) new points: 1
+[easy   1848.9s] sa_target w=16 -> t=432 it=14389 (30s) new points: 1
+[easy   1848.9s] sa_target w=17 -> t=234 it=13651 (30s) new points: 1
+[easy   1878.9s] sa_target w=18 -> t=121 it=9651 (30s) new points: 1
+[easy   1908.9s] sa_width (19, 4.682373) it=38074 (60s) new points: 0
+[easy   1908.9s] sa_width (19, 4.682373) it=38009 (60s) new points: 0
+[easy   1938.9s] sa_width (19, 4.682373) it=38892 (60s) new points: 0
+[easy   1938.9s] round 7: HV20 = 1,825,615  score = -1,825,615  t=0 width = 19  points = [(0, 1356), (1, 1092), (2, 1076), (3, 1061), (4, 1050), (5, 1040), (6, 1032), (7, 1024), (8, 1013), (9, 956), (10, 930), (11, 863), (12, 758), (13, 709), (14, 618), (15, 469), (16, 432), (17, 234), (18, 121), (19, 0)]
+[easy   1968.9s] sa_target w=0 -> t=1356 it=13955 (30s) new points: 0
+[easy   1968.9s] sa_target w=1 -> t=1091 it=22335 (30s) new points: 3
+[easy   1968.9s] sa_target w=2 -> t=1076 it=17462 (30s) new points: 0
+[easy   1998.9s] sa_target w=4 -> t=1050 it=19300 (30s) new points: 0
+[easy   1998.9s] sa_target w=5 -> t=1040 it=20127 (30s) new points: 0
+[easy   1998.9s] sa_target w=3 -> t=1061 it=18253 (30s) new points: 0
+[easy   2029.0s] sa_target w=7 -> t=1024 it=19753 (30s) new points: 0
+[easy   2029.0s] sa_target w=6 -> t=1032 it=20655 (30s) new points: 0
+[easy   2029.0s] sa_target w=8 -> t=1013 it=19326 (30s) new points: 0
+[easy   2059.0s] sa_target w=10 -> t=926 it=20612 (30s) new points: 1
+[easy   2059.0s] sa_target w=11 -> t=861 it=21471 (30s) new points: 1
+[easy   2059.0s] sa_target w=9 -> t=955 it=21315 (30s) new points: 1
+[easy   2089.0s] sa_target w=12 -> t=754 it=23241 (30s) new points: 1
+[easy   2089.0s] sa_target w=14 -> t=602 it=19885 (30s) new points: 1
+[easy   2089.0s] sa_target w=13 -> t=708 it=21165 (30s) new points: 1
+[easy   2119.0s] sa_target w=15 -> t=463 it=19209 (30s) new points: 1
+[easy   2119.0s] sa_target w=17 -> t=204 it=15768 (30s) new points: 1
+[easy   2119.0s] sa_target w=16 -> t=419 it=17860 (30s) new points: 1
+[easy   2149.0s] sa_target w=18 -> t=114 it=14470 (30s) new points: 1
+[easy   2179.0s] sa_width (19, 4.682373) it=56557 (60s) new points: 0
+[easy   2179.0s] sa_width (19, 4.682373) it=59026 (60s) new points: 0
+[easy   2209.0s] sa_width (19, 4.682373) it=60562 (60s) new points: 0
+[easy   2209.0s] round 8: HV20 = 1,825,700  score = -1,825,700  t=0 width = 19  points = [(0, 1356), (1, 1091), (2, 1076), (3, 1061), (4, 1050), (5, 1040), (6, 1032), (7, 1024), (8, 1013), (9, 955), (10, 926), (11, 861), (12, 754), (13, 708), (14, 602), (15, 463), (16, 419), (17, 204), (18, 114), (19, 0)]
+[easy   2239.0s] sa_target w=0 -> t=1356 it=13873 (30s) new points: 0
+[easy   2239.0s] sa_target w=2 -> t=1076 it=24639 (30s) new points: 5
+[easy   2239.0s] sa_target w=1 -> t=1091 it=23820 (30s) new points: 0
+[easy   2269.0s] sa_target w=5 -> t=1040 it=27984 (30s) new points: 0
+[easy   2269.0s] sa_target w=3 -> t=1061 it=25816 (30s) new points: 0
+[easy   2269.0s] sa_target w=4 -> t=1049 it=26299 (30s) new points: 1
+[easy   2299.0s] sa_target w=6 -> t=1032 it=26162 (30s) new points: 0
+[easy   2299.0s] sa_target w=8 -> t=1013 it=26542 (30s) new points: 0
+[easy   2299.0s] sa_target w=7 -> t=1024 it=25264 (30s) new points: 0
+[easy   2329.0s] sa_target w=9 -> t=955 it=28204 (30s) new points: 0
+[easy   2329.0s] sa_target w=10 -> t=925 it=28660 (30s) new points: 1
+[easy   2329.1s] sa_target w=11 -> t=855 it=28495 (30s) new points: 1
+[easy   2359.0s] sa_target w=12 -> t=750 it=27028 (30s) new points: 1
+[easy   2359.1s] sa_target w=14 -> t=586 it=23776 (30s) new points: 1
+[easy   2359.1s] sa_target w=13 -> t=700 it=25753 (30s) new points: 1
+[easy   2389.1s] sa_target w=15 -> t=455 it=20860 (30s) new points: 1
+[easy   2389.1s] sa_target w=17 -> t=184 it=18024 (30s) new points: 1
+[easy   2389.1s] sa_target w=16 -> t=405 it=19522 (30s) new points: 1
+[easy   2419.1s] sa_target w=18 -> t=102 it=14689 (30s) new points: 1
+[easy   2449.1s] sa_width (19, 4.682373) it=61351 (60s) new points: 0
+[easy   2449.1s] sa_width (19, 4.682373) it=58829 (60s) new points: 0
+[easy   2479.1s] sa_width (19, 4.682373) it=62208 (60s) new points: 0
+[easy   2479.1s] round 9: HV20 = 1,825,790  score = -1,825,790  t=0 width = 19  points = [(0, 1356), (1, 1091), (2, 1076), (3, 1061), (4, 1049), (5, 1040), (6, 1032), (7, 1024), (8, 1013), (9, 955), (10, 925), (11, 855), (12, 750), (13, 700), (14, 586), (15, 455), (16, 405), (17, 184), (18, 102), (19, 0)]
+[easy   2509.1s] sa_target w=2 -> t=1076 it=24535 (30s) new points: 0
+[easy   2509.1s] sa_target w=0 -> t=1356 it=17197 (30s) new points: 0
+[easy   2509.1s] sa_target w=1 -> t=1091 it=23289 (30s) new points: 0
+[easy   2539.1s] sa_target w=3 -> t=1061 it=24338 (30s) new points: 1
+[easy   2539.1s] sa_target w=5 -> t=1040 it=26208 (30s) new points: 1
+[easy   2539.1s] sa_target w=4 -> t=1048 it=25722 (30s) new points: 1
+[easy   2569.1s] sa_target w=7 -> t=1024 it=25083 (30s) new points: 0
+[easy   2569.1s] sa_target w=6 -> t=1031 it=27735 (30s) new points: 1
+[easy   2569.1s] sa_target w=8 -> t=1013 it=26999 (30s) new points: 0
+[easy   2599.1s] sa_target w=10 -> t=925 it=25431 (30s) new points: 0
+[easy   2599.1s] sa_target w=11 -> t=849 it=27402 (30s) new points: 1
+[easy   2599.1s] sa_target w=9 -> t=955 it=26300 (30s) new points: 0
+[easy   2629.1s] sa_target w=12 -> t=749 it=24899 (30s) new points: 1
+[easy   2629.1s] sa_target w=13 -> t=696 it=23734 (30s) new points: 1
+[easy   2629.1s] sa_target w=14 -> t=555 it=21274 (30s) new points: 1
+[easy   2659.2s] sa_target w=16 -> t=396 it=18138 (30s) new points: 1
+[easy   2659.2s] sa_target w=17 -> t=176 it=15463 (30s) new points: 1
+[easy   2659.2s] sa_target w=15 -> t=449 it=18719 (30s) new points: 1
+[easy   2689.2s] sa_target w=18 -> t=102 it=14256 (30s) new points: 0
+[easy   2719.2s] sa_width (19, 4.682373) it=58981 (60s) new points: 0
+[easy   2719.2s] sa_width (19, 4.682373) it=55678 (60s) new points: 0
+[easy   2749.2s] sa_width (19, 4.682373) it=64005 (60s) new points: 0
+[easy   2749.2s] round 10: HV20 = 1,825,857  score = -1,825,857  t=0 width = 19  points = [(0, 1356), (1, 1091), (2, 1076), (3, 1061), (4, 1048), (5, 1040), (6, 1031), (7, 1024), (8, 1013), (9, 955), (10, 925), (11, 849), (12, 749), (13, 696), (14, 555), (15, 449), (16, 396), (17, 176), (18, 102), (19, 0)]
+[easy   2779.2s] sa_target w=0 -> t=1356 it=14435 (30s) new points: 0
+[easy   2779.2s] sa_target w=2 -> t=1076 it=24060 (30s) new points: 0
+[easy   2779.2s] sa_target w=1 -> t=1091 it=24407 (30s) new points: 0
+[easy   2809.2s] sa_target w=3 -> t=1061 it=25959 (30s) new points: 0
+[easy   2809.2s] sa_target w=4 -> t=1048 it=24688 (30s) new points: 0
+[easy   2809.2s] sa_target w=5 -> t=1039 it=27251 (30s) new points: 1
+[easy   2839.2s] sa_target w=6 -> t=1031 it=26323 (30s) new points: 0
+[easy   2839.2s] sa_target w=7 -> t=1024 it=25590 (30s) new points: 0
+[easy   2839.2s] sa_target w=8 -> t=1013 it=26590 (30s) new points: 0
+[easy   2869.2s] sa_target w=9 -> t=955 it=26353 (30s) new points: 0
+[easy   2869.2s] sa_target w=11 -> t=843 it=25825 (30s) new points: 1
+[easy   2869.2s] sa_target w=10 -> t=923 it=27056 (30s) new points: 1
+[easy   2899.2s] sa_target w=12 -> t=749 it=24949 (30s) new points: 0
+[easy   2899.2s] sa_target w=14 -> t=549 it=21800 (30s) new points: 1
+[easy   2899.2s] sa_target w=13 -> t=693 it=23574 (30s) new points: 1
+[easy   2929.2s] sa_target w=15 -> t=442 it=18883 (30s) new points: 1
+[easy   2929.2s] sa_target w=16 -> t=391 it=18955 (30s) new points: 1
+[easy   2929.2s] sa_target w=17 -> t=164 it=16213 (30s) new points: 1
+[easy   2959.2s] sa_target w=18 -> t=99 it=14225 (30s) new points: 1
+[easy   2989.2s] sa_width (19, 4.682373) it=61284 (60s) new points: 0
+[easy   2989.2s] sa_width (19, 4.682373) it=59955 (60s) new points: 0
+[easy   3019.2s] sa_width (19, 4.682373) it=62291 (60s) new points: 0
+[easy   3019.2s] round 11: HV20 = 1,825,902  score = -1,825,902  t=0 width = 19  points = [(0, 1356), (1, 1091), (2, 1076), (3, 1061), (4, 1048), (5, 1039), (6, 1031), (7, 1024), (8, 1013), (9, 955), (10, 923), (11, 843), (12, 749), (13, 693), (14, 549), (15, 442), (16, 391), (17, 164), (18, 99), (19, 0)]
+[easy   3049.3s] sa_target w=2 -> t=1076 it=23446 (30s) new points: 0
+[easy   3049.3s] sa_target w=1 -> t=1091 it=23180 (30s) new points: 0
+[easy   3049.3s] sa_target w=0 -> t=1356 it=12317 (30s) new points: 0
+[easy   3079.3s] sa_target w=3 -> t=1061 it=25357 (30s) new points: 1
+[easy   3079.3s] sa_target w=4 -> t=1047 it=24996 (30s) new points: 1
+[easy   3079.3s] sa_target w=5 -> t=1039 it=28735 (30s) new points: 0
+[easy   3109.3s] sa_target w=6 -> t=1031 it=26355 (30s) new points: 0
+[easy   3109.3s] sa_target w=7 -> t=1024 it=25656 (30s) new points: 0
+[easy   3109.3s] sa_target w=8 -> t=1013 it=28180 (30s) new points: 0
+[easy   3139.3s] sa_target w=10 -> t=922 it=26375 (30s) new points: 1
+[easy   3139.3s] sa_target w=9 -> t=955 it=26724 (30s) new points: 0
+[easy   3139.3s] sa_target w=11 -> t=841 it=27216 (30s) new points: 1
+[easy   3169.3s] sa_target w=12 -> t=749 it=24776 (30s) new points: 0
+[easy   3169.3s] sa_target w=13 -> t=691 it=23922 (30s) new points: 1
+[easy   3169.3s] sa_target w=14 -> t=542 it=22040 (30s) new points: 1
+[easy   3199.3s] sa_target w=15 -> t=408 it=18942 (30s) new points: 1
+[easy   3199.3s] sa_target w=16 -> t=387 it=18363 (30s) new points: 1
+[easy   3199.3s] sa_target w=17 -> t=153 it=16192 (30s) new points: 1
+[easy   3229.3s] sa_target w=18 -> t=94 it=14811 (30s) new points: 1
+[easy   3259.3s] sa_width (19, 4.682373) it=62049 (60s) new points: 0
+[easy   3259.3s] sa_width (19, 4.682373) it=64867 (60s) new points: 0
+[easy   3289.3s] sa_width (19, 4.682373) it=64250 (60s) new points: 0
+[easy   3289.3s] round 12: HV20 = 1,825,969  score = -1,825,969  t=0 width = 19  points = [(0, 1356), (1, 1091), (2, 1076), (3, 1061), (4, 1047), (5, 1039), (6, 1031), (7, 1024), (8, 1013), (9, 955), (10, 922), (11, 841), (12, 749), (13, 691), (14, 542), (15, 408), (16, 387), (17, 153), (18, 94), (19, 0)]
+[easy   3319.3s] sa_target w=0 -> t=1356 it=17975 (30s) new points: 0
+[easy   3319.3s] sa_target w=1 -> t=1090 it=25364 (30s) new points: 2
+[easy   3319.3s] sa_target w=2 -> t=1076 it=25706 (30s) new points: 0
+[easy   3349.3s] sa_target w=3 -> t=1060 it=24824 (30s) new points: 1
+[easy   3349.3s] sa_target w=5 -> t=1039 it=26118 (30s) new points: 0
+[easy   3349.3s] sa_target w=4 -> t=1047 it=25413 (30s) new points: 0
+[easy   3379.3s] sa_target w=6 -> t=1031 it=26726 (30s) new points: 0
+[easy   3379.3s] sa_target w=8 -> t=1013 it=27366 (30s) new points: 0
+[easy   3379.4s] sa_target w=7 -> t=1024 it=25430 (30s) new points: 0
+[easy   3409.4s] sa_target w=9 -> t=955 it=26618 (30s) new points: 0
+[easy   3409.4s] sa_target w=10 -> t=922 it=27397 (30s) new points: 0
+[easy   3409.4s] sa_target w=11 -> t=837 it=26675 (30s) new points: 1
+[easy   3439.4s] sa_target w=12 -> t=748 it=24301 (30s) new points: 1
+[easy   3439.4s] sa_target w=13 -> t=689 it=24453 (30s) new points: 1
+[easy   3439.4s] sa_target w=14 -> t=537 it=21018 (30s) new points: 1
+[easy   3469.4s] sa_target w=15 -> t=401 it=18648 (30s) new points: 1
+[easy   3469.4s] sa_target w=16 -> t=385 it=19129 (30s) new points: 1
+[easy   3469.4s] sa_target w=17 -> t=148 it=15919 (30s) new points: 1
+[easy   3499.4s] sa_target w=18 -> t=92 it=12958 (30s) new points: 1
+[easy   3529.4s] sa_width (19, 4.682373) it=60126 (60s) new points: 0
+[easy   3529.4s] sa_width (19, 4.682373) it=58405 (60s) new points: 0
+[easy   3559.4s] sa_width (19, 4.682373) it=58836 (60s) new points: 0
+[easy   3559.4s] round 13: HV20 = 1,825,999  score = -1,825,999  t=0 width = 19  points = [(0, 1356), (1, 1090), (2, 1076), (3, 1060), (4, 1047), (5, 1039), (6, 1031), (7, 1024), (8, 1013), (9, 955), (10, 922), (11, 837), (12, 748), (13, 689), (14, 537), (15, 401), (16, 385), (17, 148), (18, 92), (19, 0)]
+[easy   3589.4s] sa_target w=0 -> t=1356 it=10468 (30s) new points: 0
+[easy   3589.4s] sa_target w=2 -> t=1076 it=23795 (30s) new points: 1
+[easy   3589.4s] sa_target w=1 -> t=1090 it=22418 (30s) new points: 0
+[easy   3619.4s] sa_target w=3 -> t=1059 it=24537 (30s) new points: 1
+[easy   3619.4s] sa_target w=4 -> t=1047 it=24523 (30s) new points: 0
+[easy   3619.4s] sa_target w=5 -> t=1039 it=26469 (30s) new points: 0
+[easy   3649.4s] sa_target w=6 -> t=1031 it=26914 (30s) new points: 0
+[easy   3649.5s] sa_target w=7 -> t=1024 it=24743 (30s) new points: 0
+[easy   3649.5s] sa_target w=8 -> t=1013 it=26380 (30s) new points: 0
+[easy   3679.5s] sa_target w=9 -> t=955 it=27091 (30s) new points: 1
+[easy   3679.5s] sa_target w=10 -> t=922 it=25189 (30s) new points: 0
+[easy   3679.5s] sa_target w=11 -> t=832 it=25856 (30s) new points: 1
+[easy   3709.5s] sa_target w=12 -> t=746 it=24269 (30s) new points: 1
+[easy   3709.5s] sa_target w=13 -> t=684 it=23106 (30s) new points: 1
+[easy   3709.5s] sa_target w=14 -> t=533 it=20738 (30s) new points: 1
+[easy   3739.5s] sa_target w=15 -> t=398 it=18393 (30s) new points: 1
+[easy   3739.5s] sa_target w=17 -> t=143 it=14563 (30s) new points: 1
+[easy   3739.5s] sa_target w=16 -> t=383 it=16975 (30s) new points: 1
+[easy   3769.5s] sa_target w=18 -> t=81 it=14112 (30s) new points: 1
+[easy   3799.5s] sa_width (19, 4.682373) it=59150 (60s) new points: 0
+[easy   3799.5s] sa_width (19, 4.682373) it=59551 (60s) new points: 0
+[easy   3829.5s] sa_width (19, 4.682373) it=62160 (60s) new points: 0
+[easy   3829.5s] round 14: HV20 = 1,826,037  score = -1,826,037  t=0 width = 19  points = [(0, 1356), (1, 1090), (2, 1076), (3, 1059), (4, 1047), (5, 1039), (6, 1031), (7, 1024), (8, 1013), (9, 955), (10, 922), (11, 832), (12, 746), (13, 684), (14, 533), (15, 398), (16, 383), (17, 143), (18, 81), (19, 0)]
+[easy   3859.5s] sa_target w=2 -> t=1076 it=23996 (30s) new points: 0
+[easy   3859.5s] sa_target w=0 -> t=1356 it=17628 (30s) new points: 0
+[easy   3859.5s] sa_target w=1 -> t=1090 it=20858 (30s) new points: 0
+[easy   3889.5s] sa_target w=3 -> t=1059 it=23997 (30s) new points: 1
+[easy   3889.5s] sa_target w=5 -> t=1039 it=26804 (30s) new points: 0
+[easy   3889.5s] sa_target w=4 -> t=1047 it=25117 (30s) new points: 0
+[easy   3919.5s] sa_target w=6 -> t=1031 it=27373 (30s) new points: 0
+[easy   3919.5s] sa_target w=8 -> t=1012 it=26642 (30s) new points: 1
+[easy   3919.5s] sa_target w=7 -> t=1024 it=24813 (30s) new points: 0
+[easy   3949.5s] sa_target w=10 -> t=921 it=26754 (30s) new points: 1
+[easy   3949.5s] sa_target w=9 -> t=955 it=27149 (30s) new points: 0
+[easy   3949.6s] sa_target w=11 -> t=829 it=25252 (30s) new points: 1
+[easy   3979.6s] sa_target w=13 -> t=682 it=24303 (30s) new points: 1
+[easy   3979.6s] sa_target w=12 -> t=746 it=24632 (30s) new points: 0
+[easy   3979.6s] sa_target w=14 -> t=528 it=21731 (30s) new points: 1
+[easy   4009.6s] sa_target w=16 -> t=377 it=17365 (30s) new points: 1
+[easy   4009.6s] sa_target w=15 -> t=387 it=18307 (30s) new points: 1
+[easy   4009.6s] sa_target w=17 -> t=93 it=14716 (30s) new points: 1
+[easy   4039.6s] sa_target w=18 -> t=75 it=13804 (30s) new points: 1
+[easy   4069.6s] sa_width (19, 4.682373) it=59364 (60s) new points: 0
+[easy   4069.6s] sa_width (19, 4.682373) it=58660 (60s) new points: 0
+[easy   4099.6s] sa_width (19, 4.682373) it=60875 (60s) new points: 0
+[easy   4099.6s] round 15: HV20 = 1,826,122  score = -1,826,122  t=0 width = 19  points = [(0, 1356), (1, 1090), (2, 1076), (3, 1059), (4, 1047), (5, 1039), (6, 1031), (7, 1024), (8, 1012), (9, 955), (10, 921), (11, 829), (12, 746), (13, 682), (14, 528), (15, 387), (16, 377), (17, 93), (18, 75), (19, 0)]
+[easy   4129.6s] sa_target w=0 -> t=1356 it=19924 (30s) new points: 0
+[easy   4129.6s] sa_target w=2 -> t=1076 it=24934 (30s) new points: 0
+[easy   4129.6s] sa_target w=1 -> t=1090 it=24439 (30s) new points: 0
+[easy   4159.6s] sa_target w=4 -> t=1047 it=27243 (30s) new points: 0
+[easy   4159.6s] sa_target w=3 -> t=1059 it=26636 (30s) new points: 0
+[easy   4159.6s] sa_target w=5 -> t=1039 it=29060 (30s) new points: 0
+[easy   4189.6s] sa_target w=6 -> t=1031 it=29806 (30s) new points: 0
+[easy   4189.6s] sa_target w=8 -> t=1012 it=28540 (30s) new points: 0
+[easy   4189.6s] sa_target w=7 -> t=1024 it=28467 (30s) new points: 0
+[easy   4219.6s] sa_target w=9 -> t=955 it=27379 (30s) new points: 0
+[easy   4219.6s] sa_target w=10 -> t=921 it=27831 (30s) new points: 0
+[easy   4219.6s] sa_target w=11 -> t=824 it=27537 (30s) new points: 1
+[easy   4249.6s] sa_target w=12 -> t=746 it=24340 (30s) new points: 0
+[easy   4249.6s] sa_target w=14 -> t=516 it=21777 (30s) new points: 1
+[easy   4249.6s] sa_target w=13 -> t=681 it=23743 (30s) new points: 1
+[easy   4279.6s] sa_target w=15 -> t=385 it=19217 (30s) new points: 1
+[easy   4279.6s] sa_target w=16 -> t=372 it=18739 (30s) new points: 1
+[easy   4279.6s] sa_target w=17 -> t=83 it=15253 (30s) new points: 1
+[easy   4309.6s] sa_target w=18 -> t=68 it=13428 (30s) new points: 1
+[easy   4339.6s] sa_width (19, 4.682373) it=54694 (60s) new points: 0
+[easy   4339.6s] sa_width (19, 4.682373) it=55163 (60s) new points: 0
+[easy   4369.6s] sa_width (19, 4.682373) it=57560 (60s) new points: 0
+[easy   4369.7s] round 16: HV20 = 1,826,164  score = -1,826,164  t=0 width = 19  points = [(0, 1356), (1, 1090), (2, 1076), (3, 1059), (4, 1047), (5, 1039), (6, 1031), (7, 1024), (8, 1012), (9, 955), (10, 921), (11, 824), (12, 746), (13, 681), (14, 516), (15, 385), (16, 372), (17, 83), (18, 68), (19, 0)]
+[easy   4399.7s] sa_target w=0 -> t=1356 it=18173 (30s) new points: 0
+[easy   4399.7s] sa_target w=1 -> t=1090 it=22481 (30s) new points: 0
+[easy   4399.7s] sa_target w=2 -> t=1076 it=24800 (30s) new points: 0
+[easy   4429.7s] sa_target w=5 -> t=1039 it=27417 (30s) new points: 0
+[easy   4429.7s] sa_target w=4 -> t=1047 it=24581 (30s) new points: 0
+[easy   4429.7s] sa_target w=3 -> t=1059 it=25032 (30s) new points: 0
+[easy   4459.7s] sa_target w=6 -> t=1031 it=24863 (30s) new points: 0
+[easy   4459.7s] sa_target w=8 -> t=1011 it=25345 (30s) new points: 1
+[easy   4459.7s] sa_target w=7 -> t=1024 it=23268 (30s) new points: 0
+[easy   4489.7s] sa_target w=10 -> t=921 it=25427 (30s) new points: 0
+[easy   4489.7s] sa_target w=9 -> t=955 it=24406 (30s) new points: 0
+[easy   4489.7s] sa_target w=11 -> t=823 it=23784 (30s) new points: 1
+[easy   4519.7s] sa_target w=12 -> t=746 it=23759 (30s) new points: 0
+[easy   4519.7s] sa_target w=14 -> t=511 it=19596 (30s) new points: 1
+[easy   4519.7s] sa_target w=13 -> t=679 it=22978 (30s) new points: 1
+[easy   4549.7s] sa_target w=15 -> t=379 it=18587 (30s) new points: 1
+[easy   4549.7s] sa_target w=16 -> t=367 it=17486 (30s) new points: 1
+[easy   4549.7s] sa_target w=17 -> t=80 it=14610 (30s) new points: 1
+[easy   4579.7s] sa_target w=18 -> t=56 it=13224 (30s) new points: 1
+[easy   4609.7s] sa_width (19, 4.682373) it=53427 (60s) new points: 0
+[easy   4609.7s] sa_width (19, 4.682373) it=55808 (60s) new points: 0
+[easy   4639.7s] sa_width (19, 4.682373) it=61634 (60s) new points: 0
+[easy   4639.7s] round 17: HV20 = 1,826,199  score = -1,826,199  t=0 width = 19  points = [(0, 1356), (1, 1090), (2, 1076), (3, 1059), (4, 1047), (5, 1039), (6, 1031), (7, 1024), (8, 1011), (9, 955), (10, 921), (11, 823), (12, 746), (13, 679), (14, 511), (15, 379), (16, 367), (17, 80), (18, 56), (19, 0)]
+[easy   4669.7s] sa_target w=2 -> t=1076 it=24025 (30s) new points: 1
+[easy   4669.7s] sa_target w=1 -> t=1090 it=22508 (30s) new points: 0
+[easy   4669.7s] sa_target w=0 -> t=1356 it=15428 (30s) new points: 0
+[easy   4699.8s] sa_target w=5 -> t=1039 it=26889 (30s) new points: 0
+[easy   4699.8s] sa_target w=4 -> t=1047 it=24378 (30s) new points: 0
+[easy   4699.8s] sa_target w=3 -> t=1059 it=24767 (30s) new points: 0
+[easy   4729.8s] sa_target w=7 -> t=1023 it=25129 (30s) new points: 1
+[easy   4729.8s] sa_target w=8 -> t=1011 it=26699 (30s) new points: 0
+[easy   4729.8s] sa_target w=6 -> t=1031 it=26256 (30s) new points: 0
+[easy   4759.8s] sa_target w=10 -> t=920 it=25988 (30s) new points: 1
+[easy   4759.8s] sa_target w=9 -> t=955 it=26180 (30s) new points: 0
+[easy   4759.8s] sa_target w=11 -> t=822 it=24979 (30s) new points: 1
+[easy   4789.8s] sa_target w=12 -> t=746 it=24304 (30s) new points: 0
+[easy   4789.8s] sa_target w=13 -> t=679 it=22778 (30s) new points: 0
+[easy   4789.8s] sa_target w=14 -> t=508 it=19847 (30s) new points: 1
+[easy   4819.8s] sa_target w=15 -> t=375 it=18889 (30s) new points: 1
+[easy   4819.8s] sa_target w=16 -> t=363 it=17508 (30s) new points: 1
+[easy   4819.8s] sa_target w=17 -> t=75 it=14530 (30s) new points: 1
+[easy   4849.8s] sa_target w=18 -> t=0 it=29799 (30s) new points: 1
+[easy   4879.8s] sa_width (19, 4.682373) it=55087 (60s) new points: 0
+[easy   4879.8s] sa_width (19, 4.682373) it=57032 (60s) new points: 0
+[easy   4909.8s] sa_width (19, 4.682373) it=61148 (60s) new points: 0
+[easy   4909.8s] round 18: HV20 = 1,826,274  score = -1,826,274  t=0 width = 18  points = [(0, 1356), (1, 1090), (2, 1076), (3, 1059), (4, 1047), (5, 1039), (6, 1031), (7, 1023), (8, 1011), (9, 955), (10, 920), (11, 822), (12, 746), (13, 679), (14, 508), (15, 375), (16, 363), (17, 75), (18, 0)]
+[easy   4939.8s] sa_target w=2 -> t=1076 it=24369 (30s) new points: 0
+[easy   4939.8s] sa_target w=0 -> t=1356 it=12981 (30s) new points: 0
+[easy   4939.8s] sa_target w=1 -> t=1090 it=21248 (30s) new points: 0
+[easy   4969.8s] sa_target w=3 -> t=1058 it=24778 (30s) new points: 1
+[easy   4969.8s] sa_target w=4 -> t=1047 it=25861 (30s) new points: 0
+[easy   4969.8s] sa_target w=5 -> t=1039 it=26118 (30s) new points: 0
+[easy   4999.8s] sa_target w=6 -> t=1031 it=28680 (30s) new points: 0
+[easy   4999.8s] sa_target w=7 -> t=1023 it=25569 (30s) new points: 0
+[easy   4999.8s] sa_target w=8 -> t=1011 it=26368 (30s) new points: 0
+[easy   5029.8s] sa_target w=9 -> t=955 it=28608 (30s) new points: 0
+[easy   5029.8s] sa_target w=10 -> t=920 it=27869 (30s) new points: 0
+[easy   5029.9s] sa_target w=11 -> t=820 it=27452 (30s) new points: 1
+[easy   5059.9s] sa_target w=12 -> t=745 it=27762 (30s) new points: 1
+[easy   5059.9s] sa_target w=13 -> t=678 it=25412 (30s) new points: 1
+[easy   5059.9s] sa_target w=14 -> t=507 it=21982 (30s) new points: 1
+[easy   5089.9s] sa_target w=15 -> t=372 it=20999 (30s) new points: 1
+[easy   5089.9s] sa_target w=16 -> t=359 it=19748 (30s) new points: 1
+[easy   5089.9s] sa_target w=17 -> t=74 it=16328 (30s) new points: 1
+[easy   5149.9s] sa_width (18, 12.970215) it=51473 (60s) new points: 0
+[easy   5149.9s] sa_width (18, 19.373535) it=45500 (60s) new points: 0
+[easy   5149.9s] sa_width (18, 14.957764) it=46375 (60s) new points: 0
+[easy   5149.9s] round 19: HV20 = 1,826,288  score = -1,826,288  t=0 width = 18  points = [(0, 1356), (1, 1090), (2, 1076), (3, 1058), (4, 1047), (5, 1039), (6, 1031), (7, 1023), (8, 1011), (9, 955), (10, 920), (11, 820), (12, 745), (13, 678), (14, 507), (15, 372), (16, 359), (17, 74), (18, 0)]
+[easy   5179.9s] sa_target w=0 -> t=1356 it=18657 (30s) new points: 0
+[easy   5179.9s] sa_target w=2 -> t=1076 it=23981 (30s) new points: 0
+[easy   5179.9s] sa_target w=1 -> t=1090 it=22362 (30s) new points: 0
+[easy   5209.9s] sa_target w=3 -> t=1058 it=23093 (30s) new points: 0
+[easy   5209.9s] sa_target w=5 -> t=1039 it=27389 (30s) new points: 0
+[easy   5209.9s] sa_target w=4 -> t=1047 it=24352 (30s) new points: 0
+[easy   5239.9s] sa_target w=7 -> t=1023 it=25742 (30s) new points: 0
+[easy   5239.9s] sa_target w=8 -> t=1011 it=25504 (30s) new points: 0
+[easy   5239.9s] sa_target w=6 -> t=1031 it=27359 (30s) new points: 0
+[easy   5269.9s] sa_target w=10 -> t=920 it=26126 (30s) new points: 0
+[easy   5269.9s] sa_target w=9 -> t=955 it=27402 (30s) new points: 0
+[easy   5269.9s] sa_target w=11 -> t=818 it=26617 (30s) new points: 1
+[easy   5300.0s] sa_target w=13 -> t=678 it=23293 (30s) new points: 0
+[easy   5300.0s] sa_target w=12 -> t=745 it=25268 (30s) new points: 0
+[easy   5300.0s] sa_target w=14 -> t=507 it=20274 (30s) new points: 0
+[easy   5330.0s] sa_target w=17 -> t=74 it=15435 (30s) new points: 0
+[easy   5330.0s] sa_target w=15 -> t=371 it=18664 (30s) new points: 1
+[easy   5330.0s] sa_target w=16 -> t=338 it=17765 (30s) new points: 1
+[easy   5390.0s] sa_width (18, 15.153809) it=36890 (60s) new points: 0
+[easy   5390.0s] sa_width (18, 20.65918) it=34267 (60s) new points: 0
+[easy   5390.0s] sa_width (18, 13.375244) it=42423 (60s) new points: 0
+[easy   5390.0s] round 20: HV20 = 1,826,312  score = -1,826,312  t=0 width = 18  points = [(0, 1356), (1, 1090), (2, 1076), (3, 1058), (4, 1047), (5, 1039), (6, 1031), (7, 1023), (8, 1011), (9, 955), (10, 920), (11, 818), (12, 745), (13, 678), (14, 507), (15, 371), (16, 338), (17, 74), (18, 0)]
+[easy   5420.0s] sa_target w=0 -> t=1356 it=14156 (30s) new points: 0
+[easy   5420.0s] sa_target w=2 -> t=1076 it=24099 (30s) new points: 0
+[easy   5420.0s] sa_target w=1 -> t=1090 it=22611 (30s) new points: 0
+[easy   5450.0s] sa_target w=3 -> t=1058 it=24861 (30s) new points: 1
+[easy   5450.0s] sa_target w=4 -> t=1047 it=24919 (30s) new points: 0
+[easy   5450.0s] sa_target w=5 -> t=1039 it=25966 (30s) new points: 0
+[easy   5480.0s] sa_target w=6 -> t=1031 it=28753 (30s) new points: 0
+[easy   5480.0s] sa_target w=8 -> t=1011 it=27051 (30s) new points: 0
+[easy   5480.0s] sa_target w=7 -> t=1023 it=25574 (30s) new points: 0
+[easy   5510.0s] sa_target w=9 -> t=955 it=26688 (30s) new points: 0
+[easy   5510.0s] sa_target w=10 -> t=920 it=26807 (30s) new points: 0
+[easy   5510.0s] sa_target w=11 -> t=816 it=26027 (30s) new points: 1
+[easy   5540.0s] sa_target w=12 -> t=745 it=25268 (30s) new points: 0
+[easy   5540.0s] sa_target w=14 -> t=507 it=19751 (30s) new points: 0
+[easy   5540.0s] sa_target w=13 -> t=678 it=23026 (30s) new points: 0
+[easy   5570.0s] sa_target w=15 -> t=370 it=19236 (30s) new points: 1
+[easy   5570.0s] sa_target w=17 -> t=74 it=15157 (30s) new points: 0
+[easy   5570.0s] sa_target w=16 -> t=328 it=18174 (30s) new points: 1
+[easy   5630.0s] sa_width (18, 19.430664) it=35131 (60s) new points: 0
+[easy   5630.0s] sa_width (18, 16.671143) it=36780 (60s) new points: 0
+[easy   5630.0s] sa_width (18, 15.495605) it=35619 (60s) new points: 0
+[easy   5630.0s] round 21: HV20 = 1,826,325  score = -1,826,325  t=0 width = 18  points = [(0, 1356), (1, 1090), (2, 1076), (3, 1058), (4, 1047), (5, 1039), (6, 1031), (7, 1023), (8, 1011), (9, 955), (10, 920), (11, 816), (12, 745), (13, 678), (14, 507), (15, 370), (16, 328), (17, 74), (18, 0)]
+[easy   5660.1s] sa_target w=0 -> t=1356 it=12446 (30s) new points: 0
+[easy   5660.1s] sa_target w=1 -> t=1090 it=22716 (30s) new points: 0
+[easy   5660.1s] sa_target w=2 -> t=1076 it=23823 (30s) new points: 0
+[easy   5690.1s] sa_target w=4 -> t=1047 it=24920 (30s) new points: 0
+[easy   5690.1s] sa_target w=5 -> t=1039 it=28322 (30s) new points: 0
+[easy   5690.1s] sa_target w=3 -> t=1058 it=24243 (30s) new points: 0
+[easy   5720.1s] sa_target w=7 -> t=1023 it=26752 (30s) new points: 0
+[easy   5720.1s] sa_target w=6 -> t=1030 it=27300 (30s) new points: 1
+[easy   5720.1s] sa_target w=8 -> t=1011 it=27938 (30s) new points: 0
+[easy   5750.1s] sa_target w=9 -> t=955 it=26819 (30s) new points: 0
+[easy   5750.1s] sa_target w=10 -> t=920 it=26423 (30s) new points: 0
+[easy   5750.1s] sa_target w=11 -> t=815 it=26422 (30s) new points: 1
+[easy   5780.1s] sa_target w=12 -> t=745 it=24678 (30s) new points: 0
+[easy   5780.1s] sa_target w=13 -> t=677 it=23361 (30s) new points: 1
+[easy   5780.1s] sa_target w=14 -> t=507 it=20838 (30s) new points: 0
+[easy   5810.1s] sa_target w=15 -> t=362 it=18892 (30s) new points: 1
+[easy   5810.1s] sa_target w=16 -> t=325 it=18155 (30s) new points: 1
+[easy   5810.1s] sa_target w=17 -> t=71 it=15688 (30s) new points: 1
+[easy   5870.1s] sa_width (18, 16.645752) it=36693 (60s) new points: 0
+[easy   5870.1s] sa_width (18, 20.833252) it=33962 (60s) new points: 0
+[easy   5870.1s] sa_width (18, 14.111816) it=48485 (60s) new points: 0
+[easy   5870.1s] round 22: HV20 = 1,826,342  score = -1,826,342  t=0 width = 18  points = [(0, 1356), (1, 1090), (2, 1076), (3, 1058), (4, 1047), (5, 1039), (6, 1030), (7, 1023), (8, 1011), (9, 955), (10, 920), (11, 815), (12, 745), (13, 677), (14, 507), (15, 362), (16, 325), (17, 71), (18, 0)]
+[easy   5900.1s] sa_target w=0 -> t=1356 it=17828 (30s) new points: 0
+[easy   5900.1s] sa_target w=2 -> t=1076 it=24887 (30s) new points: 0
+[easy   5900.1s] sa_target w=1 -> t=1090 it=23349 (30s) new points: 0
+[easy   5930.1s] sa_target w=4 -> t=1047 it=26943 (30s) new points: 0
+[easy   5930.1s] sa_target w=3 -> t=1058 it=24859 (30s) new points: 0
+[easy   5930.1s] sa_target w=5 -> t=1039 it=27434 (30s) new points: 0
+[easy   5960.2s] sa_target w=7 -> t=1023 it=28431 (30s) new points: 0
+[easy   5960.2s] sa_target w=6 -> t=1029 it=28931 (30s) new points: 1
+[easy   5960.2s] sa_target w=8 -> t=1011 it=29087 (30s) new points: 0
+[easy   5990.2s] sa_target w=9 -> t=955 it=28714 (30s) new points: 0
+[easy   5990.2s] sa_target w=10 -> t=920 it=29945 (30s) new points: 0
+[easy   5990.2s] sa_target w=11 -> t=814 it=28839 (30s) new points: 1
+[easy   6020.2s] sa_target w=12 -> t=745 it=26127 (30s) new points: 0
+[easy   6020.2s] sa_target w=13 -> t=677 it=24706 (30s) new points: 0
+[easy   6020.2s] sa_target w=14 -> t=506 it=21387 (30s) new points: 1
+[easy   6050.2s] sa_target w=15 -> t=348 it=18562 (30s) new points: 1
+[easy   6050.2s] sa_target w=16 -> t=320 it=18084 (30s) new points: 1
+[easy   6050.2s] sa_target w=17 -> t=71 it=15339 (30s) new points: 0
+[easy   6110.2s] sa_width (18, 12.183838) it=42511 (60s) new points: 0
+[easy   6110.2s] sa_width (18, 13.466064) it=47686 (60s) new points: 0
+[easy   6110.2s] sa_width (18, 19.126221) it=34363 (60s) new points: 0
+[easy   6110.2s] round 23: HV20 = 1,826,364  score = -1,826,364  t=0 width = 18  points = [(0, 1356), (1, 1090), (2, 1076), (3, 1058), (4, 1047), (5, 1039), (6, 1029), (7, 1023), (8, 1011), (9, 955), (10, 920), (11, 814), (12, 745), (13, 677), (14, 506), (15, 348), (16, 320), (17, 71), (18, 0)]
+[easy   6140.2s] sa_target w=0 -> t=1356 it=13507 (30s) new points: 0
+[easy   6140.2s] sa_target w=2 -> t=1076 it=23193 (30s) new points: 0
+[easy   6140.2s] sa_target w=1 -> t=1090 it=22723 (30s) new points: 0
+[easy   6170.2s] sa_target w=3 -> t=1058 it=23722 (30s) new points: 0
+[easy   6170.2s] sa_target w=4 -> t=1047 it=25254 (30s) new points: 0
+[easy   6170.2s] sa_target w=5 -> t=1039 it=26865 (30s) new points: 0
+[easy   6200.2s] sa_target w=6 -> t=1029 it=25778 (30s) new points: 0
+[easy   6200.2s] sa_target w=7 -> t=1023 it=25299 (30s) new points: 0
+[easy   6200.2s] sa_target w=8 -> t=1011 it=27800 (30s) new points: 0
+[easy   6230.2s] sa_target w=9 -> t=955 it=26746 (30s) new points: 0
+[easy   6230.2s] sa_target w=10 -> t=920 it=26158 (30s) new points: 0
+[easy   6230.2s] sa_target w=11 -> t=814 it=27311 (30s) new points: 0
+[easy   6260.2s] sa_target w=12 -> t=745 it=24154 (30s) new points: 0
+[easy   6260.2s] sa_target w=13 -> t=677 it=23457 (30s) new points: 0
+[easy   6260.3s] sa_target w=14 -> t=504 it=20485 (30s) new points: 1
+[easy   6290.2s] sa_target w=15 -> t=330 it=18301 (30s) new points: 1
+[easy   6290.3s] sa_target w=16 -> t=314 it=17948 (30s) new points: 1
+[easy   6290.3s] sa_target w=17 -> t=69 it=15484 (30s) new points: 1
+[easy   6350.3s] sa_width (18, 15.41333) it=51222 (60s) new points: 0
+[easy   6350.3s] sa_width (18, 12.47998) it=54407 (60s) new points: 0
+[easy   6350.3s] sa_width (18, 13.416016) it=41843 (60s) new points: 0
+[easy   6350.3s] round 24: HV20 = 1,826,392  score = -1,826,392  t=0 width = 18  points = [(0, 1356), (1, 1090), (2, 1076), (3, 1058), (4, 1047), (5, 1039), (6, 1029), (7, 1023), (8, 1011), (9, 955), (10, 920), (11, 814), (12, 745), (13, 677), (14, 504), (15, 330), (16, 314), (17, 69), (18, 0)]
+[easy   6380.3s] sa_target w=0 -> t=1356 it=13477 (30s) new points: 0
+[easy   6380.3s] sa_target w=1 -> t=1090 it=23005 (30s) new points: 0
+[easy   6380.3s] sa_target w=2 -> t=1074 it=25269 (30s) new points: 1
+[easy   6410.3s] sa_target w=3 -> t=1058 it=23252 (30s) new points: 0
+[easy   6410.3s] sa_target w=5 -> t=1039 it=26585 (30s) new points: 0
+[easy   6410.3s] sa_target w=4 -> t=1047 it=25992 (30s) new points: 0
+[easy   6440.3s] sa_target w=7 -> t=1023 it=25670 (30s) new points: 0
+[easy   6440.3s] sa_target w=6 -> t=1029 it=27197 (30s) new points: 0
+[easy   6440.3s] sa_target w=8 -> t=1011 it=26775 (30s) new points: 0
+[easy   6470.3s] sa_target w=9 -> t=955 it=27032 (30s) new points: 0
+[easy   6470.3s] sa_target w=10 -> t=920 it=26162 (30s) new points: 0
+[easy   6470.3s] sa_target w=11 -> t=813 it=25754 (30s) new points: 1
+[easy   6500.3s] sa_target w=12 -> t=745 it=25319 (30s) new points: 0
+[easy   6500.3s] sa_target w=13 -> t=677 it=22916 (30s) new points: 0
+[easy   6500.3s] sa_target w=14 -> t=503 it=19645 (30s) new points: 1
+[easy   6530.3s] sa_target w=15 -> t=316 it=17998 (30s) new points: 1
+[easy   6530.3s] sa_target w=16 -> t=307 it=17382 (30s) new points: 1
+[easy   6530.3s] sa_target w=17 -> t=0 it=28410 (30s) new points: 1
+[easy   6590.3s] sa_width (18, 13.739014) it=40177 (60s) new points: 0
+[easy   6590.3s] sa_width (18, 17.70874) it=34775 (60s) new points: 0
+[easy   6590.3s] sa_width (18, 15.5271) it=43242 (60s) new points: 0
+[easy   6590.3s] round 25: HV20 = 1,826,486  score = -1,826,486  t=0 width = 17  points = [(0, 1356), (1, 1090), (2, 1074), (3, 1058), (4, 1047), (5, 1039), (6, 1029), (7, 1023), (8, 1011), (9, 955), (10, 920), (11, 813), (12, 745), (13, 677), (14, 503), (15, 316), (16, 307), (17, 0)]
+[easy   6620.3s] sa_target w=0 -> t=1356 it=17078 (30s) new points: 0
+[easy   6620.4s] sa_target w=2 -> t=1074 it=22367 (30s) new points: 1
+[easy   6620.4s] sa_target w=1 -> t=1090 it=20958 (30s) new points: 0
+[easy   6650.4s] sa_target w=3 -> t=1058 it=24670 (30s) new points: 0
+[easy   6650.4s] sa_target w=4 -> t=1047 it=25693 (30s) new points: 0
+[easy   6650.4s] sa_target w=5 -> t=1039 it=26368 (30s) new points: 0
+[easy   6680.4s] sa_target w=6 -> t=1029 it=26010 (30s) new points: 0
+[easy   6680.4s] sa_target w=7 -> t=1023 it=25700 (30s) new points: 0
+[easy   6680.4s] sa_target w=8 -> t=1011 it=25829 (30s) new points: 0
+[easy   6710.4s] sa_target w=9 -> t=955 it=26975 (30s) new points: 0
+[easy   6710.4s] sa_target w=10 -> t=920 it=26329 (30s) new points: 0
+[easy   6710.4s] sa_target w=11 -> t=813 it=25105 (30s) new points: 0
+[easy   6740.4s] sa_target w=12 -> t=745 it=24689 (30s) new points: 0
+[easy   6740.4s] sa_target w=13 -> t=677 it=23260 (30s) new points: 0
+[easy   6740.4s] sa_target w=14 -> t=500 it=20327 (30s) new points: 1
+[easy   6770.4s] sa_target w=15 -> t=305 it=17867 (30s) new points: 2
+[easy   6770.4s] sa_target w=16 -> t=305 it=17146 (30s) new points: 0
+[easy   6800.4s] sa_width (17, 27.811768) it=33971 (60s) new points: 0
+[easy   6830.4s] sa_width (17, 28.120605) it=31094 (60s) new points: 0
+[easy   6830.4s] sa_width (17, 28.864746) it=30657 (60s) new points: 0
+[easy   6830.4s] round 26: HV20 = 1,826,504  score = -1,826,504  t=0 width = 17  points = [(0, 1356), (1, 1090), (2, 1074), (3, 1058), (4, 1047), (5, 1039), (6, 1029), (7, 1023), (8, 1011), (9, 955), (10, 920), (11, 813), (12, 745), (13, 677), (14, 500), (15, 305), (16, 303), (17, 0)]
+[easy   6860.4s] sa_target w=2 -> t=1074 it=25616 (30s) new points: 0
+[easy   6860.4s] sa_target w=0 -> t=1356 it=17595 (30s) new points: 0
+[easy   6860.4s] sa_target w=1 -> t=1090 it=24434 (30s) new points: 0
+[easy   6890.4s] sa_target w=3 -> t=1058 it=25929 (30s) new points: 0
+[easy   6890.4s] sa_target w=5 -> t=1039 it=29216 (30s) new points: 0
+[easy   6890.4s] sa_target w=4 -> t=1047 it=27643 (30s) new points: 0
+[easy   6920.4s] sa_target w=7 -> t=1023 it=27745 (30s) new points: 0
+[easy   6920.4s] sa_target w=6 -> t=1029 it=27411 (30s) new points: 0
+[easy   6920.4s] sa_target w=8 -> t=1011 it=27535 (30s) new points: 0
+[easy   6950.5s] sa_target w=9 -> t=955 it=27509 (30s) new points: 0
+[easy   6950.5s] sa_target w=10 -> t=920 it=26965 (30s) new points: 0
+[easy   6950.5s] sa_target w=11 -> t=813 it=25808 (30s) new points: 0
+[easy   6980.5s] sa_target w=13 -> t=677 it=23989 (30s) new points: 0
+[easy   6980.5s] sa_target w=12 -> t=745 it=25360 (30s) new points: 0
+[easy   6980.5s] sa_target w=14 -> t=499 it=20650 (30s) new points: 1
+[easy   7010.5s] sa_target w=15 -> t=301 it=17698 (30s) new points: 2
+[easy   7010.5s] sa_target w=16 -> t=296 it=18036 (30s) new points: 1
+[easy   7040.5s] sa_width (17, 29.753906) it=34833 (60s) new points: 0
+[easy   7070.5s] sa_width (17, 32.893311) it=34890 (60s) new points: 0
+[easy   7070.5s] sa_width (17, 30.713623) it=34336 (60s) new points: 0
+[easy   7070.5s] round 27: HV20 = 1,826,516  score = -1,826,516  t=0 width = 17  points = [(0, 1356), (1, 1090), (2, 1074), (3, 1058), (4, 1047), (5, 1039), (6, 1029), (7, 1023), (8, 1011), (9, 955), (10, 920), (11, 813), (12, 745), (13, 677), (14, 499), (15, 301), (16, 296), (17, 0)]
+[easy   7100.5s] sa_target w=0 -> t=1356 it=18671 (30s) new points: 0
+[easy   7100.5s] sa_target w=1 -> t=1090 it=22054 (30s) new points: 0
+[easy   7100.5s] sa_target w=2 -> t=1074 it=24441 (30s) new points: 0
+[easy   7130.5s] sa_target w=3 -> t=1058 it=24093 (30s) new points: 0
+[easy   7130.5s] sa_target w=5 -> t=1038 it=27550 (30s) new points: 1
+[easy   7130.5s] sa_target w=4 -> t=1047 it=24171 (30s) new points: 0
+[easy   7160.5s] sa_target w=6 -> t=1029 it=25860 (30s) new points: 0
+[easy   7160.5s] sa_target w=8 -> t=1011 it=26844 (30s) new points: 0
+[easy   7160.5s] sa_target w=7 -> t=1023 it=26459 (30s) new points: 0
+[easy   7190.5s] sa_target w=9 -> t=949 it=26743 (30s) new points: 1
+[easy   7190.5s] sa_target w=10 -> t=920 it=26215 (30s) new points: 0
+[easy   7190.5s] sa_target w=11 -> t=812 it=26815 (30s) new points: 1
+[easy   7220.5s] sa_target w=12 -> t=744 it=24058 (30s) new points: 1
+[easy   7220.5s] sa_target w=13 -> t=677 it=22918 (30s) new points: 0
+[easy   7220.5s] sa_target w=14 -> t=498 it=21029 (30s) new points: 1
+[easy   7250.5s] sa_target w=15 -> t=296 it=17506 (30s) new points: 2
+[easy   7250.5s] sa_target w=16 -> t=295 it=17855 (30s) new points: 0
+[easy   7280.5s] sa_width (17, 28.088135) it=34352 (60s) new points: 0
+[easy   7310.5s] sa_width (17, 25.80249) it=32378 (60s) new points: 0
+[easy   7310.5s] sa_width (17, 34.39917) it=33429 (60s) new points: 0
+[easy   7310.6s] round 28: HV20 = 1,826,532  score = -1,826,532  t=0 width = 17  points = [(0, 1356), (1, 1090), (2, 1074), (3, 1058), (4, 1047), (5, 1038), (6, 1029), (7, 1023), (8, 1011), (9, 949), (10, 920), (11, 812), (12, 744), (13, 677), (14, 498), (15, 296), (16, 295), (17, 0)]
+[easy   7340.6s] sa_target w=2 -> t=1074 it=22752 (30s) new points: 0
+[easy   7340.6s] sa_target w=0 -> t=1356 it=12609 (30s) new points: 0
+[easy   7340.6s] sa_target w=1 -> t=1088 it=21676 (30s) new points: 2
+[easy   7370.6s] sa_target w=4 -> t=1047 it=26127 (30s) new points: 0
+[easy   7370.6s] sa_target w=5 -> t=1038 it=26452 (30s) new points: 0
+[easy   7370.6s] sa_target w=3 -> t=1058 it=24259 (30s) new points: 0
+[easy   7400.6s] sa_target w=6 -> t=1029 it=24556 (30s) new points: 0
+[easy   7400.6s] sa_target w=7 -> t=1023 it=22971 (30s) new points: 0
+[easy   7400.6s] sa_target w=8 -> t=1011 it=24719 (30s) new points: 0
+[easy   7430.6s] sa_target w=9 -> t=948 it=26325 (30s) new points: 1
+[easy   7430.6s] sa_target w=11 -> t=809 it=24600 (30s) new points: 1
+[easy   7430.6s] sa_target w=10 -> t=920 it=25005 (30s) new points: 0
+[easy   7460.6s] sa_target w=12 -> t=743 it=23403 (30s) new points: 1
+[easy   7460.6s] sa_target w=14 -> t=498 it=19014 (30s) new points: 0
+[easy   7460.6s] sa_target w=13 -> t=676 it=21184 (30s) new points: 1
+[easy   7490.6s] sa_target w=15 -> t=291 it=15115 (30s) new points: 2
+[easy   7490.6s] sa_target w=16 -> t=292 it=14534 (30s) new points: 0
+[easy   7520.6s] sa_width (17, 39.612793) it=28475 (60s) new points: 0
+[easy   7550.6s] sa_width (17, 28.03833) it=26650 (60s) new points: 0
+[easy   7550.6s] sa_width (17, 35.434814) it=28992 (60s) new points: 0
+[easy   7550.6s] round 29: HV20 = 1,826,550  score = -1,826,550  t=0 width = 17  points = [(0, 1356), (1, 1088), (2, 1074), (3, 1058), (4, 1047), (5, 1038), (6, 1029), (7, 1023), (8, 1011), (9, 948), (10, 920), (11, 809), (12, 743), (13, 676), (14, 498), (15, 291), (16, 290), (17, 0)]
+[easy   7580.6s] sa_target w=0 -> t=1356 it=12665 (30s) new points: 0
+[easy   7580.6s] sa_target w=2 -> t=1074 it=19846 (30s) new points: 0
+[easy   7580.6s] sa_target w=1 -> t=1088 it=19239 (30s) new points: 0
+[easy   7610.7s] sa_target w=3 -> t=1058 it=21096 (30s) new points: 0
+[easy   7610.7s] sa_target w=4 -> t=1047 it=23804 (30s) new points: 0
+[easy   7610.7s] sa_target w=5 -> t=1038 it=25496 (30s) new points: 0
+[easy   7640.7s] sa_target w=7 -> t=1023 it=23057 (30s) new points: 0
+[easy   7640.7s] sa_target w=6 -> t=1029 it=23347 (30s) new points: 0
+[easy   7640.7s] sa_target w=8 -> t=1011 it=24436 (30s) new points: 0
+[easy   7670.7s] sa_target w=9 -> t=948 it=23393 (30s) new points: 0
+[easy   7670.7s] sa_target w=10 -> t=920 it=23044 (30s) new points: 0
+[easy   7670.7s] sa_target w=11 -> t=805 it=23887 (30s) new points: 1
+[easy   7700.7s] sa_target w=12 -> t=743 it=19909 (30s) new points: 0
+[easy   7700.7s] sa_target w=13 -> t=676 it=18267 (30s) new points: 0
+[easy   7700.7s] sa_target w=14 -> t=498 it=16626 (30s) new points: 0
+[easy   7730.7s] sa_target w=15 -> t=289 it=15506 (30s) new points: 2
+[easy   7730.7s] sa_target w=16 -> t=289 it=14610 (30s) new points: 0
+[easy   7760.7s] sa_width (17, 32.9729) it=30739 (60s) new points: 0
+[easy   7790.7s] sa_width (17, 26.109131) it=31434 (60s) new points: 0
+[easy   7790.7s] sa_width (17, 33.491211) it=32128 (60s) new points: 0
+[easy   7790.7s] round 30: HV20 = 1,826,558  score = -1,826,558  t=0 width = 17  points = [(0, 1356), (1, 1088), (2, 1074), (3, 1058), (4, 1047), (5, 1038), (6, 1029), (7, 1023), (8, 1011), (9, 948), (10, 920), (11, 805), (12, 743), (13, 676), (14, 498), (15, 289), (16, 288), (17, 0)]
+[easy   7820.7s] sa_target w=1 -> t=1088 it=19471 (30s) new points: 0
+[easy   7820.7s] sa_target w=2 -> t=1074 it=21672 (30s) new points: 0
+[easy   7820.7s] sa_target w=0 -> t=1356 it=14082 (30s) new points: 0
+[easy   7850.7s] sa_target w=3 -> t=1058 it=19117 (30s) new points: 0
+[easy   7850.7s] sa_target w=4 -> t=1047 it=20604 (30s) new points: 0
+[easy   7850.7s] sa_target w=5 -> t=1038 it=22904 (30s) new points: 0
+[easy   7880.8s] sa_target w=6 -> t=1029 it=19832 (30s) new points: 0
+[easy   7880.8s] sa_target w=8 -> t=1011 it=21419 (30s) new points: 0
+[easy   7880.8s] sa_target w=7 -> t=1023 it=19951 (30s) new points: 0
+[easy   7910.8s] sa_target w=10 -> t=920 it=21088 (30s) new points: 0
+[easy   7910.8s] sa_target w=9 -> t=948 it=21018 (30s) new points: 0
+[easy   7910.8s] sa_target w=11 -> t=804 it=20921 (30s) new points: 1
+[easy   7940.8s] sa_target w=12 -> t=743 it=20002 (30s) new points: 0
+[easy   7940.8s] sa_target w=14 -> t=498 it=15937 (30s) new points: 0
+[easy   7940.8s] sa_target w=13 -> t=676 it=18001 (30s) new points: 0
+[easy   7970.8s] sa_target w=15 -> t=289 it=13969 (30s) new points: 0
+[easy   7970.8s] sa_target w=16 -> t=285 it=12724 (30s) new points: 1
+[easy   8000.8s] sa_width (17, 30.820312) it=22271 (60s) new points: 0
+[easy   8030.8s] sa_width (17, 30.662598) it=20014 (60s) new points: 0
+[easy   8030.8s] sa_width (17, 40.804443) it=21884 (60s) new points: 0
+[easy   8030.8s] round 31: HV20 = 1,826,562  score = -1,826,562  t=0 width = 17  points = [(0, 1356), (1, 1088), (2, 1074), (3, 1058), (4, 1047), (5, 1038), (6, 1029), (7, 1023), (8, 1011), (9, 948), (10, 920), (11, 804), (12, 743), (13, 676), (14, 498), (15, 289), (16, 285), (17, 0)]
+[easy   8060.8s] sa_target w=0 -> t=1356 it=11441 (30s) new points: 0
+[easy   8060.9s] sa_target w=1 -> t=1088 it=16355 (30s) new points: 0
+[easy   8060.9s] sa_target w=2 -> t=1074 it=17498 (30s) new points: 0
+[easy   8090.9s] sa_target w=3 -> t=1058 it=19044 (30s) new points: 0
+[easy   8090.9s] sa_target w=4 -> t=1047 it=20064 (30s) new points: 0
+[easy   8090.9s] sa_target w=5 -> t=1038 it=21513 (30s) new points: 0
+[easy   8120.9s] sa_target w=7 -> t=1022 it=20026 (30s) new points: 1
+[easy   8120.9s] sa_target w=6 -> t=1029 it=19254 (30s) new points: 0
+[easy   8120.9s] sa_target w=8 -> t=1011 it=20200 (30s) new points: 0
+[easy   8150.9s] sa_target w=9 -> t=947 it=20473 (30s) new points: 1
+[easy   8150.9s] sa_target w=10 -> t=920 it=19455 (30s) new points: 0
+[easy   8150.9s] sa_target w=11 -> t=803 it=19336 (30s) new points: 1
+[easy   8180.9s] sa_target w=12 -> t=743 it=19184 (30s) new points: 0
+[easy   8180.9s] sa_target w=13 -> t=676 it=17555 (30s) new points: 0
+[easy   8180.9s] sa_target w=14 -> t=498 it=15503 (30s) new points: 0
+[easy   8210.9s] sa_target w=15 -> t=284 it=13378 (30s) new points: 2
+[easy   8210.9s] sa_target w=16 -> t=277 it=12201 (30s) new points: 1
+[easy   8240.9s] sa_width (17, 28.920654) it=24121 (60s) new points: 0
+[easy   8270.9s] sa_width (17, 34.917725) it=28809 (60s) new points: 0
+[easy   8270.9s] sa_width (17, 31.056641) it=28547 (60s) new points: 0
+[easy   8270.9s] round 32: HV20 = 1,826,578  score = -1,826,578  t=0 width = 17  points = [(0, 1356), (1, 1088), (2, 1074), (3, 1058), (4, 1047), (5, 1038), (6, 1029), (7, 1022), (8, 1011), (9, 947), (10, 920), (11, 803), (12, 743), (13, 676), (14, 498), (15, 284), (16, 277), (17, 0)]
+[easy   8300.9s] sa_target w=0 -> t=1356 it=13571 (30s) new points: 0
+[easy   8300.9s] sa_target w=1 -> t=1088 it=16505 (30s) new points: 0
+[easy   8300.9s] sa_target w=2 -> t=1074 it=17440 (30s) new points: 0
+[easy   8331.0s] sa_target w=5 -> t=1038 it=18858 (30s) new points: 0
+[easy   8331.0s] sa_target w=3 -> t=1058 it=16124 (30s) new points: 0
+[easy   8331.0s] sa_target w=4 -> t=1047 it=18583 (30s) new points: 0
+[easy   8361.0s] sa_target w=8 -> t=1011 it=23553 (30s) new points: 0
+[easy   8361.0s] sa_target w=6 -> t=1029 it=22085 (30s) new points: 0
+[easy   8361.0s] sa_target w=7 -> t=1022 it=21982 (30s) new points: 0
+[easy   8391.0s] sa_target w=10 -> t=920 it=23716 (30s) new points: 0
+[easy   8391.0s] sa_target w=11 -> t=802 it=23236 (30s) new points: 1
+[easy   8391.0s] sa_target w=9 -> t=947 it=23851 (30s) new points: 0
+[easy   8421.0s] sa_target w=12 -> t=743 it=19108 (30s) new points: 0
+[easy   8421.0s] sa_target w=13 -> t=676 it=17275 (30s) new points: 0
+[easy   8421.0s] sa_target w=14 -> t=496 it=15671 (30s) new points: 1
+[easy   8451.0s] sa_target w=15 -> t=282 it=12658 (30s) new points: 1
+[easy   8451.0s] sa_target w=16 -> t=272 it=12429 (30s) new points: 1
+[easy   8481.0s] sa_width (17, 32.124268) it=24241 (60s) new points: 0
+[easy   8511.0s] sa_width (17, 34.277588) it=25800 (60s) new points: 0
+[easy   8511.0s] sa_width (17, 41.9729) it=25185 (60s) new points: 0
+[easy   8511.0s] round 33: HV20 = 1,826,588  score = -1,826,588  t=0 width = 17  points = [(0, 1356), (1, 1088), (2, 1074), (3, 1058), (4, 1047), (5, 1038), (6, 1029), (7, 1022), (8, 1011), (9, 947), (10, 920), (11, 802), (12, 743), (13, 676), (14, 496), (15, 282), (16, 272), (17, 0)]
+[easy   8541.0s] sa_target w=1 -> t=1088 it=17281 (30s) new points: 0
+[easy   8541.1s] sa_target w=0 -> t=1356 it=11222 (30s) new points: 0
+[easy   8541.1s] sa_target w=2 -> t=1074 it=18298 (30s) new points: 0
+[easy   8571.1s] sa_target w=3 -> t=1058 it=18566 (30s) new points: 0
+[easy   8571.1s] sa_target w=4 -> t=1047 it=20798 (30s) new points: 0
+[easy   8571.1s] sa_target w=5 -> t=1038 it=22086 (30s) new points: 0
+[easy   8601.1s] sa_target w=6 -> t=1029 it=21454 (30s) new points: 0
+[easy   8601.1s] sa_target w=8 -> t=1011 it=21658 (30s) new points: 0
+[easy   8601.1s] sa_target w=7 -> t=1022 it=21825 (30s) new points: 0
+[easy   8631.1s] sa_target w=9 -> t=947 it=21442 (30s) new points: 0
+[easy   8631.1s] sa_target w=10 -> t=920 it=21502 (30s) new points: 0
+[easy   8631.1s] sa_target w=11 -> t=801 it=21715 (30s) new points: 1
+[easy   8661.1s] sa_target w=12 -> t=741 it=22545 (30s) new points: 1
+[easy   8661.2s] sa_target w=13 -> t=676 it=20797 (30s) new points: 0
+[easy   8661.2s] sa_target w=14 -> t=493 it=18715 (30s) new points: 1
+[easy   8691.1s] sa_target w=15 -> t=281 it=15765 (30s) new points: 1
+[easy   8691.2s] sa_target w=16 -> t=271 it=15524 (30s) new points: 1
+[easy   8721.2s] sa_width (17, 27.745605) it=29624 (60s) new points: 0
+[easy   8751.1s] sa_width (17, 30.342285) it=32097 (60s) new points: 0
+[easy   8751.2s] sa_width (17, 28.104736) it=27198 (60s) new points: 0
+[easy   8751.2s] round 34: HV20 = 1,826,596  score = -1,826,596  t=0 width = 17  points = [(0, 1356), (1, 1088), (2, 1074), (3, 1058), (4, 1047), (5, 1038), (6, 1029), (7, 1022), (8, 1011), (9, 947), (10, 920), (11, 801), (12, 741), (13, 676), (14, 493), (15, 281), (16, 271), (17, 0)]
+[easy   8781.2s] sa_target w=0 -> t=1356 it=12851 (30s) new points: 0
+[easy   8781.2s] sa_target w=1 -> t=1088 it=16771 (30s) new points: 0
+[easy   8781.2s] sa_target w=2 -> t=1074 it=18696 (30s) new points: 0
+[easy   8811.2s] sa_target w=3 -> t=1058 it=16456 (30s) new points: 0
+[easy   8811.2s] sa_target w=4 -> t=1047 it=17464 (30s) new points: 0
+[easy   8811.2s] sa_target w=5 -> t=1037 it=18375 (30s) new points: 1
+[easy   8841.2s] sa_target w=6 -> t=1029 it=19243 (30s) new points: 0
+[easy   8841.2s] sa_target w=7 -> t=1022 it=18969 (30s) new points: 0
+[easy   8841.2s] sa_target w=8 -> t=1011 it=18917 (30s) new points: 0
+[easy   8871.2s] sa_target w=9 -> t=946 it=18963 (30s) new points: 1
+[easy   8871.3s] sa_target w=11 -> t=800 it=17708 (30s) new points: 1
+[easy   8871.3s] sa_target w=10 -> t=920 it=18722 (30s) new points: 0
+[easy   8901.2s] sa_target w=12 -> t=740 it=18833 (30s) new points: 1
+[easy   8901.3s] sa_target w=13 -> t=676 it=16893 (30s) new points: 0
+[easy   8901.3s] sa_target w=14 -> t=491 it=14750 (30s) new points: 1
+[easy   8931.2s] sa_target w=15 -> t=277 it=11432 (30s) new points: 1
+[easy   8931.3s] sa_target w=16 -> t=270 it=11236 (30s) new points: 1
+[easy   8961.3s] sa_width (17, 31.913574) it=24608 (60s) new points: 0
+[easy   8991.3s] sa_width (17, 35.916504) it=27815 (60s) new points: 0
+[easy   8991.3s] sa_width (17, 29.626221) it=25007 (60s) new points: 0
+[easy   8991.3s] round 35: HV20 = 1,826,607  score = -1,826,607  t=0 width = 17  points = [(0, 1356), (1, 1088), (2, 1074), (3, 1058), (4, 1047), (5, 1037), (6, 1029), (7, 1022), (8, 1011), (9, 946), (10, 920), (11, 800), (12, 740), (13, 676), (14, 491), (15, 277), (16, 270), (17, 0)]
+[easy   9021.3s] sa_target w=0 -> t=1356 it=11225 (30s) new points: 0
+[easy   9021.3s] sa_target w=2 -> t=1074 it=15975 (30s) new points: 0
+[easy   9021.3s] sa_target w=1 -> t=1088 it=15576 (30s) new points: 0
+[easy   9051.3s] sa_target w=3 -> t=1058 it=17751 (30s) new points: 0
+[easy   9051.3s] sa_target w=4 -> t=1047 it=19566 (30s) new points: 0
+[easy   9051.3s] sa_target w=5 -> t=1037 it=21015 (30s) new points: 0
+[easy   9081.3s] sa_target w=6 -> t=1029 it=22725 (30s) new points: 0
+[easy   9081.3s] sa_target w=7 -> t=1022 it=23136 (30s) new points: 0
+[easy   9081.3s] sa_target w=8 -> t=1011 it=24151 (30s) new points: 0
+[easy   9111.3s] sa_target w=9 -> t=946 it=22751 (30s) new points: 0
+[easy   9111.4s] sa_target w=10 -> t=920 it=22498 (30s) new points: 0
+[easy   9111.4s] sa_target w=11 -> t=798 it=22467 (30s) new points: 1
+[easy   9141.3s] sa_target w=12 -> t=740 it=18211 (30s) new points: 0
+[easy   9141.4s] sa_target w=13 -> t=676 it=16989 (30s) new points: 0
+[easy   9141.4s] sa_target w=14 -> t=491 it=15943 (30s) new points: 0
+[easy   9171.4s] sa_target w=15 -> t=275 it=12754 (30s) new points: 1
+[easy   9171.4s] sa_target w=16 -> t=269 it=12079 (30s) new points: 1
+[easy   9201.4s] sa_width (17, 31.192383) it=25850 (60s) new points: 0
