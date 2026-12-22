@@ -5,7 +5,12 @@ legal move generation, making/undoing moves and checkmate/stalemate
 detection. It does not contain any search or evaluation, those are ours.
 """
 
-import chess
+try:
+    import chess  # type: ignore[import-not-found]
+except ImportError as exc:
+    raise ImportError(
+        "The 'python-chess' package is required. Install it with 'pip install python-chess'."
+    ) from exc
 
 # Starting position from the assignment (White to move).
 START_FEN = "8/5pk1/6p1/3q4/3P4/5Q2/5PK1/8 w - - 0 1"
