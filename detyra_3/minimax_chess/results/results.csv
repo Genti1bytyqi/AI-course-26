@@ -1,0 +1,17 @@
+side,depth,algorithm,nodes,time_ms,best_move,score,pv
+White,1,MiniMax,9,0.39,Qxd5,955,1. Qxd5
+White,1,Alpha-Beta,9,0.31,Qxd5,955,1. Qxd5
+White,2,MiniMax,214,6.02,Qxd5,957,1. Qxd5 f6
+White,2,Alpha-Beta,25,0.53,Qxd5,957,1. Qxd5 f6
+White,3,MiniMax,4547,130.67,Qxd5,977,1. Qxd5 f6 2. f4
+White,3,Alpha-Beta,292,7.45,Qxd5,977,1. Qxd5 f6 2. f4
+White,4,MiniMax,109986,3199.04,Qxd5,968,1. Qxd5 f5 2. f4 Kh7
+White,4,Alpha-Beta,849,16.23,Qxd5,968,1. Qxd5 f5 2. f4 Kh7
+Black,1,MiniMax,29,0.90,Qxf3+,-967,1... Qxf3+
+Black,1,Alpha-Beta,29,0.90,Qxf3+,-967,1... Qxf3+
+Black,2,MiniMax,508,15.38,Qxd4,0,1... Qxd4 2. Qxf7+
+Black,2,Alpha-Beta,197,5.64,Qxd4,0,1... Qxd4 2. Qxf7+
+Black,3,MiniMax,12720,382.29,Qxd4,-235,1... Qxd4 2. Kh2 Qxf2+
+Black,3,Alpha-Beta,2652,78.86,Qxd4,-235,1... Qxd4 2. Kh2 Qxf2+
+Black,4,MiniMax,289748,8763.02,Qxd4,-103,1... Qxd4 2. Kh3 Qd7+ 3. Qf5
+Black,4,Alpha-Beta,14723,418.68,Qxd4,-103,1... Qxd4 2. Kh3 Qd7+ 3. Qf5
